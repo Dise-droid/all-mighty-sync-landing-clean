@@ -169,7 +169,7 @@ function renderPage(page) {
 
   const pageI18n = { en: pageI18nEn, bs: t.bs || {}, de: t.de || {} };
 
-  return `<!DOCTYPE html>
+  const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -379,20 +379,30 @@ ${healthSafetyHtml}
   </div>
 </div>
 
-<script>window.AMSYNC_PAGE_I18N = ${JSON.stringify(pageI18n)};</script>
+<script src="/${page.slug}/amsync-i18n.js?v=1" defer></script>
 <script src="/js/i18n.min.js?v=27" defer></script>
 <script src="/js/consent.min.js?v=1" defer></script>
 <script src="/js/script.min.js?v=18" defer></script>
 </body>
 </html>
 `;
+
+  // Page-specific translations are loaded from this same-origin file rather
+  // than an inline <script> block, because the CSP's script-src is locked to
+  // 'self' (no 'unsafe-inline') for XSS protection - an inline block gets
+  // silently blocked by the browser instead of executing.
+  const i18nJs = `window.AMSYNC_PAGE_I18N = ${JSON.stringify(pageI18n)};\n`;
+
+  return { html, i18nJs };
 }
 
 let count = 0;
 for (const page of pages) {
   const dir = path.join(ROOT, page.slug);
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "index.html"), renderPage(page));
+  const { html, i18nJs } = renderPage(page);
+  fs.writeFileSync(path.join(dir, "index.html"), html);
+  fs.writeFileSync(path.join(dir, "amsync-i18n.js"), i18nJs);
   count++;
 }
 
