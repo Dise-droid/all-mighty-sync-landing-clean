@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' https://www.googletagmanager.com;
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+    font-src 'self' https://fonts.gstatic.com;
+    img-src 'self' data:;
+    connect-src 'self' https://api.web3forms.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.google.com;
+  ">
+
+  <script src="/js/ga-config.min.js?v=1" defer></script>
+
+  <title>Safety &amp; Compliance Software for Clubs &amp; Schools | All Mighty Sync</title>
+  <meta name="description" content="Incident reports, safety checklists, media consent tracking and branded excuse letters - the documentation and compliance layer built into All Mighty Sync." />
+  <link rel="canonical" href="https://allmightysync.com/safety-and-compliance/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="All Mighty Sync" />
+  <meta property="og:url" content="https://allmightysync.com/safety-and-compliance/" />
+  <meta property="og:title" content="Safety &amp; Compliance Software for Clubs &amp; Schools" />
+  <meta property="og:description" content="Incident reports, safety checklists, media consent tracking and branded excuse letters - the documentation and compliance layer built into All Mighty Sync." />
+  <meta property="og:image" content="https://allmightysync.com/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Safety &amp; Compliance Software for Clubs &amp; Schools" />
+  <meta name="twitter:description" content="Incident reports, safety checklists, media consent tracking and branded excuse letters - the documentation and compliance layer built into All Mighty Sync." />
+  <meta name="twitter:image" content="https://allmightysync.com/images/og-image.png" />
+
+  <meta name="theme-color" content="#E88E24" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link id="font-css" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/images/icon-512.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <link rel="stylesheet" href="/css/style.css?v=28" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://allmightysync.com/#organization",
+        "name": "All Mighty Sync",
+        "url": "https://allmightysync.com/",
+        "logo": "https://allmightysync.com/images/icon-512.png",
+        "email": "info@allmightysync.com"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://allmightysync.com/safety-and-compliance/#webpage",
+        "url": "https://allmightysync.com/safety-and-compliance/",
+        "name": "Safety & Compliance Software for Clubs & Schools",
+        "description": "Incident reports, safety checklists, media consent tracking and branded excuse letters - the documentation and compliance layer built into All Mighty Sync.",
+        "isPartOf": { "@id": "https://allmightysync.com/#website" },
+        "about": { "@id": "https://allmightysync.com/#organization" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://allmightysync.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Safety & Compliance", "item": "https://allmightysync.com/safety-and-compliance/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Who can see an incident report?", "acceptedAnswer": { "@type": "Answer", "text": "Visibility is scoped by role. The person who reported it sees their own reports, admins see every incident in the organization, and parents or students only see incidents they're personally tagged in - never a broadcast of everyone's incidents." } },
+          { "@type": "Question", "name": "Can admins see teachers' private checklists?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Checklists are private by default or can be shared to a group with notifications, but admins have full visibility over every checklist in the organization, including teachers' private ones - enforced at the database permission level, not just hidden in the interface." } },
+          { "@type": "Question", "name": "How is media consent tracked?", "acceptedAnswer": { "@type": "Answer", "text": "Per-child media consent is captured on the parent's first login. Teachers and admins then get an alert before any class or event if a specific child's media use is restricted, so restricted consent is enforced automatically rather than relying on someone remembering." } },
+          { "@type": "Question", "name": "Can I generate excuse letters for a whole group at once?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Branded excuse letters can be generated for one student, multiple groups, or the entire organization, for a single day or a date range, as either one combined PDF or one PDF per student - auto-branded with your organization's logo, name and address." } },
+          { "@type": "Question", "name": "Are incident reports created atomically?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. An incident report - including its tagged students and notification settings - is created in a single atomic operation, so there's no risk of a partially-saved report." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a class="brand" href="/">
+      <img src="/images/logo.svg" alt="All Mighty Sync" width="375" height="375" />
+      <span class="brand-text">All Mighty Sync</span>
+    </a>
+    <div class="nav-links">
+      <a href="/#features-section" data-track="feature_navigation_click" data-track-source="safety-compliance-page-nav">FEATURES</a>
+      <a href="/#roles-section" data-track="audience_navigation_click" data-track-source="safety-compliance-page-nav">ROLES</a>
+      <a href="/#contact-section" data-track="contact_click" data-track-source="safety-compliance-page-nav">CONTACT</a>
+    </div>
+  </div>
+</nav>
+
+<section class="problem-section" style="padding-top: 64px;">
+  <div class="container">
+    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);">Home</a> &rsaquo; Safety &amp; Compliance</p>
+    <div class="section-label">DOCUMENTATION &amp; COMPLIANCE</div>
+    <h1 class="section-heading">Incident reports, checklists and consent tracking that hold up when someone actually needs them.</h1>
+    <p class="hero-sub" style="max-width: 760px;">Safety documentation only matters if it's accurate, scoped correctly, and there when you need it. All Mighty Sync builds incident reporting, safety checklists, media consent and excuse letters into the same platform your organization already runs on - not a separate binder or shared drive.</p>
+    <a href="/#contact-section" class="btn-demo" data-track="request_demo_click" data-track-source="safety-compliance-page-intro">Request a Demo</a>
+  </div>
+</section>
+
+<section class="features-section fade-section" id="features-section">
+  <div class="container">
+    <div class="section-label">INCIDENT REPORTS</div>
+    <h2 class="section-heading">Documented properly, seen by exactly the right people</h2>
+    <div class="roles-grid">
+      <div class="role-card">
+        <h3>Structured, not free-text</h3>
+        <p class="role-intro">Every incident report has a title, description, type and severity, with specific students tagged - so reports are searchable and consistent, not a wall of unstructured notes.</p>
+      </div>
+      <div class="role-card">
+        <h3>Notify only who needs to know</h3>
+        <p class="role-intro">Choose whether to notify admins and/or parents at the moment the report is created - nothing goes out that the reporter didn't explicitly choose to send.</p>
+      </div>
+      <div class="role-card">
+        <h3>Visibility scoped by role</h3>
+        <p class="role-intro">Reporters see their own reports, admins see everything in the organization, and parents and students only see incidents they're personally named in - never a broadcast.</p>
+      </div>
+      <div class="role-card">
+        <h3>Scoped comment notifications</h3>
+        <p class="role-intro">Comments on an incident notify only the people tagged in it, never the whole organization - keeping follow-up discussion as scoped as the report itself.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="problem-section fade-section">
+  <div class="container">
+    <div class="section-label">CHECKLISTS</div>
+    <h2 class="section-heading">Pre-class checks, equipment audits and post-event reviews - with admin oversight built in</h2>
+    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;">Checklists are created by teachers or admins and are private by default, or can be shared to a whole group with notifications sent to every member. Admins always have full visibility over every checklist in the organization - including teachers' private ones - enforced at the database permission level, not just hidden behind a setting. In practice, that covers pre-class safety checks, equipment audits, and post-event reviews.</p>
+  </div>
+</section>
+
+<section class="features-section fade-section">
+  <div class="container">
+    <div class="section-label">MEDIA CONSENT &amp; AGREEMENTS</div>
+    <h2 class="section-heading">Consent that's enforced automatically, not just filed away</h2>
+    <div class="roles-grid">
+      <div class="role-card">
+        <h3>Captured on first login</h3>
+        <p class="role-intro">Per-child media consent is captured the first time a parent logs in - no separate paper form to chase down or lose track of.</p>
+      </div>
+      <div class="role-card">
+        <h3>Configurable onboarding agreements</h3>
+        <p class="role-intro">Onboarding agreements are configurable per organization, with separate parent and teacher versions, set up from Organization Settings.</p>
+      </div>
+      <div class="role-card">
+        <h3>Alerts before class or event</h3>
+        <p class="role-intro">Answers are stored and enforced automatically: teachers and admins see an alert before any class or event if a specific child's media use is restricted.</p>
+      </div>
+      <div class="role-card">
+        <h3>Set once, applied everywhere</h3>
+        <p class="role-intro">Once configured in Organization Settings, consent rules apply consistently across every class and event - not re-checked manually each time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="problem-section fade-section">
+  <div class="container">
+    <div class="section-label">EXCUSE LETTERS</div>
+    <h2 class="section-heading">Branded, generated in seconds, from the Admin Tools menu</h2>
+    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;">Generate excuse letters for one student, multiple groups, or the entire organization, covering a single day or a date range. Choose one combined PDF or one PDF per student, automatically branded with your organization's logo, name and address - reached directly from the Admin Tools menu.</p>
+  </div>
+</section>
+
+<section class="faq-section fade-section" id="faq-section">
+  <div class="container">
+    <h2 class="section-heading">FAQ's</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>Who can see an incident report?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Visibility is scoped by role. The person who reported it sees their own reports, admins see every incident in the organization, and parents or students only see incidents they're personally tagged in - never a broadcast of everyone's incidents.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>Can admins see teachers' private checklists?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Yes. Checklists are private by default or can be shared to a group with notifications, but admins have full visibility over every checklist in the organization, including teachers' private ones - enforced at the database permission level, not just hidden in the interface.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>How is media consent tracked?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Per-child media consent is captured on the parent's first login. Teachers and admins then get an alert before any class or event if a specific child's media use is restricted, so restricted consent is enforced automatically rather than relying on someone remembering.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>Can I generate excuse letters for a whole group at once?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Yes. Branded excuse letters can be generated for one student, multiple groups, or the entire organization, for a single day or a date range, as either one combined PDF or one PDF per student - auto-branded with your organization's logo, name and address.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>Are incident reports created atomically?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Yes. An incident report - including its tagged students and notification settings - is created in a single atomic operation, so there's no risk of a partially-saved report.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta fade-section">
+  <div class="container">
+    <h2>See the compliance layer built into your daily workflow</h2>
+    <p>Request a demo and see how incident reports, checklists and consent tracking fit into how your organization already runs.</p>
+    <div class="cta-btns">
+      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-track="request_demo_click" data-track-source="safety-compliance-page-final-cta">Request a Demo</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div class="footer-col footer-col--brand">
+        <div class="footer-brand-row">
+          <img src="/images/logo.svg" alt="All Mighty Sync" class="footer-logo" width="375" height="375" loading="lazy" />
+          <span class="footer-brand-name">All Mighty Sync</span>
+        </div>
+        <p class="footer-tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Product</div>
+        <ul class="footer-links">
+          <li><a href="/#features-section">Features</a></li>
+          <li><a href="/#roles-section">Roles</a></li>
+          <li><a href="/#get-started-section">Get Started</a></li>
+          <li><a href="/#faq-section">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links footer-links--plain">
+          <li><a href="mailto:info@allmightysync.com">info@allmightysync.com</a></li>
+          <li><a href="tel:+38761712776">+387 61 71 27 76</a></li>
+          <li>Sarajevo, Bosnia and Herzegovina</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-industries">
+      <div class="footer-col-title">Industries We Serve</div>
+      <div class="footer-industries-list">
+        <a href="/football-club-management-software/">Football Clubs &amp; Academies</a>
+        <a href="/dance-studio-management-software/">Dance Studios</a>
+        <a href="/drama-school-management-software/">Drama Schools</a>
+        <a href="/music-school-management-software/">Music Schools</a>
+        <a href="/martial-arts-club-management-software/">Martial Arts Clubs</a>
+        <a href="/language-school-management-software/">Language Schools</a>
+        <a href="/art-school-management-software/">Art Schools</a>
+        <a href="/coding-robotics-management-software/">Coding &amp; Robotics</a>
+        <a href="/basketball-club-management-software/">Basketball Clubs</a>
+        <a href="/volleyball-club-management-software/">Volleyball Clubs</a>
+        <a href="/tennis-academy-management-software/">Tennis Academies</a>
+        <a href="/swimming-club-management-software/">Swimming Clubs</a>
+        <a href="/gymnastics-club-management-software/">Gymnastics Clubs</a>
+        <a href="/tutoring-center-management-software/">Tutoring Centers</a>
+        <a href="/after-school-activity-management-software/">After-School Programs</a>
+        <a href="/childrens-activity-center-management-software/">Children's Activity Centers</a>
+        <a href="/multi-sport-academy-management-software/">Multi-Sport Academies</a>
+      </div>
+    </div>
+    <div class="footer-industries">
+      <div class="footer-col-title">Platform</div>
+      <div class="footer-industries-list">
+        <a href="/student-portfolio/">Student Portfolios</a>
+        <a href="/health-and-safety/">Health &amp; Safety</a>
+        <a href="/safety-and-compliance/">Safety &amp; Compliance</a>
+        <a href="/messaging-and-communication/">Communication</a>
+        <a href="/payments-and-finance/">Payments &amp; Finance</a>
+        <a href="/for-networks/">For Networks &amp; Franchises</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-partners">
+        <span class="partners-label">Supported by</span>
+        <a href="https://f787.ba/" target="_blank" rel="noopener noreferrer">
+          <div class="partner-logo-dark" id="foundation-787-logo">
+            <img src="/images/foundation-787-logo.svg" alt="Foundation 787" width="142" height="142" loading="lazy" />
+          </div>
+        </a>
+        <a href="https://www.corebridge.ba/" target="_blank" rel="noopener noreferrer">
+          <div class="partner-logo-dark" id="corebridge-logo">
+            <img src="/images/corebridge-logo.svg" alt="Core Bridge" width="651" height="400" loading="lazy" />
+          </div>
+        </a>
+      </div>
+      <div class="footer-bottom-right">
+        <span class="copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
+        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;">Privacy Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="consent-banner" class="consent-banner" hidden>
+  <div class="consent-banner-text">
+    We use analytics cookies to understand how visitors use this site. See our <a href="/privacy-policy/">Privacy Policy</a>.
+  </div>
+  <div class="consent-banner-actions">
+    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject">Reject</button>
+    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept">Accept</button>
+  </div>
+</div>
+
+<script src="/js/consent.min.js?v=1" defer></script>
+<script src="/js/script.min.js?v=17" defer></script>
+</body>
+</html>

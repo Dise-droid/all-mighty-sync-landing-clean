@@ -2,17 +2,29 @@
 // industry-adaptive homepage scope decision). Grounded in facts already
 // established elsewhere on the site (disc-panel bodies, features/roles
 // sections in index.html) - no fabricated claims, no fake numbers/reviews.
+//
+// peoplePlural: what this discipline calls its members - used to personalize
+// the shared Admins/Parents/Portfolio sections without writing them out fully
+// custom per page.
+//
+// competencies: only set for disciplines with pre-built portfolio assessment
+// templates today (matches the homepage disciplines panel + basketball, per
+// the content brief). Disciplines without a pre-built template intentionally
+// omit this field so the page doesn't claim portfolio content that doesn't
+// exist for them - they get the Custom Test Builder framing instead.
 
 module.exports = [
   {
     slug: "football-club-management-software",
     discKey: "football",
+    peoplePlural: "players",
     ctaButton: "Book a Football Academy Demo",
     title: "Football Club Management Software for Academies & Clubs | All Mighty Sync",
     metaDescription: "Club management software built for football clubs and academies - attendance, player development tracking, match performance, parent communication and payments in one platform.",
     h1: "Football Club & Academy Management Software",
     introLabel: "FOR FOOTBALL CLUBS & ACADEMIES",
     introBody: "All Mighty Sync is club management software built for football clubs, academies and youth development programs. It replaces the group chats, spreadsheets and paper attendance sheets most clubs run on with one platform covering training attendance, player progression, parent communication and club payments. Coaches log attendance and track sprint times, strength benchmarks, technical skill ratings and match performance so improvement is visible over weeks and months, not just session by session. Administrators manage teams, groups and membership payments from one dashboard, and parents get real-time updates instead of another group chat to follow. It's available as a mobile app for coaches, parents and players, alongside a web dashboard for administrators.",
+    competencies: ["20m sprint", "Cooper Test", "Ball control", "Passing accuracy", "Shooting accuracy", "Tactical awareness"],
     features: [
       { title: "Training & match attendance", body: "QR check-in for training sessions and matches, attendance history per player and per team, and reports on who's missing sessions." },
       { title: "Player development tracking", body: "Sprint times, strength benchmarks, technical skill ratings and match performance logged over time, so coaches see real progression, not just a single session snapshot." },
@@ -31,12 +43,14 @@ module.exports = [
   {
     slug: "dance-studio-management-software",
     discKey: "dance",
+    peoplePlural: "dancers",
     ctaButton: "Book a Dance Studio Demo",
     title: "Dance Studio Management Software | All Mighty Sync",
     metaDescription: "Club management software built for dance studios and schools - attendance, choreography and rehearsal tracking, recitals, parent communication and payments in one platform.",
     h1: "Dance Studio Management Software",
     introLabel: "FOR DANCE STUDIOS & SCHOOLS",
     introBody: "All Mighty Sync is club management software built for dance studios and dance schools. It replaces the group chats, spreadsheets and paper attendance sheets most studios run on with one platform covering class attendance, choreography and rehearsal progression, recitals, parent communication and studio payments. Instructors evaluate technique across categories - posture, musicality, coordination, artistry, stage presence - track choreography progression, and log performance videos, building a visual artistic portfolio that grows with every student. Administrators manage classes, levels and membership payments from one dashboard. It's available as a mobile app for instructors, parents and students, alongside a web dashboard for administrators.",
+    competencies: ["Flexibility", "Turns", "Musicality", "Choreography memory", "Stage presence", "Performance review"],
     features: [
       { title: "Class & rehearsal attendance", body: "QR check-in for classes and rehearsals, attendance history per student and per class, and reports on who's missing sessions before a recital." },
       { title: "Technique & choreography tracking", body: "Evaluate posture, musicality, coordination, artistry and stage presence, and track choreography progression across the season." },
@@ -55,12 +69,14 @@ module.exports = [
   {
     slug: "drama-school-management-software",
     discKey: "drama",
+    peoplePlural: "students",
     ctaButton: "Book a Drama School Demo",
     title: "Drama School Management Software for Acting Academies | All Mighty Sync",
     metaDescription: "Club management software built for drama schools and acting academies - attendance, rehearsals, auditions, student portfolios and payments in one platform.",
     h1: "Drama School Management Software",
     introLabel: "FOR DRAMA SCHOOLS & ACTING ACADEMIES",
     introBody: "All Mighty Sync is club management software built for drama schools and acting academies. It replaces the group chats, spreadsheets and paper attendance sheets most schools run on with one platform covering rehearsal attendance, auditions, productions, student portfolios and payments. Instructors assess scene work, monologue delivery, improvisation and stage confidence, and record audition results and performance history - building an audition-ready portfolio every student can carry with them. Administrators manage classes, rehearsal schedules and membership payments from one dashboard. It's available as a mobile app for instructors, parents and students, alongside a web dashboard for administrators.",
+    competencies: ["Monologue delivery", "Improvisation", "Dialogue", "Voice projection", "Stage confidence", "Audition simulation"],
     features: [
       { title: "Rehearsal attendance", body: "QR check-in for rehearsals and productions, attendance history per student, and reports on who's missing sessions before a performance." },
       { title: "Performance assessment", body: "Assess scene work, monologue delivery, improvisation and stage confidence, tracked per student across the term." },
@@ -79,12 +95,14 @@ module.exports = [
   {
     slug: "music-school-management-software",
     discKey: "music",
+    peoplePlural: "students",
     ctaButton: "Book a Music School Demo",
     title: "Music School Management Software | All Mighty Sync",
     metaDescription: "Club management software built for music schools - lesson attendance, grade and repertoire progression, parent communication and payments in one platform.",
     h1: "Music School Management Software",
     introLabel: "FOR MUSIC SCHOOLS",
     introBody: "All Mighty Sync is club management software built for music schools, whether teaching individual lessons, ensembles or choirs. It replaces the group chats, spreadsheets and paper attendance sheets most schools run on with one platform covering lesson attendance, grade and repertoire progression, parent communication and payments. Instructors track grade and level progression, repertoire completion, theory knowledge and performance recordings, and link sessions to specific pieces or programs. Administrators manage lessons, ensembles and membership payments from one dashboard. It's available as a mobile app for instructors, parents and students, alongside a web dashboard for administrators.",
+    competencies: ["Grade progression", "Repertoire completion", "Theory knowledge", "Performance recording"],
     features: [
       { title: "Lesson attendance", body: "QR check-in for individual lessons, ensembles and choir rehearsals, with attendance history per student." },
       { title: "Grade & repertoire tracking", body: "Track grade and level progression, repertoire completion and theory knowledge, linked to specific pieces or programs." },
@@ -103,12 +121,15 @@ module.exports = [
   {
     slug: "martial-arts-club-management-software",
     discKey: "martial",
+    peoplePlural: "students",
+    trackLabel: "Martial Arts",
     ctaButton: "Book a Martial Arts Club Demo",
     title: "Martial Arts Club Management Software | All Mighty Sync",
     metaDescription: "Club management software built for martial arts clubs and academies - attendance, belt progression, competition results, parent communication and payments in one platform.",
     h1: "Martial Arts Club Management Software",
     introLabel: "FOR MARTIAL ARTS CLUBS & ACADEMIES",
     introBody: "All Mighty Sync is club management software built for martial arts clubs, dojos and multi-discipline academies. It replaces the group chats, spreadsheets and paper attendance sheets most clubs run on with one platform covering training attendance, belt and grade progression, competition results and payments. Instructors monitor belt and grade progression, sparring evaluations, technique ratings per category, competition results and physical conditioning benchmarks. Administrators manage classes, groups and membership payments from one dashboard. It's available as a mobile app for instructors, parents and students, alongside a web dashboard for administrators.",
+    competencies: ["Belt progression", "Sparring assessment", "Reflex test", "Forms/kata test"],
     features: [
       { title: "Training attendance", body: "QR check-in for classes, attendance history per student, and reports on who's missing sessions before a grading." },
       { title: "Belt & grade progression", body: "Monitor belt and grade progression, sparring evaluations and technique ratings per category, tracked over time." },
@@ -127,12 +148,14 @@ module.exports = [
   {
     slug: "language-school-management-software",
     discKey: "language",
+    peoplePlural: "students",
     ctaButton: "Book a Language School Demo",
     title: "Language School Management Software | All Mighty Sync",
     metaDescription: "Club management software built for language schools - lesson attendance, level progression, parent communication and payments in one platform.",
     h1: "Language School Management Software",
     introLabel: "FOR LANGUAGE SCHOOLS",
     introBody: "All Mighty Sync is club management software built for language schools and tutoring centers. It replaces the group chats, spreadsheets and paper attendance sheets most schools run on with one platform covering lesson attendance, level progression, parent communication and payments. Instructors monitor speaking, writing, listening and reading levels per student, track textbook and module progress, and log verbal assessments and vocabulary benchmarks. Administrators manage classes, levels and membership payments from one dashboard. It's available as a mobile app for instructors, parents and students, alongside a web dashboard for administrators.",
+    competencies: ["Speaking", "Writing", "Listening", "Reading levels", "Module completion", "Verbal assessments"],
     features: [
       { title: "Lesson attendance", body: "QR check-in for classes, attendance history per student, and reports on who's missing sessions." },
       { title: "Level & skill tracking", body: "Monitor speaking, writing, listening and reading levels per student, with progress tracked over the course." },
@@ -151,12 +174,14 @@ module.exports = [
   {
     slug: "art-school-management-software",
     discKey: "art",
+    peoplePlural: "students",
     ctaButton: "Book an Art School Demo",
     title: "Art School Management Software | All Mighty Sync",
     metaDescription: "Club management software built for art schools and creative education programs - attendance, project tracking, exhibitions, parent communication and payments in one platform.",
     h1: "Art School Management Software",
     introLabel: "FOR ART SCHOOLS & CREATIVE PROGRAMS",
     introBody: "All Mighty Sync is club management software built for art schools, studios and creative education programs. It replaces the group chats, spreadsheets and paper attendance sheets most programs run on with one platform covering class attendance, creative project tracking, exhibitions and payments. Instructors log creative works by date and medium, track technique development and project completion, and record exhibition results and teacher critique notes. Administrators manage classes and membership payments from one dashboard. It's available as a mobile app for instructors, parents and students, alongside a web dashboard for administrators.",
+    competencies: ["Creative works by medium", "Technique development", "Exhibition results", "Teacher critique"],
     features: [
       { title: "Class attendance", body: "QR check-in for classes, attendance history per student, and reports on who's missing sessions." },
       { title: "Creative project tracking", body: "Log creative works by date and medium, and track technique development and project completion." },
@@ -175,12 +200,15 @@ module.exports = [
   {
     slug: "coding-robotics-management-software",
     discKey: "coding",
+    peoplePlural: "students",
+    trackLabel: "Coding & Robotics",
     ctaButton: "Book a Robotics Program Demo",
     title: "Coding & Robotics Club Management Software | All Mighty Sync",
     metaDescription: "Club management software built for coding and robotics programs - session attendance, project tracking, mentorship notes, parent communication and payments in one platform.",
     h1: "Coding & Robotics Club Management Software",
     introLabel: "FOR CODING & ROBOTICS PROGRAMS",
     introBody: "All Mighty Sync is club management software built for coding schools, robotics clubs and STEM programs. It replaces the group chats, spreadsheets and paper attendance sheets most programs run on with one platform covering session attendance, project tracking, mentorship notes and payments. Instructors track project completions, skill levels per language or technology, challenge results, mentorship notes and portfolio entries. Administrators manage sessions, groups and membership payments from one dashboard. It's available as a mobile app for mentors, parents and students, alongside a web dashboard for administrators.",
+    competencies: ["Project completions", "Skill levels by language/technology", "Challenge results"],
     features: [
       { title: "Session attendance", body: "QR check-in for sessions and workshops, attendance history per student, and reports on who's missing sessions." },
       { title: "Project & skill tracking", body: "Track project completions and skill levels per language or technology, with challenge results logged over time." },
@@ -198,12 +226,14 @@ module.exports = [
   },
   {
     slug: "basketball-club-management-software",
+    peoplePlural: "players",
     ctaButton: "Book a Basketball Club Demo",
     title: "Basketball Club Management Software | All Mighty Sync",
     metaDescription: "Club management software for basketball clubs and academies - attendance, scheduling, membership payments, parent communication and custom progress tracking in one platform.",
     h1: "Basketball Club Management Software",
     introLabel: "FOR BASKETBALL CLUBS & ACADEMIES",
     introBody: "All Mighty Sync is club management software built for basketball clubs and academies. It replaces the group chats, spreadsheets and paper attendance sheets most clubs run on with one platform covering training and game attendance, scheduling across teams and age groups, membership payments and parent communication. Every organization on All Mighty Sync defines its own evaluation categories, so coaches can track exactly what matters to their program - shooting percentage, defensive stats, conditioning benchmarks or anything else - instead of being forced into a generic template. It's available as a mobile app for coaches, parents and players, alongside a web dashboard for administrators.",
+    competencies: ["Free throw %", "Vertical jump", "Lane agility", "Defensive slides"],
     features: [
       { title: "Training & game attendance", body: "QR check-in for practices and games, attendance history per player and per team, and reports on who's missing sessions." },
       { title: "Custom progress tracking", body: "Define your own evaluation categories - shooting, defense, conditioning or anything else your program tracks - and log results per player over the season." },
@@ -221,6 +251,7 @@ module.exports = [
   },
   {
     slug: "volleyball-club-management-software",
+    peoplePlural: "players",
     ctaButton: "Book a Volleyball Club Demo",
     title: "Volleyball Club Management Software | All Mighty Sync",
     metaDescription: "Club management software for volleyball clubs and academies - attendance, scheduling, membership payments, parent communication and custom progress tracking in one platform.",
@@ -244,6 +275,7 @@ module.exports = [
   },
   {
     slug: "tennis-academy-management-software",
+    peoplePlural: "students",
     ctaButton: "Book a Tennis Academy Demo",
     title: "Tennis Academy Management Software | All Mighty Sync",
     metaDescription: "Club management software for tennis academies - attendance, lesson and clinic scheduling, membership payments, parent communication and custom progress tracking in one platform.",
@@ -267,6 +299,7 @@ module.exports = [
   },
   {
     slug: "swimming-club-management-software",
+    peoplePlural: "swimmers",
     ctaButton: "Book a Swimming Club Demo",
     title: "Swimming Club Management Software | All Mighty Sync",
     metaDescription: "Club management software for swimming clubs and academies - attendance, scheduling, membership payments, parent communication and custom progress tracking in one platform.",
@@ -290,6 +323,7 @@ module.exports = [
   },
   {
     slug: "gymnastics-club-management-software",
+    peoplePlural: "gymnasts",
     ctaButton: "Book a Gymnastics Club Demo",
     title: "Gymnastics Club Management Software | All Mighty Sync",
     metaDescription: "Club management software for gymnastics clubs and academies - attendance, scheduling, membership payments, parent communication and custom progress tracking in one platform.",
@@ -313,6 +347,7 @@ module.exports = [
   },
   {
     slug: "tutoring-center-management-software",
+    peoplePlural: "students",
     ctaButton: "Book a Tutoring Center Demo",
     title: "Tutoring Center Management Software | All Mighty Sync",
     metaDescription: "Club management software for tutoring centers - attendance, lesson scheduling, membership payments, parent communication and custom progress tracking in one platform.",
@@ -336,6 +371,7 @@ module.exports = [
   },
   {
     slug: "after-school-activity-management-software",
+    peoplePlural: "students",
     ctaButton: "Book an After-School Program Demo",
     title: "After-School Activity Management Software | All Mighty Sync",
     metaDescription: "Club management software for after-school activity organizations running multiple programs - attendance, scheduling, membership payments and parent communication in one platform.",
@@ -359,6 +395,7 @@ module.exports = [
   },
   {
     slug: "childrens-activity-center-management-software",
+    peoplePlural: "children",
     ctaButton: "Book a Children's Activity Center Demo",
     title: "Children's Activity Center Management Software | All Mighty Sync",
     metaDescription: "Club management software for children's activity centers running multiple programs - attendance, scheduling, membership payments and parent communication in one platform.",
@@ -382,6 +419,7 @@ module.exports = [
   },
   {
     slug: "multi-sport-academy-management-software",
+    peoplePlural: "athletes",
     ctaButton: "Book a Multi-Sport Academy Demo",
     title: "Multi-Sport Academy Management Software | All Mighty Sync",
     metaDescription: "Club management software for multi-sport academies - manage every discipline, team and age group from one dashboard, with attendance, payments and parent communication built in.",

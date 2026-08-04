@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' https://www.googletagmanager.com;
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+    font-src 'self' https://fonts.gstatic.com;
+    img-src 'self' data:;
+    connect-src 'self' https://api.web3forms.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.google.com;
+  ">
+
+  <script src="/js/ga-config.min.js?v=1" defer></script>
+
+  <title>Health &amp; Safety Records Software for Schools &amp; Clubs | All Mighty Sync</title>
+  <meta name="description" content="Encrypted, PIN-gated health and safety records for every student - allergies, medical notes and emergency instructions, with a full audit trail and pre-class alerts for teachers." />
+  <link rel="canonical" href="https://allmightysync.com/health-and-safety/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="All Mighty Sync" />
+  <meta property="og:url" content="https://allmightysync.com/health-and-safety/" />
+  <meta property="og:title" content="Health &amp; Safety Records Software for Schools &amp; Clubs" />
+  <meta property="og:description" content="Encrypted, PIN-gated health and safety records for every student - allergies, medical notes and emergency instructions, with a full audit trail and pre-class alerts for teachers." />
+  <meta property="og:image" content="https://allmightysync.com/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Health &amp; Safety Records Software for Schools &amp; Clubs" />
+  <meta name="twitter:description" content="Encrypted, PIN-gated health and safety records for every student - allergies, medical notes and emergency instructions, with a full audit trail and pre-class alerts for teachers." />
+  <meta name="twitter:image" content="https://allmightysync.com/images/og-image.png" />
+
+  <meta name="theme-color" content="#E88E24" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link id="font-css" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/images/icon-512.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <link rel="stylesheet" href="/css/style.css?v=28" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://allmightysync.com/#organization",
+        "name": "All Mighty Sync",
+        "url": "https://allmightysync.com/",
+        "logo": "https://allmightysync.com/images/icon-512.png",
+        "email": "info@allmightysync.com"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://allmightysync.com/health-and-safety/#webpage",
+        "url": "https://allmightysync.com/health-and-safety/",
+        "name": "Health & Safety Records Software for Schools & Clubs",
+        "description": "Encrypted, PIN-gated health and safety records for every student - allergies, medical notes and emergency instructions, with a full audit trail and pre-class alerts for teachers.",
+        "isPartOf": { "@id": "https://allmightysync.com/#website" },
+        "about": { "@id": "https://allmightysync.com/#organization" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://allmightysync.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Health & Safety", "item": "https://allmightysync.com/health-and-safety/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "How is health and safety data protected?", "acceptedAnswer": { "@type": "Answer", "text": "Every health and safety record is encrypted end-to-end using pgp_sym_encrypt with a key stored in a dedicated vault, not alongside the data itself. On top of encryption, access is PIN-gated - only authorized users who enter the correct PIN can view or edit a record - and every access is logged in a full audit trail." } },
+          { "@type": "Question", "name": "Who can see a student's medical information?", "acceptedAnswer": { "@type": "Answer", "text": "Access is role-based and PIN-gated. Standard fields (allergies, health notes, emergency instructions, medication details) are visible to authorized parents and admins. A smaller set of admin-only fields - blood type, diagnoses, regular medication, and history of fractures, injuries, operations or hospitalizations - is restricted to admins alone." } },
+          { "@type": "Question", "name": "Can medical information be collected before a student's account exists?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Health and safety data can be captured at invite time, before the student account is even created. It's encrypted the moment it's entered and automatically transferred to the student's record once registration is completed - no re-entry required." } },
+          { "@type": "Question", "name": "How does this work for young children who don't register themselves?", "acceptedAnswer": { "@type": "Answer", "text": "For dependent children - typically young kids who never create their own account - health data is written atomically at account creation, alongside the account itself. There's no special-cased behavior afterward: it's fully editable through the same admin and parent screens as any other student record." } },
+          { "@type": "Question", "name": "Do teachers get warned about a child's medical needs before class?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Teachers and admins receive an alert before a class or event if a specific child's medical needs require attention, so nothing depends on someone remembering to check a file in advance." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a class="brand" href="/">
+      <img src="/images/logo.svg" alt="All Mighty Sync" width="375" height="375" />
+      <span class="brand-text">All Mighty Sync</span>
+    </a>
+    <div class="nav-links">
+      <a href="/#features-section" data-track="feature_navigation_click" data-track-source="health-safety-page-nav">FEATURES</a>
+      <a href="/#roles-section" data-track="audience_navigation_click" data-track-source="health-safety-page-nav">ROLES</a>
+      <a href="/#contact-section" data-track="contact_click" data-track-source="health-safety-page-nav">CONTACT</a>
+    </div>
+  </div>
+</nav>
+
+<section class="problem-section" style="padding-top: 64px;">
+  <div class="container">
+    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);">Home</a> &rsaquo; Health &amp; Safety</p>
+    <div class="section-label">TRUST &amp; COMPLIANCE</div>
+    <h1 class="section-heading">Every child's medical information, encrypted, PIN-gated, and only ever seen by the people who need it.</h1>
+    <p class="hero-sub" style="max-width: 760px;">Most club management tools treat allergies and emergency instructions like any other text field. All Mighty Sync treats them like what they are: sensitive medical data that needs encryption, access control, and an audit trail - not a spreadsheet column.</p>
+    <div class="trust-row" style="margin-top: 20px; margin-bottom: 24px;">
+      <span class="trust-item">✓ End-to-end encrypted</span>
+      <span class="trust-item">✓ PIN-gated access</span>
+      <span class="trust-item">✓ Full audit trail</span>
+    </div>
+    <a href="/#contact-section" class="btn-demo" data-track="request_demo_click" data-track-source="health-safety-page-intro">Request a Demo</a>
+  </div>
+</section>
+
+<section class="features-section fade-section" id="features-section">
+  <div class="container">
+    <div class="section-label">HOW IT WORKS</div>
+    <h2 class="section-heading">Built for the way medical data actually needs to be handled</h2>
+    <div class="roles-grid">
+      <div class="role-card">
+        <h3>End-to-end encryption</h3>
+        <p class="role-intro">Every health and safety record is encrypted using pgp_sym_encrypt, with the encryption key held in a dedicated vault - never stored alongside the data it protects.</p>
+      </div>
+      <div class="role-card">
+        <h3>PIN-gated access</h3>
+        <p class="role-intro">Encryption alone isn't the whole story. Only authorized users who enter the correct PIN can view or edit a health record, even if they otherwise have access to the student's profile.</p>
+      </div>
+      <div class="role-card">
+        <h3>Full audit trail</h3>
+        <p class="role-intro">Every single access to a health record is logged - who looked at what, and when. Nothing about who has viewed a child's medical information is left to guesswork.</p>
+      </div>
+      <div class="role-card">
+        <h3>Captured at invite time</h3>
+        <p class="role-intro">Medical information can be entered before a student's account even exists. It's encrypted the instant it's submitted and automatically carried over the moment registration is completed.</p>
+      </div>
+      <div class="role-card">
+        <h3>Dependent children, handled atomically</h3>
+        <p class="role-intro">For young children who never register themselves, health data is written atomically at account creation - so there's never a window where the account exists without it.</p>
+      </div>
+      <div class="role-card">
+        <h3>Editable after onboarding, no exceptions</h3>
+        <p class="role-intro">Data entered at invite time isn't locked in a special state. It's fully editable afterward through the same admin and parent screens used for every other student record.</p>
+      </div>
+      <div class="role-card">
+        <h3>Pre-class and pre-event alerts</h3>
+        <p class="role-intro">Teachers and admins get an alert before a class or event if a specific child's medical needs require attention - so it's surfaced automatically, not something someone has to remember to check.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="problem-section fade-section">
+  <div class="container">
+    <div class="section-label">WHAT'S RECORDED</div>
+    <h2 class="section-heading">Two tiers of access, matched to how sensitive the field actually is</h2>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 28px;">
+      <div style="background: rgba(254, 251, 240, 0.82); border: 1px solid var(--border); border-radius: 20px; padding: 32px;">
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 6px; color: var(--ink);">Visible to authorized parents &amp; admins</h3>
+        <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;">The information a teacher or coach may need to act on quickly.</p>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Allergies - name, severity, emergency action, medication location</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">General health notes</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Emergency instructions</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Medication details</li>
+        </ul>
+      </div>
+      <div style="background: rgba(254, 251, 240, 0.82); border: 1px solid var(--border); border-radius: 20px; padding: 32px;">
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 6px; color: var(--ink);">Admin-only</h3>
+        <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;">More sensitive history, restricted to organization admins.</p>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Blood type</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Diagnoses</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Regular medication</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Fractures, injuries, operations &amp; hospitalizations</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Staff notes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq-section fade-section" id="faq-section">
+  <div class="container">
+    <h2 class="section-heading">FAQ's</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>How is health and safety data protected?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Every health and safety record is encrypted end-to-end using pgp_sym_encrypt with a key stored in a dedicated vault, not alongside the data itself. On top of encryption, access is PIN-gated - only authorized users who enter the correct PIN can view or edit a record - and every access is logged in a full audit trail.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>Who can see a student's medical information?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Access is role-based and PIN-gated. Standard fields (allergies, health notes, emergency instructions, medication details) are visible to authorized parents and admins. A smaller set of admin-only fields - blood type, diagnoses, regular medication, and history of fractures, injuries, operations or hospitalizations - is restricted to admins alone.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>Can medical information be collected before a student's account exists?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Yes. Health and safety data can be captured at invite time, before the student account is even created. It's encrypted the moment it's entered and automatically transferred to the student's record once registration is completed - no re-entry required.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>How does this work for young children who don't register themselves?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>For dependent children - typically young kids who never create their own account - health data is written atomically at account creation, alongside the account itself. There's no special-cased behavior afterward: it's fully editable through the same admin and parent screens as any other student record.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>Do teachers get warned about a child's medical needs before class?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Yes. Teachers and admins receive an alert before a class or event if a specific child's medical needs require attention, so nothing depends on someone remembering to check a file in advance.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta fade-section">
+  <div class="container">
+    <h2>Give parents a reason to trust you with more than attendance</h2>
+    <p>See how encrypted, PIN-gated health records fit into the rest of your organization's setup - no obligation, no setup required to talk it through.</p>
+    <div class="cta-btns">
+      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-track="request_demo_click" data-track-source="health-safety-page-final-cta">Request a Demo</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div class="footer-col footer-col--brand">
+        <div class="footer-brand-row">
+          <img src="/images/logo.svg" alt="All Mighty Sync" class="footer-logo" width="375" height="375" loading="lazy" />
+          <span class="footer-brand-name">All Mighty Sync</span>
+        </div>
+        <p class="footer-tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Product</div>
+        <ul class="footer-links">
+          <li><a href="/#features-section">Features</a></li>
+          <li><a href="/#roles-section">Roles</a></li>
+          <li><a href="/#get-started-section">Get Started</a></li>
+          <li><a href="/#faq-section">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links footer-links--plain">
+          <li><a href="mailto:info@allmightysync.com">info@allmightysync.com</a></li>
+          <li><a href="tel:+38761712776">+387 61 71 27 76</a></li>
+          <li>Sarajevo, Bosnia and Herzegovina</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-industries">
+      <div class="footer-col-title">Industries We Serve</div>
+      <div class="footer-industries-list">
+        <a href="/football-club-management-software/">Football Clubs &amp; Academies</a>
+        <a href="/dance-studio-management-software/">Dance Studios</a>
+        <a href="/drama-school-management-software/">Drama Schools</a>
+        <a href="/music-school-management-software/">Music Schools</a>
+        <a href="/martial-arts-club-management-software/">Martial Arts Clubs</a>
+        <a href="/language-school-management-software/">Language Schools</a>
+        <a href="/art-school-management-software/">Art Schools</a>
+        <a href="/coding-robotics-management-software/">Coding &amp; Robotics</a>
+        <a href="/basketball-club-management-software/">Basketball Clubs</a>
+        <a href="/volleyball-club-management-software/">Volleyball Clubs</a>
+        <a href="/tennis-academy-management-software/">Tennis Academies</a>
+        <a href="/swimming-club-management-software/">Swimming Clubs</a>
+        <a href="/gymnastics-club-management-software/">Gymnastics Clubs</a>
+        <a href="/tutoring-center-management-software/">Tutoring Centers</a>
+        <a href="/after-school-activity-management-software/">After-School Programs</a>
+        <a href="/childrens-activity-center-management-software/">Children's Activity Centers</a>
+        <a href="/multi-sport-academy-management-software/">Multi-Sport Academies</a>
+      </div>
+    </div>
+    <div class="footer-industries">
+      <div class="footer-col-title">Platform</div>
+      <div class="footer-industries-list">
+        <a href="/student-portfolio/">Student Portfolios</a>
+        <a href="/health-and-safety/">Health &amp; Safety</a>
+        <a href="/safety-and-compliance/">Safety &amp; Compliance</a>
+        <a href="/messaging-and-communication/">Communication</a>
+        <a href="/payments-and-finance/">Payments &amp; Finance</a>
+        <a href="/for-networks/">For Networks &amp; Franchises</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-partners">
+        <span class="partners-label">Supported by</span>
+        <a href="https://f787.ba/" target="_blank" rel="noopener noreferrer">
+          <div class="partner-logo-dark" id="foundation-787-logo">
+            <img src="/images/foundation-787-logo.svg" alt="Foundation 787" width="142" height="142" loading="lazy" />
+          </div>
+        </a>
+        <a href="https://www.corebridge.ba/" target="_blank" rel="noopener noreferrer">
+          <div class="partner-logo-dark" id="corebridge-logo">
+            <img src="/images/corebridge-logo.svg" alt="Core Bridge" width="651" height="400" loading="lazy" />
+          </div>
+        </a>
+      </div>
+      <div class="footer-bottom-right">
+        <span class="copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
+        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;">Privacy Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="consent-banner" class="consent-banner" hidden>
+  <div class="consent-banner-text">
+    We use analytics cookies to understand how visitors use this site. See our <a href="/privacy-policy/">Privacy Policy</a>.
+  </div>
+  <div class="consent-banner-actions">
+    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject">Reject</button>
+    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept">Accept</button>
+  </div>
+</div>
+
+<script src="/js/consent.min.js?v=1" defer></script>
+<script src="/js/script.min.js?v=17" defer></script>
+</body>
+</html>

@@ -31,6 +31,67 @@ function renderPage(page) {
     )
     .join("\n");
 
+  const peoplePlural = page.peoplePlural || "students";
+
+  const competenciesHtml = page.competencies
+    ? `
+<section class="problem-section fade-section">
+  <div class="container">
+    <div class="section-label">WHAT ${escapeHtml((page.trackLabel || page.h1.split(" ")[0]).toUpperCase())} PROGRAMS TRACK</div>
+    <h2 class="section-heading">Assessment categories built for this discipline</h2>
+    <div class="trust-row">${page.competencies.map((c) => `
+      <span class="trust-item">${escapeHtml(c)}</span>`).join("")}
+    </div>
+    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;">These are part of All Mighty Sync's pre-built assessment library, so you're not starting from a blank spreadsheet. Every result becomes a dated record that feeds each ${peoplePlural.slice(0, -1)}'s development portfolio - benchmark tier, progress graph and all.</p>
+  </div>
+</section>`
+    : "";
+
+  const portfolioHtml = page.competencies
+    ? `
+<section class="features-section fade-section">
+  <div class="container">
+    <div class="section-label">PORTFOLIO &amp; CV</div>
+    <h2 class="section-heading">A development record every ${peoplePlural.slice(0, -1)} can carry with them</h2>
+    <p class="hero-sub" style="max-width: 760px;">Results are graded against age- and sex-banded benchmarks, tracked over time with automatic progress graphs, and exportable as a presentable, CV-style PDF - useful for tryouts, auditions or applications. <a href="/student-portfolio/" style="color: var(--orange);">See the full portfolio system &rarr;</a></p>
+  </div>
+</section>`
+    : `
+<section class="features-section fade-section">
+  <div class="container">
+    <div class="section-label">PORTFOLIO &amp; CV</div>
+    <h2 class="section-heading">Define your own assessment categories, not somebody else's template</h2>
+    <p class="hero-sub" style="max-width: 760px;">All Mighty Sync doesn't ship a fixed portfolio template for every discipline. Use the Custom Test Builder to define exactly what you track, and every result becomes a dated record in a benchmarked, exportable portfolio for each ${peoplePlural.slice(0, -1)}. <a href="/student-portfolio/" style="color: var(--orange);">See the full portfolio system &rarr;</a></p>
+  </div>
+</section>`;
+
+  const adminsParentsHtml = `
+<section class="problem-section fade-section">
+  <div class="container">
+    <div class="section-label">FOR EVERYONE INVOLVED</div>
+    <h2 class="section-heading">Built for admins running the program and parents following along</h2>
+    <div class="roles-grid">
+      <div class="role-card">
+        <h3>For admins</h3>
+        <p class="role-intro">Attendance, scheduling, substitutions, groups and payments - run from one dashboard instead of switching between a spreadsheet, a group chat and a folder of paperwork.</p>
+      </div>
+      <div class="role-card">
+        <h3>For parents</h3>
+        <p class="role-intro">Real-time visibility into schedules, attendance and progress, with push notifications for changes - and access that starts the moment your organization sends an invitation, no separate sign-up needed.</p>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+  const healthSafetyHtml = `
+<section class="features-section fade-section">
+  <div class="container">
+    <div class="section-label">HEALTH &amp; SAFETY</div>
+    <h2 class="section-heading">Medical information, encrypted and PIN-gated</h2>
+    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;">Allergies, emergency instructions and medical notes are encrypted end-to-end and only visible to authorized, PIN-verified users, with every access logged. <a href="/health-and-safety/" style="color: var(--orange);">See how health &amp; safety records work &rarr;</a></p>
+  </div>
+</section>`;
+
   const faqHtml = page.faq
     .map(
       (item, i) => `
@@ -171,6 +232,10 @@ ${JSON.stringify(jsonLd, null, 2)}
     </div>
   </div>
 </section>
+${competenciesHtml}
+${portfolioHtml}
+${adminsParentsHtml}
+${healthSafetyHtml}
 
 <section class="faq-section fade-section" id="faq-section">
   <div class="container">
@@ -238,6 +303,17 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="/after-school-activity-management-software/">After-School Programs</a>
         <a href="/childrens-activity-center-management-software/">Children's Activity Centers</a>
         <a href="/multi-sport-academy-management-software/">Multi-Sport Academies</a>
+      </div>
+    </div>
+    <div class="footer-industries">
+      <div class="footer-col-title">Platform</div>
+      <div class="footer-industries-list">
+        <a href="/student-portfolio/">Student Portfolios</a>
+        <a href="/health-and-safety/">Health &amp; Safety</a>
+        <a href="/safety-and-compliance/">Safety &amp; Compliance</a>
+        <a href="/messaging-and-communication/">Communication</a>
+        <a href="/payments-and-finance/">Payments &amp; Finance</a>
+        <a href="/for-networks/">For Networks &amp; Franchises</a>
       </div>
     </div>
     <div class="footer-bottom">
