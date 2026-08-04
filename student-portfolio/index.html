@@ -102,35 +102,40 @@
       <span class="brand-text">All Mighty Sync</span>
     </a>
     <div class="nav-links">
-      <a href="/#features-section" data-track="feature_navigation_click" data-track-source="portfolio-page-nav">FEATURES</a>
-      <a href="/#roles-section" data-track="audience_navigation_click" data-track-source="portfolio-page-nav">ROLES</a>
-      <a href="/#contact-section" data-track="contact_click" data-track-source="portfolio-page-nav">CONTACT</a>
+      <a href="/#features-section" data-i18n="sp.nav.features" data-track="feature_navigation_click" data-track-source="portfolio-page-nav">FEATURES</a>
+      <a href="/#roles-section" data-i18n="sp.nav.roles" data-track="audience_navigation_click" data-track-source="portfolio-page-nav">ROLES</a>
+      <a href="/#contact-section" data-i18n="sp.nav.contact" data-track="contact_click" data-track-source="portfolio-page-nav">CONTACT</a>
+      <div class="lang-switcher" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="bs">BH</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="de">DE</button>
+      </div>
     </div>
   </div>
 </nav>
 
 <section class="problem-section" style="padding-top: 64px;">
   <div class="container">
-    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);">Home</a> &rsaquo; Student Portfolio</p>
-    <div class="section-label">STUDENT DEVELOPMENT</div>
-    <h1 class="section-heading">A development portfolio built on real benchmarks, not just a folder of notes.</h1>
-    <p class="hero-sub" style="max-width: 760px;">Every assessment - a sprint time, a technique rating, a EUROFIT test - becomes a permanent, dated record that feeds a portfolio built specifically for that student's discipline. Not a generic profile page: a structured, benchmark-graded history that a parent can trust and a student can carry into an audition, a tryout, or a university application.</p>
-    <a href="/#contact-section" class="btn-demo" data-track="request_demo_click" data-track-source="portfolio-page-intro">Request a Demo</a>
+    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);" data-i18n="sp.breadcrumb.home">Home</a> &rsaquo; <span data-i18n="page.student-portfolio.breadcrumbLabel">Student Portfolio</span></p>
+    <div class="section-label" data-i18n="page.student-portfolio.heroLabel">STUDENT DEVELOPMENT</div>
+    <h1 class="section-heading" data-i18n="page.student-portfolio.h1">A development portfolio built on real benchmarks, not just a folder of notes.</h1>
+    <p class="hero-sub" style="max-width: 760px;" data-i18n="page.student-portfolio.heroBody">Every assessment - a sprint time, a technique rating, a EUROFIT test - becomes a permanent, dated record that feeds a portfolio built specifically for that student's discipline. Not a generic profile page: a structured, benchmark-graded history that a parent can trust and a student can carry into an audition, a tryout, or a university application.</p>
+    <a href="/#contact-section" class="btn-demo" data-i18n="access.cta" data-track="request_demo_click" data-track-source="portfolio-page-intro">Request a Demo</a>
   </div>
 </section>
 
 <section class="features-section fade-section" id="features-section">
   <div class="container">
-    <div class="section-label">ARCHITECTURE</div>
-    <h2 class="section-heading">One portfolio per student, per organization, per discipline</h2>
+    <div class="section-label" data-i18n="page.student-portfolio.archLabel">ARCHITECTURE</div>
+    <h2 class="section-heading" data-i18n="page.student-portfolio.archHeading">One portfolio per student, per organization, per discipline</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>Never merged across schools</h3>
-        <p class="role-intro">Each student has a separate portfolio for every organization and discipline they're part of. A football portfolio at one club and a dance portfolio at another stay completely distinct.</p>
+        <h3 data-i18n="page.student-portfolio.feature1.title">Never merged across schools</h3>
+        <p class="role-intro" data-i18n="page.student-portfolio.feature1.body">Each student has a separate portfolio for every organization and discipline they're part of. A football portfolio at one club and a dance portfolio at another stay completely distinct.</p>
       </div>
       <div class="role-card">
-        <h3>The student's choice when they move</h3>
-        <p class="role-intro">If a student changes schools within the same discipline, their portfolio history can transfer with them or be archived and restarted - whichever they choose.</p>
+        <h3 data-i18n="page.student-portfolio.feature2.title">The student's choice when they move</h3>
+        <p class="role-intro" data-i18n="page.student-portfolio.feature2.body">If a student changes schools within the same discipline, their portfolio history can transfer with them or be archived and restarted - whichever they choose.</p>
       </div>
     </div>
   </div>
@@ -138,17 +143,17 @@
 
 <section class="problem-section fade-section">
   <div class="container">
-    <div class="section-label">ASSESSMENT LIBRARY</div>
-    <h2 class="section-heading">Pre-built templates for ten disciplines, with real-world scoring units</h2>
-    <p class="hero-sub" style="max-width: 760px;">All Mighty Sync ships with ready-to-use assessment templates for Football, Basketball, Dance, Drama/Acting, Martial Arts, Athletics, Music, Language, Art, and Coding &amp; Robotics. Each discipline has its own categories, competencies and test templates, scored in whatever unit actually fits: time in seconds, distance in cm/m, count, a 1-10 or 1-100 rating, pass/fail, text, or video evidence.</p>
+    <div class="section-label" data-i18n="page.student-portfolio.libraryLabel">ASSESSMENT LIBRARY</div>
+    <h2 class="section-heading" data-i18n="page.student-portfolio.libraryHeading">Pre-built templates for ten disciplines, with real-world scoring units</h2>
+    <p class="hero-sub" style="max-width: 760px;" data-i18n="page.student-portfolio.libraryBody">All Mighty Sync ships with ready-to-use assessment templates for Football, Basketball, Dance, Drama/Acting, Martial Arts, Athletics, Music, Language, Art, and Coding &amp; Robotics. Each discipline has its own categories, competencies and test templates, scored in whatever unit actually fits: time in seconds, distance in cm/m, count, a 1-10 or 1-100 rating, pass/fail, text, or video evidence.</p>
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 28px;">
       <div style="background: rgba(254, 251, 240, 0.82); border: 1px solid var(--border); border-radius: 20px; padding: 32px;">
-        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 6px; color: var(--ink);">Competency benchmarks</h3>
-        <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">Age- and sex-banded reference scores automatically grade a raw result into a tier - Excellent, Good, Average or Below Average - so every result is put in context, not left as a bare number.</p>
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 6px; color: var(--ink);" data-i18n="page.student-portfolio.benchmarks.title">Competency benchmarks</h3>
+        <p style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.student-portfolio.benchmarks.body">Age- and sex-banded reference scores automatically grade a raw result into a tier - Excellent, Good, Average or Below Average - so every result is put in context, not left as a bare number.</p>
       </div>
       <div style="background: rgba(254, 251, 240, 0.82); border: 1px solid var(--border); border-radius: 20px; padding: 32px;">
-        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 6px; color: var(--ink);">Percentile calculator</h3>
-        <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">Percentile bands are computed from your own organization's recorded results, so "excellent" is defined by actual performance data at your school - not an invented number.</p>
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 6px; color: var(--ink);" data-i18n="page.student-portfolio.percentile.title">Percentile calculator</h3>
+        <p style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.student-portfolio.percentile.body">Percentile bands are computed from your own organization's recorded results, so "excellent" is defined by actual performance data at your school - not an invented number.</p>
       </div>
     </div>
   </div>
@@ -156,16 +161,16 @@
 
 <section class="features-section fade-section">
   <div class="container">
-    <div class="section-label">PHYSICAL ASSESSMENT</div>
-    <h2 class="section-heading">The EUROFIT battery, built in</h2>
+    <div class="section-label" data-i18n="page.student-portfolio.eurofitLabel">PHYSICAL ASSESSMENT</div>
+    <h2 class="section-heading" data-i18n="page.student-portfolio.eurofitHeading">The EUROFIT battery, built in</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>9 tests, plus body metrics</h3>
-        <p class="role-intro">Balance beam, hand tapping, sit and reach, standing broad jump, grip strength, sit-ups, bent arm hang, the 20m shuttle run and the beep test - alongside height, weight and BMI.</p>
+        <h3 data-i18n="page.student-portfolio.feature3.title">9 tests, plus body metrics</h3>
+        <p class="role-intro" data-i18n="page.student-portfolio.feature3.body">Balance beam, hand tapping, sit and reach, standing broad jump, grip strength, sit-ups, bent arm hang, the 20m shuttle run and the beep test - alongside height, weight and BMI.</p>
       </div>
       <div class="role-card">
-        <h3>Benchmarked against published norms</h3>
-        <p class="role-intro">Results convert to age- and sex-banded percentiles, referenced against published international norms where available (Tomkinson et al., roughly 2.8 million performances across 30 countries).</p>
+        <h3 data-i18n="page.student-portfolio.feature4.title">Benchmarked against published norms</h3>
+        <p class="role-intro" data-i18n="page.student-portfolio.feature4.body">Results convert to age- and sex-banded percentiles, referenced against published international norms where available (Tomkinson et al., roughly 2.8 million performances across 30 countries).</p>
       </div>
     </div>
   </div>
@@ -173,28 +178,28 @@
 
 <section class="problem-section fade-section">
   <div class="container">
-    <div class="section-label">CUSTOM TEST BUILDER</div>
-    <h2 class="section-heading">Not in the library? Define it yourself, inline</h2>
-    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;">For disciplines the pre-built library doesn't cover, admins can define a completely new discipline, competency, test template and benchmark bands in one inline workflow - without waiting on anyone to build it for them.</p>
+    <div class="section-label" data-i18n="page.student-portfolio.customLabel">CUSTOM TEST BUILDER</div>
+    <h2 class="section-heading" data-i18n="page.student-portfolio.customHeading">Not in the library? Define it yourself, inline</h2>
+    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;" data-i18n="page.student-portfolio.customBody">For disciplines the pre-built library doesn't cover, admins can define a completely new discipline, competency, test template and benchmark bands in one inline workflow - without waiting on anyone to build it for them.</p>
   </div>
 </section>
 
 <section class="features-section fade-section">
   <div class="container">
-    <div class="section-label">PROGRESS OVER TIME</div>
-    <h2 class="section-heading">Every assessment is permanent, dated, and feeds the bigger picture</h2>
+    <div class="section-label" data-i18n="page.student-portfolio.progressLabel">PROGRESS OVER TIME</div>
+    <h2 class="section-heading" data-i18n="page.student-portfolio.progressHeading">Every assessment is permanent, dated, and feeds the bigger picture</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>Permanent, dated records</h3>
-        <p class="role-intro">Every assessment creates a permanent record with a date and a value - nothing gets overwritten, so the full history is always there.</p>
+        <h3 data-i18n="page.student-portfolio.feature5.title">Permanent, dated records</h3>
+        <p class="role-intro" data-i18n="page.student-portfolio.feature5.body">Every assessment creates a permanent record with a date and a value - nothing gets overwritten, so the full history is always there.</p>
       </div>
       <div class="role-card">
-        <h3>Automatic progress graphs</h3>
-        <p class="role-intro">Progress graphs are generated automatically per competency over time, turning a list of results into a visible trend.</p>
+        <h3 data-i18n="page.student-portfolio.feature6.title">Automatic progress graphs</h3>
+        <p class="role-intro" data-i18n="page.student-portfolio.feature6.body">Progress graphs are generated automatically per competency over time, turning a list of results into a visible trend.</p>
       </div>
       <div class="role-card">
-        <h3>Strengths &amp; trend indicators</h3>
-        <p class="role-intro">Top strengths and areas for improvement are calculated from current data, with a clear Improving / Stable / Declining indicator per competency.</p>
+        <h3 data-i18n="page.student-portfolio.feature7.title">Strengths &amp; trend indicators</h3>
+        <p class="role-intro" data-i18n="page.student-portfolio.feature7.body">Top strengths and areas for improvement are calculated from current data, with a clear Improving / Stable / Declining indicator per competency.</p>
       </div>
     </div>
   </div>
@@ -202,20 +207,20 @@
 
 <section class="problem-section fade-section">
   <div class="container">
-    <div class="section-label">WHAT EACH PERSON SEES</div>
-    <h2 class="section-heading">The same data, shaped for who's looking at it</h2>
+    <div class="section-label" data-i18n="page.student-portfolio.viewsLabel">WHAT EACH PERSON SEES</div>
+    <h2 class="section-heading" data-i18n="page.student-portfolio.viewsHeading">The same data, shaped for who's looking at it</h2>
     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; margin-top: 28px;">
       <div style="background: rgba(254, 251, 240, 0.82); border: 1px solid var(--border); border-radius: 20px; padding: 28px;">
-        <h3 style="font-size: 17px; font-weight: 700; margin-bottom: 8px; color: var(--ink);">Student view</h3>
-        <p style="font-size: 13px; color: var(--muted); line-height: 1.6;">Current level, top strengths, progress history, achievements, and an evidence gallery of videos and photos.</p>
+        <h3 style="font-size: 17px; font-weight: 700; margin-bottom: 8px; color: var(--ink);" data-i18n="page.student-portfolio.studentView.title">Student view</h3>
+        <p style="font-size: 13px; color: var(--muted); line-height: 1.6;" data-i18n="page.student-portfolio.studentView.body">Current level, top strengths, progress history, achievements, and an evidence gallery of videos and photos.</p>
       </div>
       <div style="background: rgba(254, 251, 240, 0.82); border: 1px solid var(--border); border-radius: 20px; padding: 28px;">
-        <h3 style="font-size: 17px; font-weight: 700; margin-bottom: 8px; color: var(--ink);">Parent view</h3>
-        <p style="font-size: 13px; color: var(--muted); line-height: 1.6;">Real-time access to the full portfolio, including benchmark progression, teacher notes and assessment history.</p>
+        <h3 style="font-size: 17px; font-weight: 700; margin-bottom: 8px; color: var(--ink);" data-i18n="page.student-portfolio.parentView.title">Parent view</h3>
+        <p style="font-size: 13px; color: var(--muted); line-height: 1.6;" data-i18n="page.student-portfolio.parentView.body">Real-time access to the full portfolio, including benchmark progression, teacher notes and assessment history.</p>
       </div>
       <div style="background: rgba(254, 251, 240, 0.82); border: 1px solid var(--border); border-radius: 20px; padding: 28px;">
-        <h3 style="font-size: 17px; font-weight: 700; margin-bottom: 8px; color: var(--ink);">PDF export</h3>
-        <p style="font-size: 13px; color: var(--muted); line-height: 1.6;">A presentable, CV-style document covering all of the above - suitable for auditions, university applications, club tryouts or competition submissions.</p>
+        <h3 style="font-size: 17px; font-weight: 700; margin-bottom: 8px; color: var(--ink);" data-i18n="page.student-portfolio.pdfView.title">PDF export</h3>
+        <p style="font-size: 13px; color: var(--muted); line-height: 1.6;" data-i18n="page.student-portfolio.pdfView.body">A presentable, CV-style document covering all of the above - suitable for auditions, university applications, club tryouts or competition submissions.</p>
       </div>
     </div>
   </div>
@@ -223,20 +228,20 @@
 
 <section class="features-section fade-section">
   <div class="container">
-    <div class="section-label">FOR TEACHERS</div>
-    <h2 class="section-heading">Assess a whole group in minutes, not one profile at a time</h2>
+    <div class="section-label" data-i18n="page.student-portfolio.teachersLabel">FOR TEACHERS</div>
+    <h2 class="section-heading" data-i18n="page.student-portfolio.teachersHeading">Assess a whole group in minutes, not one profile at a time</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>Bulk assessment entry</h3>
-        <p class="role-intro">Select a session and a test, see every student in the group in a spreadsheet-style list, and enter scores quickly - with the input type matched to the unit: number field, slider, toggle or text.</p>
+        <h3 data-i18n="page.student-portfolio.feature8.title">Bulk assessment entry</h3>
+        <p class="role-intro" data-i18n="page.student-portfolio.feature8.body">Select a session and a test, see every student in the group in a spreadsheet-style list, and enter scores quickly - with the input type matched to the unit: number field, slider, toggle or text.</p>
       </div>
       <div class="role-card">
-        <h3>Evidence uploads</h3>
-        <p class="role-intro">Attach optional video or photo evidence per student alongside the score, building the evidence gallery that shows up in their portfolio.</p>
+        <h3 data-i18n="page.student-portfolio.feature9.title">Evidence uploads</h3>
+        <p class="role-intro" data-i18n="page.student-portfolio.feature9.body">Attach optional video or photo evidence per student alongside the score, building the evidence gallery that shows up in their portfolio.</p>
       </div>
       <div class="role-card">
-        <h3>Individual assessment mode</h3>
-        <p class="role-intro">For one-off assessments outside the group context, switch to individual mode to log a single student's result on its own.</p>
+        <h3 data-i18n="page.student-portfolio.feature10.title">Individual assessment mode</h3>
+        <p class="role-intro" data-i18n="page.student-portfolio.feature10.body">For one-off assessments outside the group context, switch to individual mode to log a single student's result on its own.</p>
       </div>
     </div>
   </div>
@@ -244,31 +249,31 @@
 
 <section class="faq-section fade-section" id="faq-section">
   <div class="container">
-    <h2 class="section-heading">FAQ's</h2>
+    <h2 class="section-heading" data-i18n="sp.faq.heading">FAQ's</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Does a student's portfolio move with them if they change schools?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Each student has a portfolio per organization per discipline - portfolios never merge across schools automatically. If a student moves to a new school in the same discipline, they choose whether to transfer their portfolio history or archive it and start fresh.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.student-portfolio.faq1.q">Does a student's portfolio move with them if they change schools?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.student-portfolio.faq1.a">Each student has a portfolio per organization per discipline - portfolios never merge across schools automatically. If a student moves to a new school in the same discipline, they choose whether to transfer their portfolio history or archive it and start fresh.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>What is the EUROFIT battery?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>EUROFIT is a built-in 9-test physical assessment battery - balance beam, hand tapping, sit and reach, standing broad jump, grip strength, sit-ups, bent arm hang, 20m shuttle run and the beep test - plus height, weight and BMI. Results convert to age- and sex-banded percentiles, referenced against published international norms where available (Tomkinson et al., roughly 2.8 million performances across 30 countries).</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.student-portfolio.faq2.q">What is the EUROFIT battery?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.student-portfolio.faq2.a">EUROFIT is a built-in 9-test physical assessment battery - balance beam, hand tapping, sit and reach, standing broad jump, grip strength, sit-ups, bent arm hang, 20m shuttle run and the beep test - plus height, weight and BMI. Results convert to age- and sex-banded percentiles, referenced against published international norms where available (Tomkinson et al., roughly 2.8 million performances across 30 countries).</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>What if my discipline isn't in the pre-built library?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Admins can use the Custom Test Builder to define a completely new discipline, competency, test template and benchmark bands in one inline workflow - no need to wait on a pre-built template.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.student-portfolio.faq3.q">What if my discipline isn't in the pre-built library?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.student-portfolio.faq3.a">Admins can use the Custom Test Builder to define a completely new discipline, competency, test template and benchmark bands in one inline workflow - no need to wait on a pre-built template.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>How are results graded into a tier like Excellent or Good?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Competency benchmarks are age- and sex-banded reference scores that automatically grade a raw result into a tier - Excellent, Good, Average or Below Average. A percentile calculator computes real bands from your own organization's recorded results, so what counts as "excellent" is defined by actual performance data, not invented numbers.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.student-portfolio.faq4.q">How are results graded into a tier like Excellent or Good?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.student-portfolio.faq4.a">Competency benchmarks are age- and sex-banded reference scores that automatically grade a raw result into a tier - Excellent, Good, Average or Below Average. A percentile calculator computes real bands from your own organization's recorded results, so what counts as "excellent" is defined by actual performance data, not invented numbers.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Can parents see the full portfolio in real time?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Yes. Parents have real-time access to their child's full portfolio, including benchmark progression, teacher notes and assessment history - the same data the student and their teachers see.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.student-portfolio.faq5.q">Can parents see the full portfolio in real time?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.student-portfolio.faq5.a">Yes. Parents have real-time access to their child's full portfolio, including benchmark progression, teacher notes and assessment history - the same data the student and their teachers see.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Can the portfolio be exported for auditions or applications?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Yes. The portfolio exports as a presentable, CV-style PDF covering current level, strengths, progress history and achievements - suitable for auditions, university applications, club tryouts or competition submissions.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.student-portfolio.faq6.q">Can the portfolio be exported for auditions or applications?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.student-portfolio.faq6.a">Yes. The portfolio exports as a presentable, CV-style PDF covering current level, strengths, progress history and achievements - suitable for auditions, university applications, club tryouts or competition submissions.</p></div>
       </div>
     </div>
   </div>
@@ -276,10 +281,10 @@
 
 <section class="final-cta fade-section">
   <div class="container">
-    <h2>See a real portfolio built from real benchmarks</h2>
-    <p>Request a demo and see how assessment templates, EUROFIT and progress tracking fit your discipline specifically.</p>
+    <h2 data-i18n="page.student-portfolio.ctaHeading">See a real portfolio built from real benchmarks</h2>
+    <p data-i18n="page.student-portfolio.ctaBody">Request a demo and see how assessment templates, EUROFIT and progress tracking fit your discipline specifically.</p>
     <div class="cta-btns">
-      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-track="request_demo_click" data-track-source="portfolio-page-final-cta">Request a Demo</a>
+      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-i18n="access.cta" data-track="request_demo_click" data-track-source="portfolio-page-final-cta">Request a Demo</a>
     </div>
   </div>
 </section>
@@ -292,62 +297,62 @@
           <img src="/images/logo.svg" alt="All Mighty Sync" class="footer-logo" width="375" height="375" loading="lazy" />
           <span class="footer-brand-name">All Mighty Sync</span>
         </div>
-        <p class="footer-tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
       </div>
       <div class="footer-col">
-        <div class="footer-col-title">Product</div>
+        <div class="footer-col-title" data-i18n="footer.col.product">Product</div>
         <ul class="footer-links">
-          <li><a href="/#features-section">Features</a></li>
-          <li><a href="/#roles-section">Roles</a></li>
-          <li><a href="/#get-started-section">Get Started</a></li>
-          <li><a href="/#faq-section">FAQ</a></li>
+          <li><a href="/#features-section" data-i18n="sp.footer.features">Features</a></li>
+          <li><a href="/#roles-section" data-i18n="sp.footer.roles">Roles</a></li>
+          <li><a href="/#get-started-section" data-i18n="sp.footer.getStarted">Get Started</a></li>
+          <li><a href="/#faq-section" data-i18n="footer.faq">FAQ</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <div class="footer-col-title">Contact</div>
+        <div class="footer-col-title" data-i18n="footer.col.contact">Contact</div>
         <ul class="footer-links footer-links--plain">
           <li><a href="mailto:info@allmightysync.com">info@allmightysync.com</a></li>
           <li><a href="tel:+38761712776">+387 61 71 27 76</a></li>
-          <li>Sarajevo, Bosnia and Herzegovina</li>
+          <li data-i18n="contact.locationValue">Sarajevo, Bosnia and Herzegovina</li>
         </ul>
       </div>
     </div>
     <div class="footer-industries">
-      <div class="footer-col-title">Industries We Serve</div>
+      <div class="footer-col-title" data-i18n="footer.col.industries">Industries We Serve</div>
       <div class="footer-industries-list">
-        <a href="/football-club-management-software/">Football Clubs &amp; Academies</a>
-        <a href="/dance-studio-management-software/">Dance Studios</a>
-        <a href="/drama-school-management-software/">Drama Schools</a>
-        <a href="/music-school-management-software/">Music Schools</a>
-        <a href="/martial-arts-club-management-software/">Martial Arts Clubs</a>
-        <a href="/language-school-management-software/">Language Schools</a>
-        <a href="/art-school-management-software/">Art Schools</a>
-        <a href="/coding-robotics-management-software/">Coding &amp; Robotics</a>
-        <a href="/basketball-club-management-software/">Basketball Clubs</a>
-        <a href="/volleyball-club-management-software/">Volleyball Clubs</a>
-        <a href="/tennis-academy-management-software/">Tennis Academies</a>
-        <a href="/swimming-club-management-software/">Swimming Clubs</a>
-        <a href="/gymnastics-club-management-software/">Gymnastics Clubs</a>
-        <a href="/tutoring-center-management-software/">Tutoring Centers</a>
-        <a href="/after-school-activity-management-software/">After-School Programs</a>
-        <a href="/childrens-activity-center-management-software/">Children's Activity Centers</a>
-        <a href="/multi-sport-academy-management-software/">Multi-Sport Academies</a>
+        <a href="/football-club-management-software/" data-i18n="sp.ind.football">Football Clubs &amp; Academies</a>
+        <a href="/dance-studio-management-software/" data-i18n="sp.ind.dance">Dance Studios</a>
+        <a href="/drama-school-management-software/" data-i18n="sp.ind.drama">Drama Schools</a>
+        <a href="/music-school-management-software/" data-i18n="sp.ind.music">Music Schools</a>
+        <a href="/martial-arts-club-management-software/" data-i18n="sp.ind.martial">Martial Arts Clubs</a>
+        <a href="/language-school-management-software/" data-i18n="sp.ind.language">Language Schools</a>
+        <a href="/art-school-management-software/" data-i18n="sp.ind.art">Art Schools</a>
+        <a href="/coding-robotics-management-software/" data-i18n="sp.ind.coding">Coding &amp; Robotics</a>
+        <a href="/basketball-club-management-software/" data-i18n="sp.ind.basketball">Basketball Clubs</a>
+        <a href="/volleyball-club-management-software/" data-i18n="sp.ind.volleyball">Volleyball Clubs</a>
+        <a href="/tennis-academy-management-software/" data-i18n="sp.ind.tennis">Tennis Academies</a>
+        <a href="/swimming-club-management-software/" data-i18n="sp.ind.swimming">Swimming Clubs</a>
+        <a href="/gymnastics-club-management-software/" data-i18n="sp.ind.gymnastics">Gymnastics Clubs</a>
+        <a href="/tutoring-center-management-software/" data-i18n="sp.ind.tutoring">Tutoring Centers</a>
+        <a href="/after-school-activity-management-software/" data-i18n="sp.ind.afterschool">After-School Programs</a>
+        <a href="/childrens-activity-center-management-software/" data-i18n="sp.ind.childrens">Children's Activity Centers</a>
+        <a href="/multi-sport-academy-management-software/" data-i18n="sp.ind.multisport">Multi-Sport Academies</a>
       </div>
     </div>
     <div class="footer-industries">
-      <div class="footer-col-title">Platform</div>
+      <div class="footer-col-title" data-i18n="footer.col.platform">Platform</div>
       <div class="footer-industries-list">
-        <a href="/student-portfolio/">Student Portfolios</a>
-        <a href="/health-and-safety/">Health &amp; Safety</a>
-        <a href="/safety-and-compliance/">Safety &amp; Compliance</a>
-        <a href="/messaging-and-communication/">Communication</a>
-        <a href="/payments-and-finance/">Payments &amp; Finance</a>
-        <a href="/for-networks/">For Networks &amp; Franchises</a>
+        <a href="/student-portfolio/" data-i18n="sp.plat.portfolio">Student Portfolios</a>
+        <a href="/health-and-safety/" data-i18n="sp.plat.healthSafety">Health &amp; Safety</a>
+        <a href="/safety-and-compliance/" data-i18n="sp.plat.safetyCompliance">Safety &amp; Compliance</a>
+        <a href="/messaging-and-communication/" data-i18n="sp.plat.communication">Communication</a>
+        <a href="/payments-and-finance/" data-i18n="sp.plat.paymentsFinance">Payments &amp; Finance</a>
+        <a href="/for-networks/" data-i18n="sp.plat.forNetworks">For Networks &amp; Franchises</a>
       </div>
     </div>
     <div class="footer-bottom">
       <div class="footer-partners">
-        <span class="partners-label">Supported by</span>
+        <span class="partners-label" data-i18n="footer.supportedBy">Supported by</span>
         <a href="https://f787.ba/" target="_blank" rel="noopener noreferrer">
           <div class="partner-logo-dark" id="foundation-787-logo">
             <img src="/images/foundation-787-logo.svg" alt="Foundation 787" width="142" height="142" loading="lazy" />
@@ -360,24 +365,26 @@
         </a>
       </div>
       <div class="footer-bottom-right">
-        <span class="copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
-        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;">Privacy Policy</a>
+        <span class="copyright" data-i18n="footer.copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
+        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;" data-i18n="footer.privacyPolicy">Privacy Policy</a>
       </div>
     </div>
   </div>
 </footer>
 
 <div id="consent-banner" class="consent-banner" hidden>
-  <div class="consent-banner-text">
+  <div class="consent-banner-text" data-i18n-html="sp.consent.html">
     We use analytics cookies to understand how visitors use this site. See our <a href="/privacy-policy/">Privacy Policy</a>.
   </div>
   <div class="consent-banner-actions">
-    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject">Reject</button>
-    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept">Accept</button>
+    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject" data-i18n="sp.consent.reject">Reject</button>
+    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept" data-i18n="sp.consent.accept">Accept</button>
   </div>
 </div>
 
+<script>window.AMSYNC_PAGE_I18N = {"en":{"page.student-portfolio.breadcrumbLabel":"Student Portfolio","page.student-portfolio.heroLabel":"STUDENT DEVELOPMENT","page.student-portfolio.h1":"A development portfolio built on real benchmarks, not just a folder of notes.","page.student-portfolio.heroBody":"Every assessment - a sprint time, a technique rating, a EUROFIT test - becomes a permanent, dated record that feeds a portfolio built specifically for that student's discipline. Not a generic profile page: a structured, benchmark-graded history that a parent can trust and a student can carry into an audition, a tryout, or a university application.","page.student-portfolio.archLabel":"ARCHITECTURE","page.student-portfolio.archHeading":"One portfolio per student, per organization, per discipline","page.student-portfolio.feature1.title":"Never merged across schools","page.student-portfolio.feature1.body":"Each student has a separate portfolio for every organization and discipline they're part of. A football portfolio at one club and a dance portfolio at another stay completely distinct.","page.student-portfolio.feature2.title":"The student's choice when they move","page.student-portfolio.feature2.body":"If a student changes schools within the same discipline, their portfolio history can transfer with them or be archived and restarted - whichever they choose.","page.student-portfolio.libraryLabel":"ASSESSMENT LIBRARY","page.student-portfolio.libraryHeading":"Pre-built templates for ten disciplines, with real-world scoring units","page.student-portfolio.libraryBody":"All Mighty Sync ships with ready-to-use assessment templates for Football, Basketball, Dance, Drama/Acting, Martial Arts, Athletics, Music, Language, Art, and Coding & Robotics. Each discipline has its own categories, competencies and test templates, scored in whatever unit actually fits: time in seconds, distance in cm/m, count, a 1-10 or 1-100 rating, pass/fail, text, or video evidence.","page.student-portfolio.benchmarks.title":"Competency benchmarks","page.student-portfolio.benchmarks.body":"Age- and sex-banded reference scores automatically grade a raw result into a tier - Excellent, Good, Average or Below Average - so every result is put in context, not left as a bare number.","page.student-portfolio.percentile.title":"Percentile calculator","page.student-portfolio.percentile.body":"Percentile bands are computed from your own organization's recorded results, so \"excellent\" is defined by actual performance data at your school - not an invented number.","page.student-portfolio.eurofitLabel":"PHYSICAL ASSESSMENT","page.student-portfolio.eurofitHeading":"The EUROFIT battery, built in","page.student-portfolio.feature3.title":"9 tests, plus body metrics","page.student-portfolio.feature3.body":"Balance beam, hand tapping, sit and reach, standing broad jump, grip strength, sit-ups, bent arm hang, the 20m shuttle run and the beep test - alongside height, weight and BMI.","page.student-portfolio.feature4.title":"Benchmarked against published norms","page.student-portfolio.feature4.body":"Results convert to age- and sex-banded percentiles, referenced against published international norms where available (Tomkinson et al., roughly 2.8 million performances across 30 countries).","page.student-portfolio.customLabel":"CUSTOM TEST BUILDER","page.student-portfolio.customHeading":"Not in the library? Define it yourself, inline","page.student-portfolio.customBody":"For disciplines the pre-built library doesn't cover, admins can define a completely new discipline, competency, test template and benchmark bands in one inline workflow - without waiting on anyone to build it for them.","page.student-portfolio.progressLabel":"PROGRESS OVER TIME","page.student-portfolio.progressHeading":"Every assessment is permanent, dated, and feeds the bigger picture","page.student-portfolio.feature5.title":"Permanent, dated records","page.student-portfolio.feature5.body":"Every assessment creates a permanent record with a date and a value - nothing gets overwritten, so the full history is always there.","page.student-portfolio.feature6.title":"Automatic progress graphs","page.student-portfolio.feature6.body":"Progress graphs are generated automatically per competency over time, turning a list of results into a visible trend.","page.student-portfolio.feature7.title":"Strengths & trend indicators","page.student-portfolio.feature7.body":"Top strengths and areas for improvement are calculated from current data, with a clear Improving / Stable / Declining indicator per competency.","page.student-portfolio.viewsLabel":"WHAT EACH PERSON SEES","page.student-portfolio.viewsHeading":"The same data, shaped for who's looking at it","page.student-portfolio.studentView.title":"Student view","page.student-portfolio.studentView.body":"Current level, top strengths, progress history, achievements, and an evidence gallery of videos and photos.","page.student-portfolio.parentView.title":"Parent view","page.student-portfolio.parentView.body":"Real-time access to the full portfolio, including benchmark progression, teacher notes and assessment history.","page.student-portfolio.pdfView.title":"PDF export","page.student-portfolio.pdfView.body":"A presentable, CV-style document covering all of the above - suitable for auditions, university applications, club tryouts or competition submissions.","page.student-portfolio.teachersLabel":"FOR TEACHERS","page.student-portfolio.teachersHeading":"Assess a whole group in minutes, not one profile at a time","page.student-portfolio.feature8.title":"Bulk assessment entry","page.student-portfolio.feature8.body":"Select a session and a test, see every student in the group in a spreadsheet-style list, and enter scores quickly - with the input type matched to the unit: number field, slider, toggle or text.","page.student-portfolio.feature9.title":"Evidence uploads","page.student-portfolio.feature9.body":"Attach optional video or photo evidence per student alongside the score, building the evidence gallery that shows up in their portfolio.","page.student-portfolio.feature10.title":"Individual assessment mode","page.student-portfolio.feature10.body":"For one-off assessments outside the group context, switch to individual mode to log a single student's result on its own.","page.student-portfolio.faq1.q":"Does a student's portfolio move with them if they change schools?","page.student-portfolio.faq1.a":"Each student has a portfolio per organization per discipline - portfolios never merge across schools automatically. If a student moves to a new school in the same discipline, they choose whether to transfer their portfolio history or archive it and start fresh.","page.student-portfolio.faq2.q":"What is the EUROFIT battery?","page.student-portfolio.faq2.a":"EUROFIT is a built-in 9-test physical assessment battery - balance beam, hand tapping, sit and reach, standing broad jump, grip strength, sit-ups, bent arm hang, 20m shuttle run and the beep test - plus height, weight and BMI. Results convert to age- and sex-banded percentiles, referenced against published international norms where available (Tomkinson et al., roughly 2.8 million performances across 30 countries).","page.student-portfolio.faq3.q":"What if my discipline isn't in the pre-built library?","page.student-portfolio.faq3.a":"Admins can use the Custom Test Builder to define a completely new discipline, competency, test template and benchmark bands in one inline workflow - no need to wait on a pre-built template.","page.student-portfolio.faq4.q":"How are results graded into a tier like Excellent or Good?","page.student-portfolio.faq4.a":"Competency benchmarks are age- and sex-banded reference scores that automatically grade a raw result into a tier - Excellent, Good, Average or Below Average. A percentile calculator computes real bands from your own organization's recorded results, so what counts as \"excellent\" is defined by actual performance data, not invented numbers.","page.student-portfolio.faq5.q":"Can parents see the full portfolio in real time?","page.student-portfolio.faq5.a":"Yes. Parents have real-time access to their child's full portfolio, including benchmark progression, teacher notes and assessment history - the same data the student and their teachers see.","page.student-portfolio.faq6.q":"Can the portfolio be exported for auditions or applications?","page.student-portfolio.faq6.a":"Yes. The portfolio exports as a presentable, CV-style PDF covering current level, strengths, progress history and achievements - suitable for auditions, university applications, club tryouts or competition submissions.","page.student-portfolio.ctaHeading":"See a real portfolio built from real benchmarks","page.student-portfolio.ctaBody":"Request a demo and see how assessment templates, EUROFIT and progress tracking fit your discipline specifically."},"bs":{"page.student-portfolio.breadcrumbLabel":"Portfolio Polaznika","page.student-portfolio.heroLabel":"RAZVOJ POLAZNIKA","page.student-portfolio.h1":"Razvojni portfolio izgrađen na stvarnim benchmarcima, ne samo fascikla bilješki.","page.student-portfolio.heroBody":"Svaka procjena - sprint vrijeme, ocjena tehnike, EUROFIT test - postaje trajni, datirani zapis koji hrani portfolio izgrađen specifično za disciplinu tog polaznika. Ne generička profilna stranica: strukturirana, benchmark-ocijenjena historija kojoj roditelj može vjerovati i koju polaznik može ponijeti na audiciju, probni trening ili prijavu na univerzitet.","page.student-portfolio.archLabel":"ARHITEKTURA","page.student-portfolio.archHeading":"Jedan portfolio po polazniku, po organizaciji, po disciplini","page.student-portfolio.feature1.title":"Nikada se ne spajaju između škola","page.student-portfolio.feature1.body":"Svaki polaznik ima poseban portfolio za svaku organizaciju i disciplinu čiji je dio. Fudbalski portfolio u jednom klubu i plesni portfolio u drugom ostaju potpuno odvojeni.","page.student-portfolio.feature2.title":"Izbor polaznika kada se seli","page.student-portfolio.feature2.body":"Ako polaznik promijeni školu unutar iste discipline, historija njegovog portfolija može se prenijeti s njim ili arhivirati i ponovo pokrenuti - šta god oni odaberu.","page.student-portfolio.libraryLabel":"BIBLIOTEKA PROCJENA","page.student-portfolio.libraryHeading":"Unaprijed pripremljeni predlošci za deset disciplina, sa stvarnim jedinicama ocjenjivanja","page.student-portfolio.libraryBody":"All Mighty Sync dolazi s gotovim predlošcima procjene za fudbal, košarku, ples, dramu/glumu, borilačke vještine, atletiku, muziku, jezike, likovnu umjetnost i programiranje i robotiku. Svaka disciplina ima vlastite kategorije, kompetencije i predloške testova, ocijenjene u jedinici koja zaista odgovara: vrijeme u sekundama, udaljenost u cm/m, broj, ocjena 1-10 ili 1-100, prošao/nije prošao, tekst ili video dokaz.","page.student-portfolio.benchmarks.title":"Benchmarci kompetencija","page.student-portfolio.benchmarks.body":"Referentni rezultati prilagođeni dobi i spolu automatski ocjenjuju sirovi rezultat u nivo - Odličan, Dobar, Prosječan ili Ispod prosjeka - tako da je svaki rezultat stavljen u kontekst, ne ostavljen kao goli broj.","page.student-portfolio.percentile.title":"Kalkulator percentila","page.student-portfolio.percentile.body":"Percentilni rasponi izračunavaju se iz zabilježenih rezultata vaše vlastite organizacije, tako da je \"odličan\" definisan stvarnim podacima o performansama u vašoj školi - ne izmišljenim brojem.","page.student-portfolio.eurofitLabel":"FIZIČKA PROCJENA","page.student-portfolio.eurofitHeading":"EUROFIT baterija, ugrađena","page.student-portfolio.feature3.title":"9 testova, plus tjelesni pokazatelji","page.student-portfolio.feature3.body":"Ravnotežna greda, tapkanje rukom, sjed i sklek, skok udalj iz mjesta, snaga stiska, trbušnjaci, vis u zgibu, 20m fleksibilni test i beep test - uz visinu, težinu i BMI.","page.student-portfolio.feature4.title":"Benchmarkirano prema objavljenim normama","page.student-portfolio.feature4.body":"Rezultati se pretvaraju u percentile prilagođene dobi i spolu, referencirane prema objavljenim međunarodnim normama gdje su dostupne (Tomkinson et al., otprilike 2,8 miliona performansi u 30 zemalja).","page.student-portfolio.customLabel":"CUSTOM TEST BUILDER","page.student-portfolio.customHeading":"Nije u biblioteci? Definišite sami, direktno u aplikaciji","page.student-portfolio.customBody":"Za discipline koje unaprijed pripremljena biblioteka ne pokriva, administratori mogu definisati potpuno novu disciplinu, kompetenciju, predložak testa i benchmark opsege u jednom inline procesu - bez čekanja da to neko drugi napravi.","page.student-portfolio.progressLabel":"NAPREDAK TOKOM VREMENA","page.student-portfolio.progressHeading":"Svaka procjena je trajna, datirana, i hrani širu sliku","page.student-portfolio.feature5.title":"Trajni, datirani zapisi","page.student-portfolio.feature5.body":"Svaka procjena kreira trajni zapis s datumom i vrijednošću - ništa se ne prepisuje, tako da je puna historija uvijek tu.","page.student-portfolio.feature6.title":"Automatski grafikoni napretka","page.student-portfolio.feature6.body":"Grafikoni napretka generišu se automatski po kompetenciji tokom vremena, pretvarajući listu rezultata u vidljiv trend.","page.student-portfolio.feature7.title":"Snage i indikatori trenda","page.student-portfolio.feature7.body":"Najveće snage i područja za poboljšanje izračunavaju se iz trenutnih podataka, s jasnim indikatorom Poboljšava se / Stabilno / Opada po kompetenciji.","page.student-portfolio.viewsLabel":"ŠTA SVAKA OSOBA VIDI","page.student-portfolio.viewsHeading":"Isti podaci, prilagođeni onome ko gleda","page.student-portfolio.studentView.title":"Pregled polaznika","page.student-portfolio.studentView.body":"Trenutni nivo, najveće snage, historija napretka, dostignuća, i galerija dokaza s videima i fotografijama.","page.student-portfolio.parentView.title":"Pregled roditelja","page.student-portfolio.parentView.body":"Pristup punom portfoliju u realnom vremenu, uključujući benchmark progresiju, bilješke nastavnika i historiju procjena.","page.student-portfolio.pdfView.title":"PDF izvoz","page.student-portfolio.pdfView.body":"Prezentabilan dokument u CV stilu koji pokriva sve navedeno - pogodan za audicije, prijave na univerzitet, probne treninge kluba ili prijave na takmičenja.","page.student-portfolio.teachersLabel":"ZA NASTAVNIKE","page.student-portfolio.teachersHeading":"Procijenite cijelu grupu za nekoliko minuta, ne jedan profil odjednom","page.student-portfolio.feature8.title":"Grupni unos procjena","page.student-portfolio.feature8.body":"Odaberite sesiju i test, vidite svakog polaznika u grupi u listi u stilu tabele, i unesite rezultate brzo - s tipom unosa prilagođenim jedinici: brojčano polje, klizač, prekidač ili tekst.","page.student-portfolio.feature9.title":"Prilaganje dokaza","page.student-portfolio.feature9.body":"Priložite opcioni video ili fotografski dokaz po polazniku uz rezultat, gradeći galeriju dokaza koja se pojavljuje u njihovom portfoliju.","page.student-portfolio.feature10.title":"Pojedinačni način procjene","page.student-portfolio.feature10.body":"Za jednokratne procjene izvan grupnog konteksta, prebacite se na pojedinačni način da zabilježite rezultat jednog polaznika samostalno.","page.student-portfolio.faq1.q":"Da li se portfolio polaznika seli s njim ako promijeni školu?","page.student-portfolio.faq1.a":"Svaki polaznik ima portfolio po organizaciji po disciplini - portfoliji se nikada automatski ne spajaju između škola. Ako polaznik pređe u novu školu unutar iste discipline, bira da li će prenijeti historiju portfolija ili je arhivirati i početi ispočetka.","page.student-portfolio.faq2.q":"Šta je EUROFIT baterija?","page.student-portfolio.faq2.a":"EUROFIT je ugrađena baterija od 9 fizičkih testova - ravnotežna greda, tapkanje rukom, sjed i sklek, skok udalj iz mjesta, snaga stiska, trbušnjaci, vis u zgibu, 20m fleksibilni test i beep test - plus visina, težina i BMI. Rezultati se pretvaraju u percentile prilagođene dobi i spolu, referencirane prema objavljenim međunarodnim normama gdje su dostupne (Tomkinson et al., otprilike 2,8 miliona performansi u 30 zemalja).","page.student-portfolio.faq3.q":"Šta ako moja disciplina nije u unaprijed pripremljenoj biblioteci?","page.student-portfolio.faq3.a":"Administratori mogu koristiti Custom Test Builder da definišu potpuno novu disciplinu, kompetenciju, predložak testa i benchmark opsege u jednom inline procesu - bez čekanja na gotov predložak.","page.student-portfolio.faq4.q":"Kako se rezultati ocjenjuju u nivo poput Odličan ili Dobar?","page.student-portfolio.faq4.a":"Benchmarci kompetencija su referentni rezultati prilagođeni dobi i spolu koji automatski ocjenjuju sirovi rezultat u nivo - Odličan, Dobar, Prosječan ili Ispod prosjeka. Kalkulator percentila izračunava stvarne opsege iz zabilježenih rezultata vaše vlastite organizacije, tako da je \"odličan\" definisan stvarnim podacima o performansama, ne izmišljenim brojevima.","page.student-portfolio.faq5.q":"Mogu li roditelji vidjeti puni portfolio u realnom vremenu?","page.student-portfolio.faq5.a":"Da. Roditelji imaju pristup u realnom vremenu punom portfoliju svog djeteta, uključujući benchmark progresiju, bilješke nastavnika i historiju procjena - iste podatke koje vide polaznik i njihovi nastavnici.","page.student-portfolio.faq6.q":"Može li se portfolio izvesti za audicije ili prijave?","page.student-portfolio.faq6.a":"Da. Portfolio se izvozi kao prezentabilan PDF u CV stilu koji pokriva trenutni nivo, snage, historiju napretka i dostignuća - pogodan za audicije, prijave na univerzitet, probne treninge kluba ili prijave na takmičenja.","page.student-portfolio.ctaHeading":"Pogledajte stvaran portfolio izgrađen na stvarnim benchmarcima","page.student-portfolio.ctaBody":"Zatražite demo i pogledajte kako se predlošci procjene, EUROFIT i praćenje napretka uklapaju u vašu disciplinu."},"de":{"page.student-portfolio.breadcrumbLabel":"Schülerportfolio","page.student-portfolio.heroLabel":"SCHÜLERENTWICKLUNG","page.student-portfolio.h1":"Ein Entwicklungsportfolio, das auf echten Benchmarks basiert - nicht nur eine Notizensammlung.","page.student-portfolio.heroBody":"Jede Bewertung - eine Sprintzeit, eine Technikbewertung, ein EUROFIT-Test - wird zu einem dauerhaften, datierten Eintrag, der ein Portfolio speist, das speziell für die Disziplin dieses Schülers erstellt wurde. Keine generische Profilseite: eine strukturierte, benchmark-bewertete Historie, der Eltern vertrauen können und die ein Schüler zu einem Vorsprechen, einem Probetraining oder einer Universitätsbewerbung mitnehmen kann.","page.student-portfolio.archLabel":"ARCHITEKTUR","page.student-portfolio.archHeading":"Ein Portfolio pro Schüler, pro Organisation, pro Disziplin","page.student-portfolio.feature1.title":"Nie zwischen Schulen vermischt","page.student-portfolio.feature1.body":"Jeder Schüler hat ein separates Portfolio für jede Organisation und Disziplin, an der er teilnimmt. Ein Fußballportfolio bei einem Verein und ein Tanzportfolio bei einem anderen bleiben vollständig getrennt.","page.student-portfolio.feature2.title":"Die Wahl des Schülers beim Wechsel","page.student-portfolio.feature2.body":"Wenn ein Schüler innerhalb derselben Disziplin die Schule wechselt, kann seine Portfolio-Historie mit ihm übertragen oder archiviert und neu gestartet werden - je nach Wahl.","page.student-portfolio.libraryLabel":"BEWERTUNGSBIBLIOTHEK","page.student-portfolio.libraryHeading":"Vorgefertigte Vorlagen für zehn Disziplinen, mit praxisnahen Bewertungseinheiten","page.student-portfolio.libraryBody":"All Mighty Sync wird mit einsatzbereiten Bewertungsvorlagen für Fußball, Basketball, Tanz, Theater/Schauspiel, Kampfsport, Leichtathletik, Musik, Sprachen, Kunst und Programmieren & Robotik geliefert. Jede Disziplin hat eigene Kategorien, Kompetenzen und Testvorlagen, bewertet in der jeweils passenden Einheit: Zeit in Sekunden, Distanz in cm/m, Anzahl, eine 1-10- oder 1-100-Bewertung, bestanden/nicht bestanden, Text oder Videobeleg.","page.student-portfolio.benchmarks.title":"Kompetenz-Benchmarks","page.student-portfolio.benchmarks.body":"Alters- und geschlechtsspezifische Referenzwerte stufen ein Rohergebnis automatisch in eine Stufe ein - Ausgezeichnet, Gut, Durchschnittlich oder Unterdurchschnittlich - sodass jedes Ergebnis in einen Kontext gesetzt wird, nicht als bloße Zahl stehen bleibt.","page.student-portfolio.percentile.title":"Perzentil-Rechner","page.student-portfolio.percentile.body":"Perzentilbänder werden aus den erfassten Ergebnissen Ihrer eigenen Organisation berechnet, sodass \"ausgezeichnet\" durch tatsächliche Leistungsdaten an Ihrer Schule definiert wird - keine erfundene Zahl.","page.student-portfolio.eurofitLabel":"KÖRPERLICHE BEWERTUNG","page.student-portfolio.eurofitHeading":"Die EUROFIT-Batterie, eingebaut","page.student-portfolio.feature3.title":"9 Tests, plus Körpermaße","page.student-portfolio.feature3.body":"Balancebalken, Handtapping, Sitzen und Reichen, Standweitsprung, Griffkraft, Sit-ups, Beugehang, der 20-m-Pendellauf und der Beep-Test - zusammen mit Größe, Gewicht und BMI.","page.student-portfolio.feature4.title":"Benchmarked gegen veröffentlichte Normen","page.student-portfolio.feature4.body":"Ergebnisse werden in alters- und geschlechtsspezifische Perzentile umgerechnet, referenziert gegen veröffentlichte internationale Normen, wo verfügbar (Tomkinson et al., etwa 2,8 Millionen Leistungen in 30 Ländern).","page.student-portfolio.customLabel":"CUSTOM TEST BUILDER","page.student-portfolio.customHeading":"Nicht in der Bibliothek? Definieren Sie es selbst, direkt inline","page.student-portfolio.customBody":"Für Disziplinen, die die vorgefertigte Bibliothek nicht abdeckt, können Admins in einem einzigen Inline-Workflow eine komplett neue Disziplin, Kompetenz, Testvorlage und Benchmark-Bänder definieren - ohne darauf zu warten, dass jemand anderes es baut.","page.student-portfolio.progressLabel":"FORTSCHRITT ÜBER DIE ZEIT","page.student-portfolio.progressHeading":"Jede Bewertung ist dauerhaft, datiert, und speist das größere Bild","page.student-portfolio.feature5.title":"Dauerhafte, datierte Einträge","page.student-portfolio.feature5.body":"Jede Bewertung erstellt einen dauerhaften Eintrag mit Datum und Wert - nichts wird überschrieben, sodass die vollständige Historie immer verfügbar ist.","page.student-portfolio.feature6.title":"Automatische Fortschrittsgrafiken","page.student-portfolio.feature6.body":"Fortschrittsgrafiken werden automatisch pro Kompetenz über die Zeit erstellt und verwandeln eine Ergebnisliste in einen sichtbaren Trend.","page.student-portfolio.feature7.title":"Stärken- & Trendindikatoren","page.student-portfolio.feature7.body":"Top-Stärken und Verbesserungsbereiche werden aus aktuellen Daten berechnet, mit einem klaren Indikator Verbessert sich / Stabil / Verschlechtert sich pro Kompetenz.","page.student-portfolio.viewsLabel":"WAS JEDE PERSON SIEHT","page.student-portfolio.viewsHeading":"Dieselben Daten, angepasst an den jeweiligen Betrachter","page.student-portfolio.studentView.title":"Schüleransicht","page.student-portfolio.studentView.body":"Aktuelles Niveau, Top-Stärken, Fortschrittshistorie, Erfolge und eine Beweisgalerie mit Videos und Fotos.","page.student-portfolio.parentView.title":"Elternansicht","page.student-portfolio.parentView.body":"Echtzeitzugriff auf das vollständige Portfolio, einschließlich Benchmark-Progression, Lehrernotizen und Bewertungshistorie.","page.student-portfolio.pdfView.title":"PDF-Export","page.student-portfolio.pdfView.body":"Ein präsentables, lebenslaufartiges Dokument, das alles oben Genannte abdeckt - geeignet für Vorsprechen, Universitätsbewerbungen, Probetrainings oder Wettkampfanmeldungen.","page.student-portfolio.teachersLabel":"FÜR LEHRKRÄFTE","page.student-portfolio.teachersHeading":"Bewerten Sie eine ganze Gruppe in Minuten, nicht ein Profil nach dem anderen","page.student-portfolio.feature8.title":"Massenbewertungseingabe","page.student-portfolio.feature8.body":"Wählen Sie eine Sitzung und einen Test, sehen Sie jeden Schüler der Gruppe in einer tabellenartigen Liste und geben Sie Ergebnisse schnell ein - mit dem zur Einheit passenden Eingabetyp: Zahlenfeld, Schieberegler, Umschalter oder Text.","page.student-portfolio.feature9.title":"Beweis-Uploads","page.student-portfolio.feature9.body":"Fügen Sie optional Video- oder Fotobelege pro Schüler zusammen mit dem Ergebnis hinzu und bauen Sie die Beweisgalerie auf, die in seinem Portfolio erscheint.","page.student-portfolio.feature10.title":"Einzelbewertungsmodus","page.student-portfolio.feature10.body":"Für einmalige Bewertungen außerhalb des Gruppenkontexts wechseln Sie in den Einzelmodus, um das Ergebnis eines einzelnen Schülers separat zu erfassen.","page.student-portfolio.faq1.q":"Zieht das Portfolio eines Schülers mit ihm um, wenn er die Schule wechselt?","page.student-portfolio.faq1.a":"Jeder Schüler hat ein Portfolio pro Organisation pro Disziplin - Portfolios werden nie automatisch zwischen Schulen zusammengeführt. Wechselt ein Schüler innerhalb derselben Disziplin an eine neue Schule, entscheidet er, ob die Portfolio-Historie übertragen oder archiviert und neu gestartet wird.","page.student-portfolio.faq2.q":"Was ist die EUROFIT-Batterie?","page.student-portfolio.faq2.a":"EUROFIT ist eine eingebaute Batterie aus 9 körperlichen Tests - Balancebalken, Handtapping, Sitzen und Reichen, Standweitsprung, Griffkraft, Sit-ups, Beugehang, 20-m-Pendellauf und Beep-Test - plus Größe, Gewicht und BMI. Ergebnisse werden in alters- und geschlechtsspezifische Perzentile umgerechnet, referenziert gegen veröffentlichte internationale Normen, wo verfügbar (Tomkinson et al., etwa 2,8 Millionen Leistungen in 30 Ländern).","page.student-portfolio.faq3.q":"Was, wenn meine Disziplin nicht in der vorgefertigten Bibliothek ist?","page.student-portfolio.faq3.a":"Admins können den Custom Test Builder verwenden, um in einem einzigen Inline-Workflow eine komplett neue Disziplin, Kompetenz, Testvorlage und Benchmark-Bänder zu definieren - ohne auf eine vorgefertigte Vorlage zu warten.","page.student-portfolio.faq4.q":"Wie werden Ergebnisse in eine Stufe wie Ausgezeichnet oder Gut eingestuft?","page.student-portfolio.faq4.a":"Kompetenz-Benchmarks sind alters- und geschlechtsspezifische Referenzwerte, die ein Rohergebnis automatisch in eine Stufe einstufen - Ausgezeichnet, Gut, Durchschnittlich oder Unterdurchschnittlich. Ein Perzentil-Rechner berechnet reale Bänder aus den erfassten Ergebnissen Ihrer eigenen Organisation, sodass \"ausgezeichnet\" durch tatsächliche Leistungsdaten definiert wird, nicht durch erfundene Zahlen.","page.student-portfolio.faq5.q":"Können Eltern das vollständige Portfolio in Echtzeit sehen?","page.student-portfolio.faq5.a":"Ja. Eltern haben Echtzeitzugriff auf das vollständige Portfolio ihres Kindes, einschließlich Benchmark-Progression, Lehrernotizen und Bewertungshistorie - dieselben Daten, die der Schüler und seine Lehrkräfte sehen.","page.student-portfolio.faq6.q":"Kann das Portfolio für Vorsprechen oder Bewerbungen exportiert werden?","page.student-portfolio.faq6.a":"Ja. Das Portfolio wird als präsentables, lebenslaufartiges PDF exportiert, das aktuelles Niveau, Stärken, Fortschrittshistorie und Erfolge abdeckt - geeignet für Vorsprechen, Universitätsbewerbungen, Probetrainings oder Wettkampfanmeldungen.","page.student-portfolio.ctaHeading":"Sehen Sie ein echtes Portfolio, aufgebaut auf echten Benchmarks","page.student-portfolio.ctaBody":"Fordern Sie eine Demo an und sehen Sie, wie Bewertungsvorlagen, EUROFIT und Fortschrittsverfolgung genau zu Ihrer Disziplin passen."}};</script>
+<script src="/js/i18n.min.js?v=27" defer></script>
 <script src="/js/consent.min.js?v=1" defer></script>
-<script src="/js/script.min.js?v=17" defer></script>
+<script src="/js/script.min.js?v=18" defer></script>
 </body>
 </html>

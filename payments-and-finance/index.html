@@ -101,43 +101,48 @@
       <span class="brand-text">All Mighty Sync</span>
     </a>
     <div class="nav-links">
-      <a href="/#features-section" data-track="feature_navigation_click" data-track-source="payments-page-nav">FEATURES</a>
-      <a href="/#roles-section" data-track="audience_navigation_click" data-track-source="payments-page-nav">ROLES</a>
-      <a href="/#contact-section" data-track="contact_click" data-track-source="payments-page-nav">CONTACT</a>
+      <a href="/#features-section" data-i18n="sp.nav.features" data-track="feature_navigation_click" data-track-source="payments-page-nav">FEATURES</a>
+      <a href="/#roles-section" data-i18n="sp.nav.roles" data-track="audience_navigation_click" data-track-source="payments-page-nav">ROLES</a>
+      <a href="/#contact-section" data-i18n="sp.nav.contact" data-track="contact_click" data-track-source="payments-page-nav">CONTACT</a>
+      <div class="lang-switcher" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="bs">BH</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="de">DE</button>
+      </div>
     </div>
   </div>
 </nav>
 
 <section class="problem-section" style="padding-top: 64px;">
   <div class="container">
-    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);">Home</a> &rsaquo; Payments &amp; Finance</p>
-    <div class="section-label">FINANCE</div>
-    <h1 class="section-heading">Membership fees, payroll and expenses - one financial picture instead of three spreadsheets.</h1>
-    <p class="hero-sub" style="max-width: 760px;">Membership payments, one-time charges, teacher payroll and organization expenses usually live in separate tools that never agree with each other. All Mighty Sync keeps them in one place, with the review workflows and edge cases - overpayments, duplicate submissions, tax handling - already built in.</p>
-    <a href="/#contact-section" class="btn-demo" data-track="request_demo_click" data-track-source="payments-page-intro">Request a Demo</a>
+    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);" data-i18n="sp.breadcrumb.home">Home</a> &rsaquo; <span data-i18n="page.payments-and-finance.breadcrumbLabel">Payments &amp; Finance</span></p>
+    <div class="section-label" data-i18n="page.payments-and-finance.heroLabel">FINANCE</div>
+    <h1 class="section-heading" data-i18n="page.payments-and-finance.h1">Membership fees, payroll and expenses - one financial picture instead of three spreadsheets.</h1>
+    <p class="hero-sub" style="max-width: 760px;" data-i18n="page.payments-and-finance.heroBody">Membership payments, one-time charges, teacher payroll and organization expenses usually live in separate tools that never agree with each other. All Mighty Sync keeps them in one place, with the review workflows and edge cases - overpayments, duplicate submissions, tax handling - already built in.</p>
+    <a href="/#contact-section" class="btn-demo" data-i18n="access.cta" data-track="request_demo_click" data-track-source="payments-page-intro">Request a Demo</a>
   </div>
 </section>
 
 <section class="features-section fade-section" id="features-section">
   <div class="container">
-    <div class="section-label">MEMBERSHIP PAYMENTS</div>
-    <h2 class="section-heading">A monthly ledger with the edge cases already handled</h2>
+    <div class="section-label" data-i18n="page.payments-and-finance.membershipLabel">MEMBERSHIP PAYMENTS</div>
+    <h2 class="section-heading" data-i18n="page.payments-and-finance.membershipHeading">A monthly ledger with the edge cases already handled</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>Proof-upload &amp; admin review</h3>
-        <p class="role-intro">Members submit proof of payment for their monthly membership, and admins review and approve or reject it - a clear paper trail without a spreadsheet.</p>
+        <h3 data-i18n="page.payments-and-finance.feature1.title">Proof-upload &amp; admin review</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature1.body">Members submit proof of payment for their monthly membership, and admins review and approve or reject it - a clear paper trail without a spreadsheet.</p>
       </div>
       <div class="role-card">
-        <h3>No duplicate submissions</h3>
-        <p class="role-intro">A second submission for the same month is blocked while an earlier one is still pending or already approved, so records can't conflict with each other.</p>
+        <h3 data-i18n="page.payments-and-finance.feature2.title">No duplicate submissions</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature2.body">A second submission for the same month is blocked while an earlier one is still pending or already approved, so records can't conflict with each other.</p>
       </div>
       <div class="role-card">
-        <h3>Overpayments become credit</h3>
-        <p class="role-intro">An overpayment isn't rejected outright - it becomes a credit balance, available toward a future payment instead of being lost or requiring a manual refund.</p>
+        <h3 data-i18n="page.payments-and-finance.feature3.title">Overpayments become credit</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature3.body">An overpayment isn't rejected outright - it becomes a credit balance, available toward a future payment instead of being lost or requiring a manual refund.</p>
       </div>
       <div class="role-card">
-        <h3>Instant admin notification</h3>
-        <p class="role-intro">Admins are notified immediately when a payment is submitted for review, so approvals don't sit unnoticed.</p>
+        <h3 data-i18n="page.payments-and-finance.feature4.title">Instant admin notification</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature4.body">Admins are notified immediately when a payment is submitted for review, so approvals don't sit unnoticed.</p>
       </div>
     </div>
   </div>
@@ -145,32 +150,32 @@
 
 <section class="problem-section fade-section">
   <div class="container">
-    <div class="section-label">ONE-TIME CHARGES</div>
-    <h2 class="section-heading">Beyond membership: competition fees, equipment, events</h2>
-    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;">One-time charges can be targeted to an individual student, a group, or the whole organization - covering things like competition fees, equipment, events or materials, tracked through the same review workflow as membership payments.</p>
+    <div class="section-label" data-i18n="page.payments-and-finance.oneTimeLabel">ONE-TIME CHARGES</div>
+    <h2 class="section-heading" data-i18n="page.payments-and-finance.oneTimeHeading">Beyond membership: competition fees, equipment, events</h2>
+    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;" data-i18n="page.payments-and-finance.oneTimeBody">One-time charges can be targeted to an individual student, a group, or the whole organization - covering things like competition fees, equipment, events or materials, tracked through the same review workflow as membership payments.</p>
   </div>
 </section>
 
 <section class="features-section fade-section">
   <div class="container">
-    <div class="section-label">TEACHER PAYROLL</div>
-    <h2 class="section-heading">Pay models that match how your teachers actually work</h2>
+    <div class="section-label" data-i18n="page.payments-and-finance.payrollLabel">TEACHER PAYROLL</div>
+    <h2 class="section-heading" data-i18n="page.payments-and-finance.payrollHeading">Pay models that match how your teachers actually work</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>Configurable pay models</h3>
-        <p class="role-intro">Set each teacher up as per-class, per-hour, fixed salary, or a mix - matching how your organization actually compensates different roles.</p>
+        <h3 data-i18n="page.payments-and-finance.feature5.title">Configurable pay models</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature5.body">Set each teacher up as per-class, per-hour, fixed salary, or a mix - matching how your organization actually compensates different roles.</p>
       </div>
       <div class="role-card">
-        <h3>Tax added on top</h3>
-        <p class="role-intro">Tax is added on top of the teacher's agreed rate. The school pays net pay plus tax - the teacher is never taxed out of the rate they agreed to.</p>
+        <h3 data-i18n="page.payments-and-finance.feature6.title">Tax added on top</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature6.body">Tax is added on top of the teacher's agreed rate. The school pays net pay plus tax - the teacher is never taxed out of the rate they agreed to.</p>
       </div>
       <div class="role-card">
-        <h3>Automatic work logs</h3>
-        <p class="role-intro">Work logs are computed automatically from class start and complete events, so hours worked don't need to be tracked separately by hand.</p>
+        <h3 data-i18n="page.payments-and-finance.feature7.title">Automatic work logs</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature7.body">Work logs are computed automatically from class start and complete events, so hours worked don't need to be tracked separately by hand.</p>
       </div>
       <div class="role-card">
-        <h3>Payout tracking, separate from earnings</h3>
-        <p class="role-intro">What's been earned and what's actually been paid out are tracked separately, so you always know the difference between owed and paid.</p>
+        <h3 data-i18n="page.payments-and-finance.feature8.title">Payout tracking, separate from earnings</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature8.body">What's been earned and what's actually been paid out are tracked separately, so you always know the difference between owed and paid.</p>
       </div>
     </div>
   </div>
@@ -178,28 +183,28 @@
 
 <section class="problem-section fade-section">
   <div class="container">
-    <div class="section-label">ORGANIZATION EXPENSES</div>
-    <h2 class="section-heading">Rent, equipment and platform fees, all in one exportable overview</h2>
-    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;">Log rent, equipment and one-time costs alongside membership income and payroll. Where an organization belongs to a network, HQ-imposed platform fees appear as locked, non-deletable expense entries - keeping what's owed to HQ intact. The full financial overview dashboard is exportable at any time.</p>
+    <div class="section-label" data-i18n="page.payments-and-finance.expensesLabel">ORGANIZATION EXPENSES</div>
+    <h2 class="section-heading" data-i18n="page.payments-and-finance.expensesHeading">Rent, equipment and platform fees, all in one exportable overview</h2>
+    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;" data-i18n="page.payments-and-finance.expensesBody">Log rent, equipment and one-time costs alongside membership income and payroll. Where an organization belongs to a network, HQ-imposed platform fees appear as locked, non-deletable expense entries - keeping what's owed to HQ intact. The full financial overview dashboard is exportable at any time.</p>
   </div>
 </section>
 
 <section class="features-section fade-section">
   <div class="container">
-    <div class="section-label">PLATFORM INVOICES</div>
-    <h2 class="section-heading">Separate from your members' money, on purpose</h2>
+    <div class="section-label" data-i18n="page.payments-and-finance.invoicesLabel">PLATFORM INVOICES</div>
+    <h2 class="section-heading" data-i18n="page.payments-and-finance.invoicesHeading">Separate from your members' money, on purpose</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>AMS billing you directly</h3>
-        <p class="role-intro">Platform invoices are separate from your membership ledger - this is All Mighty Sync billing your organization directly, based on usage, not a member's payment.</p>
+        <h3 data-i18n="page.payments-and-finance.feature9.title">AMS billing you directly</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature9.body">Platform invoices are separate from your membership ledger - this is All Mighty Sync billing your organization directly, based on usage, not a member's payment.</p>
       </div>
       <div class="role-card">
-        <h3>Visible only when issued</h3>
-        <p class="role-intro">Invoices are generated by AMS and become visible to your admin once they're actually issued - no surprise line items appearing early.</p>
+        <h3 data-i18n="page.payments-and-finance.feature10.title">Visible only when issued</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature10.body">Invoices are generated by AMS and become visible to your admin once they're actually issued - no surprise line items appearing early.</p>
       </div>
       <div class="role-card">
-        <h3>Optional in your own reporting</h3>
-        <p class="role-intro">A paid platform invoice can optionally appear in your organization's own expense reporting, if you want it reflected there.</p>
+        <h3 data-i18n="page.payments-and-finance.feature11.title">Optional in your own reporting</h3>
+        <p class="role-intro" data-i18n="page.payments-and-finance.feature11.body">A paid platform invoice can optionally appear in your organization's own expense reporting, if you want it reflected there.</p>
       </div>
     </div>
   </div>
@@ -207,27 +212,27 @@
 
 <section class="faq-section fade-section" id="faq-section">
   <div class="container">
-    <h2 class="section-heading">FAQ's</h2>
+    <h2 class="section-heading" data-i18n="sp.faq.heading">FAQ's</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>What happens if a member overpays their membership fee?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Overpayments become a credit balance rather than being rejected outright, so the extra amount isn't lost - it's simply available toward a future payment.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.payments-and-finance.faq1.q">What happens if a member overpays their membership fee?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.payments-and-finance.faq1.a">Overpayments become a credit balance rather than being rejected outright, so the extra amount isn't lost - it's simply available toward a future payment.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Can a member submit two payments for the same month?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>No. A second submission for the same month is blocked while an earlier one is still pending or already approved, preventing duplicate or conflicting payment records.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.payments-and-finance.faq2.q">Can a member submit two payments for the same month?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.payments-and-finance.faq2.a">No. A second submission for the same month is blocked while an earlier one is still pending or already approved, preventing duplicate or conflicting payment records.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>How does teacher payroll handle tax?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Tax is added on top of the teacher's agreed rate - the school pays net pay plus tax, and the teacher isn't taxed out of the rate they agreed to. Work logs are computed automatically from class start and complete events, and payout tracking is kept separate from what was earned, so you can see what's owed versus what's actually been paid.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.payments-and-finance.faq3.q">How does teacher payroll handle tax?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.payments-and-finance.faq3.a">Tax is added on top of the teacher's agreed rate - the school pays net pay plus tax, and the teacher isn't taxed out of the rate they agreed to. Work logs are computed automatically from class start and complete events, and payout tracking is kept separate from what was earned, so you can see what's owed versus what's actually been paid.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>What are locked expense entries?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>HQ-imposed platform fees, where applicable, appear in an organization's expense log as locked, non-deletable entries - keeping the record of what's owed to a network HQ intact and tamper-proof.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.payments-and-finance.faq4.q">What are locked expense entries?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.payments-and-finance.faq4.a">HQ-imposed platform fees, where applicable, appear in an organization's expense log as locked, non-deletable entries - keeping the record of what's owed to a network HQ intact and tamper-proof.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>What's the difference between platform invoices and the membership ledger?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>The membership ledger is money members pay your organization. Platform invoices are separate: All Mighty Sync billing your organization directly, generated based on usage and visible to your admin once issued. A paid platform invoice can optionally appear in your own expense reporting.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.payments-and-finance.faq5.q">What's the difference between platform invoices and the membership ledger?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.payments-and-finance.faq5.a">The membership ledger is money members pay your organization. Platform invoices are separate: All Mighty Sync billing your organization directly, generated based on usage and visible to your admin once issued. A paid platform invoice can optionally appear in your own expense reporting.</p></div>
       </div>
     </div>
   </div>
@@ -235,10 +240,10 @@
 
 <section class="final-cta fade-section">
   <div class="container">
-    <h2>See the full financial picture in one dashboard</h2>
-    <p>Request a demo and see how membership payments, payroll and expenses fit together in practice.</p>
+    <h2 data-i18n="page.payments-and-finance.ctaHeading">See the full financial picture in one dashboard</h2>
+    <p data-i18n="page.payments-and-finance.ctaBody">Request a demo and see how membership payments, payroll and expenses fit together in practice.</p>
     <div class="cta-btns">
-      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-track="request_demo_click" data-track-source="payments-page-final-cta">Request a Demo</a>
+      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-i18n="access.cta" data-track="request_demo_click" data-track-source="payments-page-final-cta">Request a Demo</a>
     </div>
   </div>
 </section>
@@ -251,62 +256,62 @@
           <img src="/images/logo.svg" alt="All Mighty Sync" class="footer-logo" width="375" height="375" loading="lazy" />
           <span class="footer-brand-name">All Mighty Sync</span>
         </div>
-        <p class="footer-tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
       </div>
       <div class="footer-col">
-        <div class="footer-col-title">Product</div>
+        <div class="footer-col-title" data-i18n="footer.col.product">Product</div>
         <ul class="footer-links">
-          <li><a href="/#features-section">Features</a></li>
-          <li><a href="/#roles-section">Roles</a></li>
-          <li><a href="/#get-started-section">Get Started</a></li>
-          <li><a href="/#faq-section">FAQ</a></li>
+          <li><a href="/#features-section" data-i18n="sp.footer.features">Features</a></li>
+          <li><a href="/#roles-section" data-i18n="sp.footer.roles">Roles</a></li>
+          <li><a href="/#get-started-section" data-i18n="sp.footer.getStarted">Get Started</a></li>
+          <li><a href="/#faq-section" data-i18n="footer.faq">FAQ</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <div class="footer-col-title">Contact</div>
+        <div class="footer-col-title" data-i18n="footer.col.contact">Contact</div>
         <ul class="footer-links footer-links--plain">
           <li><a href="mailto:info@allmightysync.com">info@allmightysync.com</a></li>
           <li><a href="tel:+38761712776">+387 61 71 27 76</a></li>
-          <li>Sarajevo, Bosnia and Herzegovina</li>
+          <li data-i18n="contact.locationValue">Sarajevo, Bosnia and Herzegovina</li>
         </ul>
       </div>
     </div>
     <div class="footer-industries">
-      <div class="footer-col-title">Industries We Serve</div>
+      <div class="footer-col-title" data-i18n="footer.col.industries">Industries We Serve</div>
       <div class="footer-industries-list">
-        <a href="/football-club-management-software/">Football Clubs &amp; Academies</a>
-        <a href="/dance-studio-management-software/">Dance Studios</a>
-        <a href="/drama-school-management-software/">Drama Schools</a>
-        <a href="/music-school-management-software/">Music Schools</a>
-        <a href="/martial-arts-club-management-software/">Martial Arts Clubs</a>
-        <a href="/language-school-management-software/">Language Schools</a>
-        <a href="/art-school-management-software/">Art Schools</a>
-        <a href="/coding-robotics-management-software/">Coding &amp; Robotics</a>
-        <a href="/basketball-club-management-software/">Basketball Clubs</a>
-        <a href="/volleyball-club-management-software/">Volleyball Clubs</a>
-        <a href="/tennis-academy-management-software/">Tennis Academies</a>
-        <a href="/swimming-club-management-software/">Swimming Clubs</a>
-        <a href="/gymnastics-club-management-software/">Gymnastics Clubs</a>
-        <a href="/tutoring-center-management-software/">Tutoring Centers</a>
-        <a href="/after-school-activity-management-software/">After-School Programs</a>
-        <a href="/childrens-activity-center-management-software/">Children's Activity Centers</a>
-        <a href="/multi-sport-academy-management-software/">Multi-Sport Academies</a>
+        <a href="/football-club-management-software/" data-i18n="sp.ind.football">Football Clubs &amp; Academies</a>
+        <a href="/dance-studio-management-software/" data-i18n="sp.ind.dance">Dance Studios</a>
+        <a href="/drama-school-management-software/" data-i18n="sp.ind.drama">Drama Schools</a>
+        <a href="/music-school-management-software/" data-i18n="sp.ind.music">Music Schools</a>
+        <a href="/martial-arts-club-management-software/" data-i18n="sp.ind.martial">Martial Arts Clubs</a>
+        <a href="/language-school-management-software/" data-i18n="sp.ind.language">Language Schools</a>
+        <a href="/art-school-management-software/" data-i18n="sp.ind.art">Art Schools</a>
+        <a href="/coding-robotics-management-software/" data-i18n="sp.ind.coding">Coding &amp; Robotics</a>
+        <a href="/basketball-club-management-software/" data-i18n="sp.ind.basketball">Basketball Clubs</a>
+        <a href="/volleyball-club-management-software/" data-i18n="sp.ind.volleyball">Volleyball Clubs</a>
+        <a href="/tennis-academy-management-software/" data-i18n="sp.ind.tennis">Tennis Academies</a>
+        <a href="/swimming-club-management-software/" data-i18n="sp.ind.swimming">Swimming Clubs</a>
+        <a href="/gymnastics-club-management-software/" data-i18n="sp.ind.gymnastics">Gymnastics Clubs</a>
+        <a href="/tutoring-center-management-software/" data-i18n="sp.ind.tutoring">Tutoring Centers</a>
+        <a href="/after-school-activity-management-software/" data-i18n="sp.ind.afterschool">After-School Programs</a>
+        <a href="/childrens-activity-center-management-software/" data-i18n="sp.ind.childrens">Children's Activity Centers</a>
+        <a href="/multi-sport-academy-management-software/" data-i18n="sp.ind.multisport">Multi-Sport Academies</a>
       </div>
     </div>
     <div class="footer-industries">
-      <div class="footer-col-title">Platform</div>
+      <div class="footer-col-title" data-i18n="footer.col.platform">Platform</div>
       <div class="footer-industries-list">
-        <a href="/student-portfolio/">Student Portfolios</a>
-        <a href="/health-and-safety/">Health &amp; Safety</a>
-        <a href="/safety-and-compliance/">Safety &amp; Compliance</a>
-        <a href="/messaging-and-communication/">Communication</a>
-        <a href="/payments-and-finance/">Payments &amp; Finance</a>
-        <a href="/for-networks/">For Networks &amp; Franchises</a>
+        <a href="/student-portfolio/" data-i18n="sp.plat.portfolio">Student Portfolios</a>
+        <a href="/health-and-safety/" data-i18n="sp.plat.healthSafety">Health &amp; Safety</a>
+        <a href="/safety-and-compliance/" data-i18n="sp.plat.safetyCompliance">Safety &amp; Compliance</a>
+        <a href="/messaging-and-communication/" data-i18n="sp.plat.communication">Communication</a>
+        <a href="/payments-and-finance/" data-i18n="sp.plat.paymentsFinance">Payments &amp; Finance</a>
+        <a href="/for-networks/" data-i18n="sp.plat.forNetworks">For Networks &amp; Franchises</a>
       </div>
     </div>
     <div class="footer-bottom">
       <div class="footer-partners">
-        <span class="partners-label">Supported by</span>
+        <span class="partners-label" data-i18n="footer.supportedBy">Supported by</span>
         <a href="https://f787.ba/" target="_blank" rel="noopener noreferrer">
           <div class="partner-logo-dark" id="foundation-787-logo">
             <img src="/images/foundation-787-logo.svg" alt="Foundation 787" width="142" height="142" loading="lazy" />
@@ -319,24 +324,26 @@
         </a>
       </div>
       <div class="footer-bottom-right">
-        <span class="copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
-        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;">Privacy Policy</a>
+        <span class="copyright" data-i18n="footer.copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
+        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;" data-i18n="footer.privacyPolicy">Privacy Policy</a>
       </div>
     </div>
   </div>
 </footer>
 
 <div id="consent-banner" class="consent-banner" hidden>
-  <div class="consent-banner-text">
+  <div class="consent-banner-text" data-i18n-html="sp.consent.html">
     We use analytics cookies to understand how visitors use this site. See our <a href="/privacy-policy/">Privacy Policy</a>.
   </div>
   <div class="consent-banner-actions">
-    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject">Reject</button>
-    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept">Accept</button>
+    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject" data-i18n="sp.consent.reject">Reject</button>
+    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept" data-i18n="sp.consent.accept">Accept</button>
   </div>
 </div>
 
+<script>window.AMSYNC_PAGE_I18N = {"en":{"page.payments-and-finance.breadcrumbLabel":"Payments & Finance","page.payments-and-finance.heroLabel":"FINANCE","page.payments-and-finance.h1":"Membership fees, payroll and expenses - one financial picture instead of three spreadsheets.","page.payments-and-finance.heroBody":"Membership payments, one-time charges, teacher payroll and organization expenses usually live in separate tools that never agree with each other. All Mighty Sync keeps them in one place, with the review workflows and edge cases - overpayments, duplicate submissions, tax handling - already built in.","page.payments-and-finance.membershipLabel":"MEMBERSHIP PAYMENTS","page.payments-and-finance.membershipHeading":"A monthly ledger with the edge cases already handled","page.payments-and-finance.feature1.title":"Proof-upload & admin review","page.payments-and-finance.feature1.body":"Members submit proof of payment for their monthly membership, and admins review and approve or reject it - a clear paper trail without a spreadsheet.","page.payments-and-finance.feature2.title":"No duplicate submissions","page.payments-and-finance.feature2.body":"A second submission for the same month is blocked while an earlier one is still pending or already approved, so records can't conflict with each other.","page.payments-and-finance.feature3.title":"Overpayments become credit","page.payments-and-finance.feature3.body":"An overpayment isn't rejected outright - it becomes a credit balance, available toward a future payment instead of being lost or requiring a manual refund.","page.payments-and-finance.feature4.title":"Instant admin notification","page.payments-and-finance.feature4.body":"Admins are notified immediately when a payment is submitted for review, so approvals don't sit unnoticed.","page.payments-and-finance.oneTimeLabel":"ONE-TIME CHARGES","page.payments-and-finance.oneTimeHeading":"Beyond membership: competition fees, equipment, events","page.payments-and-finance.oneTimeBody":"One-time charges can be targeted to an individual student, a group, or the whole organization - covering things like competition fees, equipment, events or materials, tracked through the same review workflow as membership payments.","page.payments-and-finance.payrollLabel":"TEACHER PAYROLL","page.payments-and-finance.payrollHeading":"Pay models that match how your teachers actually work","page.payments-and-finance.feature5.title":"Configurable pay models","page.payments-and-finance.feature5.body":"Set each teacher up as per-class, per-hour, fixed salary, or a mix - matching how your organization actually compensates different roles.","page.payments-and-finance.feature6.title":"Tax added on top","page.payments-and-finance.feature6.body":"Tax is added on top of the teacher's agreed rate. The school pays net pay plus tax - the teacher is never taxed out of the rate they agreed to.","page.payments-and-finance.feature7.title":"Automatic work logs","page.payments-and-finance.feature7.body":"Work logs are computed automatically from class start and complete events, so hours worked don't need to be tracked separately by hand.","page.payments-and-finance.feature8.title":"Payout tracking, separate from earnings","page.payments-and-finance.feature8.body":"What's been earned and what's actually been paid out are tracked separately, so you always know the difference between owed and paid.","page.payments-and-finance.expensesLabel":"ORGANIZATION EXPENSES","page.payments-and-finance.expensesHeading":"Rent, equipment and platform fees, all in one exportable overview","page.payments-and-finance.expensesBody":"Log rent, equipment and one-time costs alongside membership income and payroll. Where an organization belongs to a network, HQ-imposed platform fees appear as locked, non-deletable expense entries - keeping what's owed to HQ intact. The full financial overview dashboard is exportable at any time.","page.payments-and-finance.invoicesLabel":"PLATFORM INVOICES","page.payments-and-finance.invoicesHeading":"Separate from your members' money, on purpose","page.payments-and-finance.feature9.title":"AMS billing you directly","page.payments-and-finance.feature9.body":"Platform invoices are separate from your membership ledger - this is All Mighty Sync billing your organization directly, based on usage, not a member's payment.","page.payments-and-finance.feature10.title":"Visible only when issued","page.payments-and-finance.feature10.body":"Invoices are generated by AMS and become visible to your admin once they're actually issued - no surprise line items appearing early.","page.payments-and-finance.feature11.title":"Optional in your own reporting","page.payments-and-finance.feature11.body":"A paid platform invoice can optionally appear in your organization's own expense reporting, if you want it reflected there.","page.payments-and-finance.faq1.q":"What happens if a member overpays their membership fee?","page.payments-and-finance.faq1.a":"Overpayments become a credit balance rather than being rejected outright, so the extra amount isn't lost - it's simply available toward a future payment.","page.payments-and-finance.faq2.q":"Can a member submit two payments for the same month?","page.payments-and-finance.faq2.a":"No. A second submission for the same month is blocked while an earlier one is still pending or already approved, preventing duplicate or conflicting payment records.","page.payments-and-finance.faq3.q":"How does teacher payroll handle tax?","page.payments-and-finance.faq3.a":"Tax is added on top of the teacher's agreed rate - the school pays net pay plus tax, and the teacher isn't taxed out of the rate they agreed to. Work logs are computed automatically from class start and complete events, and payout tracking is kept separate from what was earned, so you can see what's owed versus what's actually been paid.","page.payments-and-finance.faq4.q":"What are locked expense entries?","page.payments-and-finance.faq4.a":"HQ-imposed platform fees, where applicable, appear in an organization's expense log as locked, non-deletable entries - keeping the record of what's owed to a network HQ intact and tamper-proof.","page.payments-and-finance.faq5.q":"What's the difference between platform invoices and the membership ledger?","page.payments-and-finance.faq5.a":"The membership ledger is money members pay your organization. Platform invoices are separate: All Mighty Sync billing your organization directly, generated based on usage and visible to your admin once issued. A paid platform invoice can optionally appear in your own expense reporting.","page.payments-and-finance.ctaHeading":"See the full financial picture in one dashboard","page.payments-and-finance.ctaBody":"Request a demo and see how membership payments, payroll and expenses fit together in practice."},"bs":{"page.payments-and-finance.breadcrumbLabel":"Plaćanja i Finansije","page.payments-and-finance.heroLabel":"FINANSIJE","page.payments-and-finance.h1":"Članarine, plate i troškovi - jedna finansijska slika umjesto tri Excel tabele.","page.payments-and-finance.heroBody":"Uplate članarina, jednokratne naknade, plate nastavnika i troškovi organizacije obično žive u odvojenim alatima koji se nikada ne slažu jedni s drugima. All Mighty Sync ih drži na jednom mjestu, s tokovima pregleda i graničnim slučajevima - preplate, duplirane uplate, obračun poreza - već ugrađenim.","page.payments-and-finance.membershipLabel":"UPLATE ČLANARINA","page.payments-and-finance.membershipHeading":"Mjesečna evidencija s već obrađenim graničnim slučajevima","page.payments-and-finance.feature1.title":"Slanje dokaza i admin pregled","page.payments-and-finance.feature1.body":"Članovi šalju dokaz o uplati za mjesečnu članarinu, a administratori pregledaju i odobravaju ili odbijaju - jasan trag bez Excel tabele.","page.payments-and-finance.feature2.title":"Bez dupliranih uplata","page.payments-and-finance.feature2.body":"Druga uplata za isti mjesec je blokirana dok je ranija još na čekanju ili već odobrena, tako da zapisi ne mogu biti u sukobu.","page.payments-and-finance.feature3.title":"Preplate postaju kredit","page.payments-and-finance.feature3.body":"Preplata se ne odbija odmah - ona postaje kreditno stanje, dostupno za buduću uplatu umjesto da se izgubi ili zahtijeva ručni povrat.","page.payments-and-finance.feature4.title":"Trenutna obavijest administratoru","page.payments-and-finance.feature4.body":"Administratori se odmah obavještavaju kada je uplata poslana na pregled, tako da odobrenja ne ostaju neprimijećena.","page.payments-and-finance.oneTimeLabel":"JEDNOKRATNE NAKNADE","page.payments-and-finance.oneTimeHeading":"Izvan članarine: kotizacije za takmičenja, oprema, eventi","page.payments-and-finance.oneTimeBody":"Jednokratne naknade mogu biti usmjerene na pojedinačnog polaznika, grupu ili cijelu organizaciju - pokrivajući stvari poput kotizacija za takmičenja, opreme, eventa ili materijala, praćene kroz isti tok pregleda kao i uplate članarina.","page.payments-and-finance.payrollLabel":"PLATE NASTAVNIKA","page.payments-and-finance.payrollHeading":"Modeli plaćanja koji odgovaraju tome kako vaši nastavnici zaista rade","page.payments-and-finance.feature5.title":"Konfigurabilni modeli plaćanja","page.payments-and-finance.feature5.body":"Postavite svakog nastavnika kao po-času, po-satu, fiksnu platu, ili kombinaciju - u skladu s tim kako vaša organizacija zaista nagrađuje različite uloge.","page.payments-and-finance.feature6.title":"Porez dodan na vrh","page.payments-and-finance.feature6.body":"Porez se dodaje na vrh dogovorene stope nastavnika. Škola plaća neto platu plus porez - nastavnik se nikada ne oporezuje iz svoje dogovorene stope.","page.payments-and-finance.feature7.title":"Automatske evidencije rada","page.payments-and-finance.feature7.body":"Evidencije rada se automatski izračunavaju iz događaja početka i završetka časa, tako da se odrađeni sati ne moraju ručno pratiti odvojeno.","page.payments-and-finance.feature8.title":"Praćenje isplata, odvojeno od zarade","page.payments-and-finance.feature8.body":"Ono što je zarađeno i ono što je zaista isplaćeno prate se odvojeno, tako da uvijek znate razliku između dugovanog i isplaćenog.","page.payments-and-finance.expensesLabel":"TROŠKOVI ORGANIZACIJE","page.payments-and-finance.expensesHeading":"Zakupnina, oprema i naknade platforme, sve u jednom pregledu koji se može izvesti","page.payments-and-finance.expensesBody":"Bilježite zakupninu, opremu i jednokratne troškove uz prihod od članarina i plate. Kada organizacija pripada mreži, naknade platforme koje nameće HQ pojavljuju se kao zaključani, neobrisivi troškovni zapisi - čuvajući netaknuto ono što se duguje HQ-u. Puna finansijska kontrolna tabla može se izvesti u bilo kojem trenutku.","page.payments-and-finance.invoicesLabel":"FAKTURE PLATFORME","page.payments-and-finance.invoicesHeading":"Odvojeno od novca vaših članova, namjerno","page.payments-and-finance.feature9.title":"AMS vas naplaćuje direktno","page.payments-and-finance.feature9.body":"Fakture platforme su odvojene od evidencije vaših članarina - ovo je All Mighty Sync koji direktno naplaćuje vašoj organizaciji, na osnovu korištenja, ne uplate člana.","page.payments-and-finance.feature10.title":"Vidljivo tek kada je izdato","page.payments-and-finance.feature10.body":"Fakture generiše AMS i postaju vidljive vašem administratoru tek kada su zaista izdate - bez iznenadnih stavki koje se pojavljuju ranije.","page.payments-and-finance.feature11.title":"Opciono u vašem vlastitom izvještavanju","page.payments-and-finance.feature11.body":"Plaćena faktura platforme se opciono može pojaviti u vlastitom izvještavanju troškova vaše organizacije, ako želite da se to odrazi tamo.","page.payments-and-finance.faq1.q":"Šta se dešava ako član preplati svoju članarinu?","page.payments-and-finance.faq1.a":"Preplate postaju kreditno stanje umjesto da budu odmah odbijene, tako da višak iznosa nije izgubljen - jednostavno je dostupan za buduću uplatu.","page.payments-and-finance.faq2.q":"Može li član poslati dvije uplate za isti mjesec?","page.payments-and-finance.faq2.a":"Ne. Druga uplata za isti mjesec je blokirana dok je ranija još na čekanju ili već odobrena, sprečavajući duplirane ili konfliktne zapise o plaćanju.","page.payments-and-finance.faq3.q":"Kako plate nastavnika obrađuju porez?","page.payments-and-finance.faq3.a":"Porez se dodaje na vrh dogovorene stope nastavnika - škola plaća neto platu plus porez, a nastavnik se ne oporezuje iz svoje dogovorene stope. Evidencije rada se automatski izračunavaju iz događaja početka i završetka časa, a praćenje isplata drži se odvojeno od zarađenog, tako da možete vidjeti razliku između dugovanog i stvarno isplaćenog.","page.payments-and-finance.faq4.q":"Šta su zaključani troškovni zapisi?","page.payments-and-finance.faq4.a":"Naknade platforme koje nameće HQ, gdje je primjenjivo, pojavljuju se u evidenciji troškova organizacije kao zaključani, neobrisivi zapisi - čuvajući netaknutim zapis o tome šta se duguje mrežnom HQ-u.","page.payments-and-finance.faq5.q":"Koja je razlika između faktura platforme i evidencije članarina?","page.payments-and-finance.faq5.a":"Evidencija članarina je novac koji članovi plaćaju vašoj organizaciji. Fakture platforme su odvojene: All Mighty Sync direktno naplaćuje vašoj organizaciji, generisane na osnovu korištenja i vidljive vašem administratoru tek kada su izdate. Plaćena faktura platforme se opciono može pojaviti u vlastitom izvještavanju troškova.","page.payments-and-finance.ctaHeading":"Pogledajte punu finansijsku sliku na jednoj kontrolnoj tabli","page.payments-and-finance.ctaBody":"Zatražite demo i pogledajte kako se uplate članarina, plate i troškovi uklapaju zajedno u praksi."},"de":{"page.payments-and-finance.breadcrumbLabel":"Zahlungen & Finanzen","page.payments-and-finance.heroLabel":"FINANZEN","page.payments-and-finance.h1":"Mitgliedsbeiträge, Gehaltsabrechnung und Ausgaben - ein Finanzbild statt drei Tabellen.","page.payments-and-finance.heroBody":"Mitgliedsbeiträge, einmalige Gebühren, Lehrergehälter und Organisationsausgaben leben normalerweise in separaten Tools, die nie übereinstimmen. All Mighty Sync hält sie an einem Ort, mit bereits eingebauten Prüf-Workflows und Grenzfällen - Überzahlungen, doppelte Einreichungen, Steuerbehandlung.","page.payments-and-finance.membershipLabel":"MITGLIEDSBEITRÄGE","page.payments-and-finance.membershipHeading":"Ein monatliches Kontobuch mit bereits behandelten Grenzfällen","page.payments-and-finance.feature1.title":"Beleg-Upload & Admin-Prüfung","page.payments-and-finance.feature1.body":"Mitglieder reichen einen Zahlungsbeleg für ihren monatlichen Mitgliedsbeitrag ein, und Admins prüfen und genehmigen oder lehnen ihn ab - eine klare Nachverfolgung ohne Tabelle.","page.payments-and-finance.feature2.title":"Keine doppelten Einreichungen","page.payments-and-finance.feature2.body":"Eine zweite Einreichung für denselben Monat wird blockiert, solange eine frühere noch aussteht oder bereits genehmigt ist, sodass Datensätze nicht in Konflikt geraten können.","page.payments-and-finance.feature3.title":"Überzahlungen werden zu Guthaben","page.payments-and-finance.feature3.body":"Eine Überzahlung wird nicht rundweg abgelehnt - sie wird zu einem Guthaben, verfügbar für eine zukünftige Zahlung, statt verloren zu gehen oder eine manuelle Rückerstattung zu erfordern.","page.payments-and-finance.feature4.title":"Sofortige Admin-Benachrichtigung","page.payments-and-finance.feature4.body":"Admins werden sofort benachrichtigt, wenn eine Zahlung zur Prüfung eingereicht wird, sodass Genehmigungen nicht unbemerkt liegen bleiben.","page.payments-and-finance.oneTimeLabel":"EINMALIGE GEBÜHREN","page.payments-and-finance.oneTimeHeading":"Über Mitgliedschaft hinaus: Wettkampfgebühren, Ausrüstung, Veranstaltungen","page.payments-and-finance.oneTimeBody":"Einmalige Gebühren können an einen einzelnen Schüler, eine Gruppe oder die gesamte Organisation gerichtet werden - für Dinge wie Wettkampfgebühren, Ausrüstung, Veranstaltungen oder Materialien, verfolgt über denselben Prüf-Workflow wie Mitgliedsbeiträge.","page.payments-and-finance.payrollLabel":"LEHRERGEHÄLTER","page.payments-and-finance.payrollHeading":"Vergütungsmodelle, die zur tatsächlichen Arbeitsweise Ihrer Lehrkräfte passen","page.payments-and-finance.feature5.title":"Konfigurierbare Vergütungsmodelle","page.payments-and-finance.feature5.body":"Richten Sie jede Lehrkraft als pro Kurs, pro Stunde, Festgehalt oder Mischform ein - passend dazu, wie Ihre Organisation verschiedene Rollen tatsächlich vergütet.","page.payments-and-finance.feature6.title":"Steuer wird oben aufgeschlagen","page.payments-and-finance.feature6.body":"Die Steuer wird auf den vereinbarten Satz der Lehrkraft aufgeschlagen. Die Schule zahlt Nettogehalt plus Steuer - die Lehrkraft wird nie aus ihrem vereinbarten Satz heraus besteuert.","page.payments-and-finance.feature7.title":"Automatische Arbeitsprotokolle","page.payments-and-finance.feature7.body":"Arbeitsprotokolle werden automatisch aus Kursbeginn- und -abschlussereignissen berechnet, sodass geleistete Stunden nicht separat von Hand erfasst werden müssen.","page.payments-and-finance.feature8.title":"Auszahlungsverfolgung, getrennt von Verdienst","page.payments-and-finance.feature8.body":"Was verdient wurde und was tatsächlich ausgezahlt wurde, wird getrennt verfolgt, sodass Sie immer den Unterschied zwischen Geschuldetem und Bezahltem kennen.","page.payments-and-finance.expensesLabel":"ORGANISATIONSAUSGABEN","page.payments-and-finance.expensesHeading":"Miete, Ausrüstung und Plattformgebühren, alles in einer exportierbaren Übersicht","page.payments-and-finance.expensesBody":"Erfassen Sie Miete, Ausrüstung und einmalige Kosten zusammen mit Mitgliedseinnahmen und Gehältern. Gehört eine Organisation zu einem Netzwerk, erscheinen von der HQ auferlegte Plattformgebühren als gesperrte, nicht löschbare Ausgabeneinträge - so bleibt das der HQ Geschuldete intakt. Das vollständige Finanzübersicht-Dashboard ist jederzeit exportierbar.","page.payments-and-finance.invoicesLabel":"PLATTFORMRECHNUNGEN","page.payments-and-finance.invoicesHeading":"Absichtlich getrennt vom Geld Ihrer Mitglieder","page.payments-and-finance.feature9.title":"AMS berechnet Ihnen direkt","page.payments-and-finance.feature9.body":"Plattformrechnungen sind getrennt von Ihrem Mitgliedskontobuch - hier berechnet All Mighty Sync Ihrer Organisation direkt, basierend auf Nutzung, nicht auf der Zahlung eines Mitglieds.","page.payments-and-finance.feature10.title":"Erst bei Ausstellung sichtbar","page.payments-and-finance.feature10.body":"Rechnungen werden von AMS erstellt und für Ihren Admin sichtbar, sobald sie tatsächlich ausgestellt sind - keine überraschenden Posten, die vorzeitig auftauchen.","page.payments-and-finance.feature11.title":"Optional in Ihrer eigenen Berichterstattung","page.payments-and-finance.feature11.body":"Eine bezahlte Plattformrechnung kann optional in der eigenen Ausgabenberichterstattung Ihrer Organisation erscheinen, wenn Sie das wünschen.","page.payments-and-finance.faq1.q":"Was passiert, wenn ein Mitglied seinen Mitgliedsbeitrag überzahlt?","page.payments-and-finance.faq1.a":"Überzahlungen werden zu einem Guthaben, statt rundweg abgelehnt zu werden, sodass der zusätzliche Betrag nicht verloren geht - er ist einfach für eine zukünftige Zahlung verfügbar.","page.payments-and-finance.faq2.q":"Kann ein Mitglied zwei Zahlungen für denselben Monat einreichen?","page.payments-and-finance.faq2.a":"Nein. Eine zweite Einreichung für denselben Monat wird blockiert, solange eine frühere noch aussteht oder bereits genehmigt ist, um doppelte oder widersprüchliche Zahlungsdatensätze zu verhindern.","page.payments-and-finance.faq3.q":"Wie geht die Lehrergehaltsabrechnung mit Steuern um?","page.payments-and-finance.faq3.a":"Die Steuer wird auf den vereinbarten Satz der Lehrkraft aufgeschlagen - die Schule zahlt Nettogehalt plus Steuer, und die Lehrkraft wird nicht aus ihrem vereinbarten Satz heraus besteuert. Arbeitsprotokolle werden automatisch aus Kursbeginn- und -abschlussereignissen berechnet, und die Auszahlungsverfolgung wird getrennt vom Verdienten gehalten, sodass Sie sehen können, was geschuldet ist im Vergleich zu dem, was tatsächlich bezahlt wurde.","page.payments-and-finance.faq4.q":"Was sind gesperrte Ausgabeneinträge?","page.payments-and-finance.faq4.a":"Von der HQ auferlegte Plattformgebühren erscheinen, wo zutreffend, im Ausgabenprotokoll einer Organisation als gesperrte, nicht löschbare Einträge - so bleibt der Nachweis dessen, was einer Netzwerk-HQ geschuldet wird, intakt und manipulationssicher.","page.payments-and-finance.faq5.q":"Was ist der Unterschied zwischen Plattformrechnungen und dem Mitgliedskontobuch?","page.payments-and-finance.faq5.a":"Das Mitgliedskontobuch ist Geld, das Mitglieder an Ihre Organisation zahlen. Plattformrechnungen sind getrennt: All Mighty Sync berechnet Ihrer Organisation direkt, basierend auf Nutzung erstellt und für Ihren Admin sichtbar, sobald sie ausgestellt sind. Eine bezahlte Plattformrechnung kann optional in Ihrer eigenen Ausgabenberichterstattung erscheinen.","page.payments-and-finance.ctaHeading":"Sehen Sie das vollständige Finanzbild in einem Dashboard","page.payments-and-finance.ctaBody":"Fordern Sie eine Demo an und sehen Sie, wie Mitgliedsbeiträge, Gehaltsabrechnung und Ausgaben in der Praxis zusammenpassen."}};</script>
+<script src="/js/i18n.min.js?v=27" defer></script>
 <script src="/js/consent.min.js?v=1" defer></script>
-<script src="/js/script.min.js?v=17" defer></script>
+<script src="/js/script.min.js?v=18" defer></script>
 </body>
 </html>

@@ -47,7 +47,7 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/images/icon-512.png" />
   <link rel="manifest" href="/site.webmanifest" />
 
-  <link rel="stylesheet" href="/css/style.css?v=25" />
+  <link rel="stylesheet" href="/css/style.css?v=28" />
 
   <script type="application/ld+json">
 {
@@ -150,51 +150,56 @@
       <span class="brand-text">All Mighty Sync</span>
     </a>
     <div class="nav-links">
-      <a href="/#features-section" data-track="feature_navigation_click" data-track-source="industry-page-nav">FEATURES</a>
-      <a href="/#roles-section" data-track="audience_navigation_click" data-track-source="industry-page-nav">ROLES</a>
-      <a href="/#contact-section" data-track="contact_click" data-track-source="industry-page-nav">CONTACT</a>
+      <a href="/#features-section" data-i18n="sp.nav.features" data-track="feature_navigation_click" data-track-source="industry-page-nav">FEATURES</a>
+      <a href="/#roles-section" data-i18n="sp.nav.roles" data-track="audience_navigation_click" data-track-source="industry-page-nav">ROLES</a>
+      <a href="/#contact-section" data-i18n="sp.nav.contact" data-track="contact_click" data-track-source="industry-page-nav">CONTACT</a>
+      <div class="lang-switcher" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="bs">BH</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="de">DE</button>
+      </div>
     </div>
   </div>
 </nav>
 
 <section class="problem-section" style="padding-top: 64px;">
   <div class="container">
-    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);">Home</a> &rsaquo; Multi-Sport Academy Management Software</p>
-    <div class="section-label">FOR MULTI-SPORT ACADEMIES</div>
-    <h1 class="section-heading">Multi-Sport Academy Management Software</h1>
-    <p class="hero-sub" style="max-width: 760px;">All Mighty Sync is club management software built for academies running multiple sports under one organization. Every organization on All Mighty Sync defines its own disciplines, groups and evaluation categories - your platform adapts to how your academy is actually structured, instead of forcing every sport into the same generic template. Administrators get one dashboard across every discipline, team and age group, covering attendance, scheduling, membership payments and parent communication, rather than juggling a separate system per sport. It's available as a mobile app for coaches, parents and athletes, alongside a web dashboard for administrators.</p>
-    <a href="/#contact-section" class="btn-demo" data-track="request_demo_click" data-track-source="industry-page-intro">Book a Multi-Sport Academy Demo</a>
+    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);" data-i18n="sp.breadcrumb.home">Home</a> &rsaquo; Multi-Sport Academy Management Software</p>
+    <div class="section-label" data-i18n="page.multi-sport-academy-management-software.introLabel">FOR MULTI-SPORT ACADEMIES</div>
+    <h1 class="section-heading" data-i18n="page.multi-sport-academy-management-software.h1">Multi-Sport Academy Management Software</h1>
+    <p class="hero-sub" style="max-width: 760px;" data-i18n="page.multi-sport-academy-management-software.introBody">All Mighty Sync is club management software built for academies running multiple sports under one organization. Every organization on All Mighty Sync defines its own disciplines, groups and evaluation categories - your platform adapts to how your academy is actually structured, instead of forcing every sport into the same generic template. Administrators get one dashboard across every discipline, team and age group, covering attendance, scheduling, membership payments and parent communication, rather than juggling a separate system per sport. It's available as a mobile app for coaches, parents and athletes, alongside a web dashboard for administrators.</p>
+    <a href="/#contact-section" class="btn-demo" data-i18n="page.multi-sport-academy-management-software.ctaButton" data-track="request_demo_click" data-track-source="industry-page-intro">Book a Multi-Sport Academy Demo</a>
   </div>
 </section>
 
 <section class="features-section fade-section" id="features-section">
   <div class="container">
-    <div class="section-label">WHAT'S INCLUDED</div>
-    <h2 class="section-heading">Everything you need in one platform</h2>
+    <div class="section-label" data-i18n="sp.included.label">WHAT'S INCLUDED</div>
+    <h2 class="section-heading" data-i18n="sp.included.heading">Everything you need in one platform</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>One dashboard, every discipline</h3>
-        <p class="role-intro">Manage every sport your academy runs - each with its own groups, schedules and evaluation categories - from a single admin view.</p>
+        <h3 data-i18n="page.multi-sport-academy-management-software.feature1.title">One dashboard, every discipline</h3>
+        <p class="role-intro" data-i18n="page.multi-sport-academy-management-software.feature1.body">Manage every sport your academy runs - each with its own groups, schedules and evaluation categories - from a single admin view.</p>
       </div>
 
       <div class="role-card">
-        <h3>Attendance across every sport</h3>
-        <p class="role-intro">QR check-in for training and events in any discipline, with attendance history per athlete, per team and per sport.</p>
+        <h3 data-i18n="page.multi-sport-academy-management-software.feature2.title">Attendance across every sport</h3>
+        <p class="role-intro" data-i18n="page.multi-sport-academy-management-software.feature2.body">QR check-in for training and events in any discipline, with attendance history per athlete, per team and per sport.</p>
       </div>
 
       <div class="role-card">
-        <h3>Custom progress tracking per discipline</h3>
-        <p class="role-intro">Define separate evaluation categories for each sport, so a football team and a swim squad can each be tracked in the terms that make sense for them.</p>
+        <h3 data-i18n="page.multi-sport-academy-management-software.feature3.title">Custom progress tracking per discipline</h3>
+        <p class="role-intro" data-i18n="page.multi-sport-academy-management-software.feature3.body">Define separate evaluation categories for each sport, so a football team and a swim squad can each be tracked in the terms that make sense for them.</p>
       </div>
 
       <div class="role-card">
-        <h3>Membership payments</h3>
-        <p class="role-intro">Monthly membership fees, one-time charges, proof-upload workflow and one-tap approval - a full financial history without a spreadsheet, across every program.</p>
+        <h3 data-i18n="page.multi-sport-academy-management-software.feature4.title">Membership payments</h3>
+        <p class="role-intro" data-i18n="page.multi-sport-academy-management-software.feature4.body">Monthly membership fees, one-time charges, proof-upload workflow and one-tap approval - a full financial history without a spreadsheet, across every program.</p>
       </div>
 
       <div class="role-card">
-        <h3>Parent communication</h3>
-        <p class="role-intro">Push notifications and in-app updates across every sport a child is enrolled in, so parents aren't left following a separate group chat per team.</p>
+        <h3 data-i18n="page.multi-sport-academy-management-software.feature5.title">Parent communication</h3>
+        <p class="role-intro" data-i18n="page.multi-sport-academy-management-software.feature5.body">Push notifications and in-app updates across every sport a child is enrolled in, so parents aren't left following a separate group chat per team.</p>
       </div>
     </div>
   </div>
@@ -203,24 +208,24 @@
 
 <section class="features-section fade-section">
   <div class="container">
-    <div class="section-label">PORTFOLIO &amp; CV</div>
-    <h2 class="section-heading">Define your own assessment categories, not somebody else's template</h2>
-    <p class="hero-sub" style="max-width: 760px;">All Mighty Sync doesn't ship a fixed portfolio template for every discipline. Use the Custom Test Builder to define exactly what you track, and every result becomes a dated record in a benchmarked, exportable portfolio for each athlete. <a href="/student-portfolio/" style="color: var(--orange);">See the full portfolio system &rarr;</a></p>
+    <div class="section-label" data-i18n="sp.portfolio.label">PORTFOLIO &amp; CV</div>
+    <h2 class="section-heading" data-i18n="sp.portfolio.noComp.heading">Define your own assessment categories, not somebody else's template</h2>
+    <p class="hero-sub" style="max-width: 760px;"><span data-i18n="sp.portfolio.noComp.body">All Mighty Sync doesn't ship a fixed portfolio template for every discipline. Use the Custom Test Builder to define exactly what you track, and every result becomes a dated record in a benchmarked, exportable portfolio.</span> <a href="/student-portfolio/" style="color: var(--orange);" data-i18n="sp.portfolio.linkText">See the full portfolio system &rarr;</a></p>
   </div>
 </section>
 
 <section class="problem-section fade-section">
   <div class="container">
-    <div class="section-label">FOR EVERYONE INVOLVED</div>
-    <h2 class="section-heading">Built for admins running the program and parents following along</h2>
+    <div class="section-label" data-i18n="sp.adminsParents.label">FOR EVERYONE INVOLVED</div>
+    <h2 class="section-heading" data-i18n="sp.adminsParents.heading">Built for admins running the program and parents following along</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>For admins</h3>
-        <p class="role-intro">Attendance, scheduling, substitutions, groups and payments - run from one dashboard instead of switching between a spreadsheet, a group chat and a folder of paperwork.</p>
+        <h3 data-i18n="sp.admins.title">For admins</h3>
+        <p class="role-intro" data-i18n="sp.admins.body">Attendance, scheduling, substitutions, groups and payments - run from one dashboard instead of switching between a spreadsheet, a group chat and a folder of paperwork.</p>
       </div>
       <div class="role-card">
-        <h3>For parents</h3>
-        <p class="role-intro">Real-time visibility into schedules, attendance and progress, with push notifications for changes - and access that starts the moment your organization sends an invitation, no separate sign-up needed.</p>
+        <h3 data-i18n="sp.parents.title">For parents</h3>
+        <p class="role-intro" data-i18n="sp.parents.body">Real-time visibility into schedules, attendance and progress, with push notifications for changes - and access that starts the moment your organization sends an invitation, no separate sign-up needed.</p>
       </div>
     </div>
   </div>
@@ -228,39 +233,39 @@
 
 <section class="features-section fade-section">
   <div class="container">
-    <div class="section-label">HEALTH &amp; SAFETY</div>
-    <h2 class="section-heading">Medical information, encrypted and PIN-gated</h2>
-    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;">Allergies, emergency instructions and medical notes are encrypted end-to-end and only visible to authorized, PIN-verified users, with every access logged. <a href="/health-and-safety/" style="color: var(--orange);">See how health &amp; safety records work &rarr;</a></p>
+    <div class="section-label" data-i18n="sp.healthSafety.label">HEALTH &amp; SAFETY</div>
+    <h2 class="section-heading" data-i18n="sp.healthSafety.heading">Medical information, encrypted and PIN-gated</h2>
+    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;"><span data-i18n="sp.healthSafety.body">Allergies, emergency instructions and medical notes are encrypted end-to-end and only visible to authorized, PIN-verified users, with every access logged.</span> <a href="/health-and-safety/" style="color: var(--orange);" data-i18n="sp.healthSafety.linkText">See how health &amp; safety records work &rarr;</a></p>
   </div>
 </section>
 
 <section class="faq-section fade-section" id="faq-section">
   <div class="container">
-    <h2 class="section-heading">FAQ's</h2>
+    <h2 class="section-heading" data-i18n="sp.faq.heading">FAQ's</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>How does All Mighty Sync work for multi-sport academies?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Coaches log attendance and track progress per discipline, using categories defined for that sport. Administrators manage every team, every sport and membership payments from one dashboard. Parents see schedules, attendance and progress across all their children's sports in one app.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.multi-sport-academy-management-software.faq1.q">How does All Mighty Sync work for multi-sport academies?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.multi-sport-academy-management-software.faq1.a">Coaches log attendance and track progress per discipline, using categories defined for that sport. Administrators manage every team, every sport and membership payments from one dashboard. Parents see schedules, attendance and progress across all their children's sports in one app.</p></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Can each sport have its own tracking categories?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Yes. Evaluation categories are defined per discipline, so a football program and a gymnastics program can each track what's actually relevant to them, in the same platform.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.multi-sport-academy-management-software.faq2.q">Can each sport have its own tracking categories?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.multi-sport-academy-management-software.faq2.a">Yes. Evaluation categories are defined per discipline, so a football program and a gymnastics program can each track what's actually relevant to them, in the same platform.</p></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Can parents with children in different sports see everything in one place?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Yes. If a family has children across multiple sports at your academy, parents see attendance, schedules and updates for all of them in a single app.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.multi-sport-academy-management-software.faq3.q">Can parents with children in different sports see everything in one place?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.multi-sport-academy-management-software.faq3.a">Yes. If a family has children across multiple sports at your academy, parents see attendance, schedules and updates for all of them in a single app.</p></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>How does membership payment tracking work?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Administrators set up monthly membership fees or one-time charges, review payment proof uploads, and approve or reject payments with one tap - with a full financial history and dashboard, across every program.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.multi-sport-academy-management-software.faq4.q">How does membership payment tracking work?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.multi-sport-academy-management-software.faq4.a">Administrators set up monthly membership fees or one-time charges, review payment proof uploads, and approve or reject payments with one tap - with a full financial history and dashboard, across every program.</p></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Is All Mighty Sync a mobile app?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Yes. Coaches, parents and athletes use All Mighty Sync as a mobile app on iOS and Android, while administrators can also manage the academy from a web dashboard.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.multi-sport-academy-management-software.faq5.q">Is All Mighty Sync a mobile app?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.multi-sport-academy-management-software.faq5.a">Yes. Coaches, parents and athletes use All Mighty Sync as a mobile app on iOS and Android, while administrators can also manage the academy from a web dashboard.</p></div>
       </div>
     </div>
   </div>
@@ -268,10 +273,10 @@
 
 <section class="final-cta fade-section">
   <div class="container">
-    <h2>See All Mighty Sync in action</h2>
-    <p>Request a demo and see how it fits your organization - no obligation, no setup required to talk it through.</p>
+    <h2 data-i18n="sp.finalCta.heading">See All Mighty Sync in action</h2>
+    <p data-i18n="sp.finalCta.body">Request a demo and see how it fits your organization - no obligation, no setup required to talk it through.</p>
     <div class="cta-btns">
-      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-track="request_demo_click" data-track-source="industry-page-final-cta">Book a Multi-Sport Academy Demo</a>
+      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-i18n="page.multi-sport-academy-management-software.ctaButton" data-track="request_demo_click" data-track-source="industry-page-final-cta">Book a Multi-Sport Academy Demo</a>
     </div>
   </div>
 </section>
@@ -284,62 +289,62 @@
           <img src="/images/logo.svg" alt="All Mighty Sync" class="footer-logo" width="375" height="375" loading="lazy" />
           <span class="footer-brand-name">All Mighty Sync</span>
         </div>
-        <p class="footer-tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
       </div>
       <div class="footer-col">
-        <div class="footer-col-title">Product</div>
+        <div class="footer-col-title" data-i18n="footer.col.product">Product</div>
         <ul class="footer-links">
-          <li><a href="/#features-section">Features</a></li>
-          <li><a href="/#roles-section">Roles</a></li>
-          <li><a href="/#get-started-section">Get Started</a></li>
-          <li><a href="/#faq-section">FAQ</a></li>
+          <li><a href="/#features-section" data-i18n="sp.footer.features">Features</a></li>
+          <li><a href="/#roles-section" data-i18n="sp.footer.roles">Roles</a></li>
+          <li><a href="/#get-started-section" data-i18n="sp.footer.getStarted">Get Started</a></li>
+          <li><a href="/#faq-section" data-i18n="footer.faq">FAQ</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <div class="footer-col-title">Contact</div>
+        <div class="footer-col-title" data-i18n="footer.col.contact">Contact</div>
         <ul class="footer-links footer-links--plain">
           <li><a href="mailto:info@allmightysync.com">info@allmightysync.com</a></li>
           <li><a href="tel:+38761712776">+387 61 71 27 76</a></li>
-          <li>Sarajevo, Bosnia and Herzegovina</li>
+          <li data-i18n="contact.locationValue">Sarajevo, Bosnia and Herzegovina</li>
         </ul>
       </div>
     </div>
     <div class="footer-industries">
-      <div class="footer-col-title">Industries We Serve</div>
+      <div class="footer-col-title" data-i18n="footer.col.industries">Industries We Serve</div>
       <div class="footer-industries-list">
-        <a href="/football-club-management-software/">Football Clubs &amp; Academies</a>
-        <a href="/dance-studio-management-software/">Dance Studios</a>
-        <a href="/drama-school-management-software/">Drama Schools</a>
-        <a href="/music-school-management-software/">Music Schools</a>
-        <a href="/martial-arts-club-management-software/">Martial Arts Clubs</a>
-        <a href="/language-school-management-software/">Language Schools</a>
-        <a href="/art-school-management-software/">Art Schools</a>
-        <a href="/coding-robotics-management-software/">Coding &amp; Robotics</a>
-        <a href="/basketball-club-management-software/">Basketball Clubs</a>
-        <a href="/volleyball-club-management-software/">Volleyball Clubs</a>
-        <a href="/tennis-academy-management-software/">Tennis Academies</a>
-        <a href="/swimming-club-management-software/">Swimming Clubs</a>
-        <a href="/gymnastics-club-management-software/">Gymnastics Clubs</a>
-        <a href="/tutoring-center-management-software/">Tutoring Centers</a>
-        <a href="/after-school-activity-management-software/">After-School Programs</a>
-        <a href="/childrens-activity-center-management-software/">Children's Activity Centers</a>
-        <a href="/multi-sport-academy-management-software/">Multi-Sport Academies</a>
+        <a href="/football-club-management-software/" data-i18n="sp.ind.football">Football Clubs &amp; Academies</a>
+        <a href="/dance-studio-management-software/" data-i18n="sp.ind.dance">Dance Studios</a>
+        <a href="/drama-school-management-software/" data-i18n="sp.ind.drama">Drama Schools</a>
+        <a href="/music-school-management-software/" data-i18n="sp.ind.music">Music Schools</a>
+        <a href="/martial-arts-club-management-software/" data-i18n="sp.ind.martial">Martial Arts Clubs</a>
+        <a href="/language-school-management-software/" data-i18n="sp.ind.language">Language Schools</a>
+        <a href="/art-school-management-software/" data-i18n="sp.ind.art">Art Schools</a>
+        <a href="/coding-robotics-management-software/" data-i18n="sp.ind.coding">Coding &amp; Robotics</a>
+        <a href="/basketball-club-management-software/" data-i18n="sp.ind.basketball">Basketball Clubs</a>
+        <a href="/volleyball-club-management-software/" data-i18n="sp.ind.volleyball">Volleyball Clubs</a>
+        <a href="/tennis-academy-management-software/" data-i18n="sp.ind.tennis">Tennis Academies</a>
+        <a href="/swimming-club-management-software/" data-i18n="sp.ind.swimming">Swimming Clubs</a>
+        <a href="/gymnastics-club-management-software/" data-i18n="sp.ind.gymnastics">Gymnastics Clubs</a>
+        <a href="/tutoring-center-management-software/" data-i18n="sp.ind.tutoring">Tutoring Centers</a>
+        <a href="/after-school-activity-management-software/" data-i18n="sp.ind.afterschool">After-School Programs</a>
+        <a href="/childrens-activity-center-management-software/" data-i18n="sp.ind.childrens">Children's Activity Centers</a>
+        <a href="/multi-sport-academy-management-software/" data-i18n="sp.ind.multisport">Multi-Sport Academies</a>
       </div>
     </div>
     <div class="footer-industries">
-      <div class="footer-col-title">Platform</div>
+      <div class="footer-col-title" data-i18n="footer.col.platform">Platform</div>
       <div class="footer-industries-list">
-        <a href="/student-portfolio/">Student Portfolios</a>
-        <a href="/health-and-safety/">Health &amp; Safety</a>
-        <a href="/safety-and-compliance/">Safety &amp; Compliance</a>
-        <a href="/messaging-and-communication/">Communication</a>
-        <a href="/payments-and-finance/">Payments &amp; Finance</a>
-        <a href="/for-networks/">For Networks &amp; Franchises</a>
+        <a href="/student-portfolio/" data-i18n="sp.plat.portfolio">Student Portfolios</a>
+        <a href="/health-and-safety/" data-i18n="sp.plat.healthSafety">Health &amp; Safety</a>
+        <a href="/safety-and-compliance/" data-i18n="sp.plat.safetyCompliance">Safety &amp; Compliance</a>
+        <a href="/messaging-and-communication/" data-i18n="sp.plat.communication">Communication</a>
+        <a href="/payments-and-finance/" data-i18n="sp.plat.paymentsFinance">Payments &amp; Finance</a>
+        <a href="/for-networks/" data-i18n="sp.plat.forNetworks">For Networks &amp; Franchises</a>
       </div>
     </div>
     <div class="footer-bottom">
       <div class="footer-partners">
-        <span class="partners-label">Supported by</span>
+        <span class="partners-label" data-i18n="footer.supportedBy">Supported by</span>
         <a href="https://f787.ba/" target="_blank" rel="noopener noreferrer">
           <div class="partner-logo-dark" id="foundation-787-logo">
             <img src="/images/foundation-787-logo.svg" alt="Foundation 787" width="142" height="142" loading="lazy" />
@@ -352,24 +357,26 @@
         </a>
       </div>
       <div class="footer-bottom-right">
-        <span class="copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
-        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;">Privacy Policy</a>
+        <span class="copyright" data-i18n="footer.copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
+        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;" data-i18n="footer.privacyPolicy">Privacy Policy</a>
       </div>
     </div>
   </div>
 </footer>
 
 <div id="consent-banner" class="consent-banner" hidden>
-  <div class="consent-banner-text">
+  <div class="consent-banner-text" data-i18n-html="sp.consent.html">
     We use analytics cookies to understand how visitors use this site. See our <a href="/privacy-policy/">Privacy Policy</a>.
   </div>
   <div class="consent-banner-actions">
-    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject">Reject</button>
-    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept">Accept</button>
+    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject" data-i18n="sp.consent.reject">Reject</button>
+    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept" data-i18n="sp.consent.accept">Accept</button>
   </div>
 </div>
 
+<script>window.AMSYNC_PAGE_I18N = {"en":{"page.multi-sport-academy-management-software.h1":"Multi-Sport Academy Management Software","page.multi-sport-academy-management-software.introLabel":"FOR MULTI-SPORT ACADEMIES","page.multi-sport-academy-management-software.introBody":"All Mighty Sync is club management software built for academies running multiple sports under one organization. Every organization on All Mighty Sync defines its own disciplines, groups and evaluation categories - your platform adapts to how your academy is actually structured, instead of forcing every sport into the same generic template. Administrators get one dashboard across every discipline, team and age group, covering attendance, scheduling, membership payments and parent communication, rather than juggling a separate system per sport. It's available as a mobile app for coaches, parents and athletes, alongside a web dashboard for administrators.","page.multi-sport-academy-management-software.ctaButton":"Book a Multi-Sport Academy Demo","page.multi-sport-academy-management-software.feature1.title":"One dashboard, every discipline","page.multi-sport-academy-management-software.feature1.body":"Manage every sport your academy runs - each with its own groups, schedules and evaluation categories - from a single admin view.","page.multi-sport-academy-management-software.feature2.title":"Attendance across every sport","page.multi-sport-academy-management-software.feature2.body":"QR check-in for training and events in any discipline, with attendance history per athlete, per team and per sport.","page.multi-sport-academy-management-software.feature3.title":"Custom progress tracking per discipline","page.multi-sport-academy-management-software.feature3.body":"Define separate evaluation categories for each sport, so a football team and a swim squad can each be tracked in the terms that make sense for them.","page.multi-sport-academy-management-software.feature4.title":"Membership payments","page.multi-sport-academy-management-software.feature4.body":"Monthly membership fees, one-time charges, proof-upload workflow and one-tap approval - a full financial history without a spreadsheet, across every program.","page.multi-sport-academy-management-software.feature5.title":"Parent communication","page.multi-sport-academy-management-software.feature5.body":"Push notifications and in-app updates across every sport a child is enrolled in, so parents aren't left following a separate group chat per team.","page.multi-sport-academy-management-software.faq1.q":"How does All Mighty Sync work for multi-sport academies?","page.multi-sport-academy-management-software.faq1.a":"Coaches log attendance and track progress per discipline, using categories defined for that sport. Administrators manage every team, every sport and membership payments from one dashboard. Parents see schedules, attendance and progress across all their children's sports in one app.","page.multi-sport-academy-management-software.faq2.q":"Can each sport have its own tracking categories?","page.multi-sport-academy-management-software.faq2.a":"Yes. Evaluation categories are defined per discipline, so a football program and a gymnastics program can each track what's actually relevant to them, in the same platform.","page.multi-sport-academy-management-software.faq3.q":"Can parents with children in different sports see everything in one place?","page.multi-sport-academy-management-software.faq3.a":"Yes. If a family has children across multiple sports at your academy, parents see attendance, schedules and updates for all of them in a single app.","page.multi-sport-academy-management-software.faq4.q":"How does membership payment tracking work?","page.multi-sport-academy-management-software.faq4.a":"Administrators set up monthly membership fees or one-time charges, review payment proof uploads, and approve or reject payments with one tap - with a full financial history and dashboard, across every program.","page.multi-sport-academy-management-software.faq5.q":"Is All Mighty Sync a mobile app?","page.multi-sport-academy-management-software.faq5.a":"Yes. Coaches, parents and athletes use All Mighty Sync as a mobile app on iOS and Android, while administrators can also manage the academy from a web dashboard."},"bs":{"page.multi-sport-academy-management-software.h1":"Softver za upravljanje multi-sportskom akademijom","page.multi-sport-academy-management-software.introLabel":"ZA MULTI-SPORTSKE AKADEMIJE","page.multi-sport-academy-management-software.introBody":"All Mighty Sync je softver za upravljanje klubovima napravljen za akademije koje vode više sportova unutar jedne organizacije. Svaka organizacija na All Mighty Sync-u definiše vlastite discipline, grupe i kategorije procjene - vaša platforma se prilagođava stvarnoj strukturi vaše akademije, umjesto da nameće isti generički predložak svakom sportu. Administratori dobijaju jednu kontrolnu tablu za svaku disciplinu, tim i uzrasnu grupu, koja pokriva prisustvo, raspored, članarine i komunikaciju s roditeljima, umjesto žongliranja odvojenim sistemom za svaki sport. Dostupan je kao mobilna aplikacija za trenere, roditelje i sportiste, uz web kontrolnu tablu za administratore.","page.multi-sport-academy-management-software.ctaButton":"Zakažite Demo za Multi-Sportsku Akademiju","page.multi-sport-academy-management-software.feature1.title":"Jedna kontrolna tabla, svaka disciplina","page.multi-sport-academy-management-software.feature1.body":"Upravljajte svakim sportom koji vaša akademija vodi - svaki sa svojim grupama, rasporedima i kategorijama procjene - s jednog admin pregleda.","page.multi-sport-academy-management-software.feature2.title":"Prisustvo u svakom sportu","page.multi-sport-academy-management-software.feature2.body":"QR prijava za treninge i događaje u bilo kojoj disciplini, s historijom prisustva po sportisti, po timu i po sportu.","page.multi-sport-academy-management-software.feature3.title":"Prilagođeno praćenje napretka po disciplini","page.multi-sport-academy-management-software.feature3.body":"Definišite odvojene kategorije procjene za svaki sport, tako da fudbalski tim i plivačka ekipa mogu biti praćeni terminima koji imaju smisla za njih.","page.multi-sport-academy-management-software.feature4.title":"Članarine","page.multi-sport-academy-management-software.feature4.body":"Mjesečne članarine, jednokratne naknade, slanje dokaza o uplati i odobrenje jednim dodirom - puna finansijska historija bez Excel tabele, za svaki program.","page.multi-sport-academy-management-software.feature5.title":"Komunikacija s roditeljima","page.multi-sport-academy-management-software.feature5.body":"Push obavijesti i ažuriranja u aplikaciji za svaki sport u kojem je dijete upisano, tako da roditelji ne prate poseban grupni chat za svaki tim.","page.multi-sport-academy-management-software.faq1.q":"Kako All Mighty Sync funkcioniše za multi-sportske akademije?","page.multi-sport-academy-management-software.faq1.a":"Treneri evidentiraju prisustvo i prate napredak po disciplini, koristeći kategorije definisane za taj sport. Administratori upravljaju svakim timom, svakim sportom i članarinama s jedne kontrolne table. Roditelji vide rasporede, prisustvo i napredak za sve sportove svoje djece u jednoj aplikaciji.","page.multi-sport-academy-management-software.faq2.q":"Može li svaki sport imati vlastite kategorije praćenja?","page.multi-sport-academy-management-software.faq2.a":"Da. Kategorije procjene se definišu po disciplini, tako da fudbalski i gimnastički program mogu pratiti ono što je stvarno relevantno za njih, na istoj platformi.","page.multi-sport-academy-management-software.faq3.q":"Mogu li roditelji s djecom u različitim sportovima vidjeti sve na jednom mjestu?","page.multi-sport-academy-management-software.faq3.a":"Da. Ako porodica ima djecu u više sportova u vašoj akademiji, roditelji vide prisustvo, rasporede i ažuriranja za sve njih u jednoj aplikaciji.","page.multi-sport-academy-management-software.faq4.q":"Kako funkcioniše praćenje članarina?","page.multi-sport-academy-management-software.faq4.a":"Administratori postavljaju mjesečne članarine ili jednokratne naknade, pregledaju dokaze o uplati i odobravaju ili odbijaju plaćanje jednim dodirom - uz punu finansijsku historiju i kontrolnu tablu, za svaki program.","page.multi-sport-academy-management-software.faq5.q":"Da li je All Mighty Sync mobilna aplikacija?","page.multi-sport-academy-management-software.faq5.a":"Da. Treneri, roditelji i sportisti koriste All Mighty Sync kao mobilnu aplikaciju na iOS i Android, dok administratori mogu upravljati akademijom i putem web kontrolne table."},"de":{"page.multi-sport-academy-management-software.h1":"Software für Multisport-Akademieverwaltung","page.multi-sport-academy-management-software.introLabel":"FÜR MULTISPORT-AKADEMIEN","page.multi-sport-academy-management-software.introBody":"All Mighty Sync ist eine Vereinsverwaltungssoftware für Akademien, die mehrere Sportarten innerhalb einer Organisation anbieten. Jede Organisation bei All Mighty Sync definiert ihre eigenen Disziplinen, Gruppen und Bewertungskategorien - Ihre Plattform passt sich an die tatsächliche Struktur Ihrer Akademie an, statt jeder Sportart dieselbe generische Vorlage aufzuzwingen. Administratoren erhalten ein Dashboard für jede Disziplin, jedes Team und jede Altersgruppe, das Anwesenheit, Terminplanung, Mitgliedsbeiträge und Elternkommunikation abdeckt, statt ein separates System pro Sportart zu jonglieren. Die App steht Trainern, Eltern und Athleten als mobile App zur Verfügung, Administratoren zusätzlich als Web-Dashboard.","page.multi-sport-academy-management-software.ctaButton":"Demo für Multisport-Akademie buchen","page.multi-sport-academy-management-software.feature1.title":"Ein Dashboard, jede Disziplin","page.multi-sport-academy-management-software.feature1.body":"Verwalten Sie jede Sportart Ihrer Akademie - jede mit eigenen Gruppen, Zeitplänen und Bewertungskategorien - über eine einzige Admin-Ansicht.","page.multi-sport-academy-management-software.feature2.title":"Anwesenheit über jede Sportart hinweg","page.multi-sport-academy-management-software.feature2.body":"QR-Check-in für Training und Veranstaltungen in jeder Disziplin, mit Anwesenheitshistorie pro Athlet, Team und Sportart.","page.multi-sport-academy-management-software.feature3.title":"Individuelle Fortschrittsverfolgung pro Disziplin","page.multi-sport-academy-management-software.feature3.body":"Definieren Sie separate Bewertungskategorien für jede Sportart, sodass ein Fußballteam und eine Schwimmmannschaft jeweils in den für sie sinnvollen Begriffen verfolgt werden können.","page.multi-sport-academy-management-software.feature4.title":"Mitgliedsbeiträge","page.multi-sport-academy-management-software.feature4.body":"Monatliche Mitgliedsbeiträge, einmalige Gebühren, Beleg-Upload und Genehmigung mit einem Tipp - eine vollständige Finanzhistorie ganz ohne Tabelle, für jedes Programm.","page.multi-sport-academy-management-software.feature5.title":"Elternkommunikation","page.multi-sport-academy-management-software.feature5.body":"Push-Benachrichtigungen und In-App-Updates über jede Sportart, in der ein Kind angemeldet ist, damit Eltern nicht auf einen separaten Gruppenchat pro Team angewiesen sind.","page.multi-sport-academy-management-software.faq1.q":"Wie funktioniert All Mighty Sync für Multisport-Akademien?","page.multi-sport-academy-management-software.faq1.a":"Trainer erfassen Anwesenheit und verfolgen den Fortschritt pro Disziplin, anhand von Kategorien, die für diese Sportart definiert sind. Administratoren verwalten jedes Team, jede Sportart und Mitgliedsbeiträge von einem Dashboard aus. Eltern sehen Zeitpläne, Anwesenheit und Fortschritt für alle Sportarten ihrer Kinder in einer App.","page.multi-sport-academy-management-software.faq2.q":"Kann jede Sportart eigene Verfolgungskategorien haben?","page.multi-sport-academy-management-software.faq2.a":"Ja. Bewertungskategorien werden pro Disziplin definiert, sodass ein Fußball- und ein Turnprogramm jeweils verfolgen können, was für sie tatsächlich relevant ist, auf derselben Plattform.","page.multi-sport-academy-management-software.faq3.q":"Können Eltern mit Kindern in verschiedenen Sportarten alles an einem Ort sehen?","page.multi-sport-academy-management-software.faq3.a":"Ja. Wenn eine Familie Kinder in mehreren Sportarten Ihrer Akademie hat, sehen Eltern Anwesenheit, Zeitpläne und Updates für alle in einer einzigen App.","page.multi-sport-academy-management-software.faq4.q":"Wie funktioniert die Verfolgung von Mitgliedsbeiträgen?","page.multi-sport-academy-management-software.faq4.a":"Administratoren richten monatliche Mitgliedsbeiträge oder einmalige Gebühren ein, prüfen hochgeladene Zahlungsbelege und genehmigen oder lehnen Zahlungen mit einem Tipp ab - mit vollständiger Finanzhistorie und Dashboard, für jedes Programm.","page.multi-sport-academy-management-software.faq5.q":"Ist All Mighty Sync eine mobile App?","page.multi-sport-academy-management-software.faq5.a":"Ja. Trainer, Eltern und Athleten nutzen All Mighty Sync als mobile App auf iOS und Android, während Administratoren die Akademie auch über ein Web-Dashboard verwalten können."}};</script>
+<script src="/js/i18n.min.js?v=27" defer></script>
 <script src="/js/consent.min.js?v=1" defer></script>
-<script src="/js/script.min.js?v=17" defer></script>
+<script src="/js/script.min.js?v=18" defer></script>
 </body>
 </html>

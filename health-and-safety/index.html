@@ -101,60 +101,65 @@
       <span class="brand-text">All Mighty Sync</span>
     </a>
     <div class="nav-links">
-      <a href="/#features-section" data-track="feature_navigation_click" data-track-source="health-safety-page-nav">FEATURES</a>
-      <a href="/#roles-section" data-track="audience_navigation_click" data-track-source="health-safety-page-nav">ROLES</a>
-      <a href="/#contact-section" data-track="contact_click" data-track-source="health-safety-page-nav">CONTACT</a>
+      <a href="/#features-section" data-i18n="sp.nav.features" data-track="feature_navigation_click" data-track-source="health-safety-page-nav">FEATURES</a>
+      <a href="/#roles-section" data-i18n="sp.nav.roles" data-track="audience_navigation_click" data-track-source="health-safety-page-nav">ROLES</a>
+      <a href="/#contact-section" data-i18n="sp.nav.contact" data-track="contact_click" data-track-source="health-safety-page-nav">CONTACT</a>
+      <div class="lang-switcher" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="bs">BH</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="de">DE</button>
+      </div>
     </div>
   </div>
 </nav>
 
 <section class="problem-section" style="padding-top: 64px;">
   <div class="container">
-    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);">Home</a> &rsaquo; Health &amp; Safety</p>
-    <div class="section-label">TRUST &amp; COMPLIANCE</div>
-    <h1 class="section-heading">Every child's medical information, encrypted, PIN-gated, and only ever seen by the people who need it.</h1>
-    <p class="hero-sub" style="max-width: 760px;">Most club management tools treat allergies and emergency instructions like any other text field. All Mighty Sync treats them like what they are: sensitive medical data that needs encryption, access control, and an audit trail - not a spreadsheet column.</p>
+    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);" data-i18n="sp.breadcrumb.home">Home</a> &rsaquo; <span data-i18n="page.health-and-safety.breadcrumbLabel">Health &amp; Safety</span></p>
+    <div class="section-label" data-i18n="page.health-and-safety.heroLabel">TRUST &amp; COMPLIANCE</div>
+    <h1 class="section-heading" data-i18n="page.health-and-safety.h1">Every child's medical information, encrypted, PIN-gated, and only ever seen by the people who need it.</h1>
+    <p class="hero-sub" style="max-width: 760px;" data-i18n="page.health-and-safety.heroBody">Most club management tools treat allergies and emergency instructions like any other text field. All Mighty Sync treats them like what they are: sensitive medical data that needs encryption, access control, and an audit trail - not a spreadsheet column.</p>
     <div class="trust-row" style="margin-top: 20px; margin-bottom: 24px;">
-      <span class="trust-item">✓ End-to-end encrypted</span>
-      <span class="trust-item">✓ PIN-gated access</span>
-      <span class="trust-item">✓ Full audit trail</span>
+      <span class="trust-item" data-i18n="page.health-and-safety.trust1">✓ End-to-end encrypted</span>
+      <span class="trust-item" data-i18n="page.health-and-safety.trust2">✓ PIN-gated access</span>
+      <span class="trust-item" data-i18n="page.health-and-safety.trust3">✓ Full audit trail</span>
     </div>
-    <a href="/#contact-section" class="btn-demo" data-track="request_demo_click" data-track-source="health-safety-page-intro">Request a Demo</a>
+    <a href="/#contact-section" class="btn-demo" data-i18n="access.cta" data-track="request_demo_click" data-track-source="health-safety-page-intro">Request a Demo</a>
   </div>
 </section>
 
 <section class="features-section fade-section" id="features-section">
   <div class="container">
-    <div class="section-label">HOW IT WORKS</div>
-    <h2 class="section-heading">Built for the way medical data actually needs to be handled</h2>
+    <div class="section-label" data-i18n="page.health-and-safety.featuresLabel">HOW IT WORKS</div>
+    <h2 class="section-heading" data-i18n="page.health-and-safety.featuresHeading">Built for the way medical data actually needs to be handled</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>End-to-end encryption</h3>
-        <p class="role-intro">Every health and safety record is encrypted using pgp_sym_encrypt, with the encryption key held in a dedicated vault - never stored alongside the data it protects.</p>
+        <h3 data-i18n="page.health-and-safety.feature1.title">End-to-end encryption</h3>
+        <p class="role-intro" data-i18n="page.health-and-safety.feature1.body">Every health and safety record is encrypted using pgp_sym_encrypt, with the encryption key held in a dedicated vault - never stored alongside the data it protects.</p>
       </div>
       <div class="role-card">
-        <h3>PIN-gated access</h3>
-        <p class="role-intro">Encryption alone isn't the whole story. Only authorized users who enter the correct PIN can view or edit a health record, even if they otherwise have access to the student's profile.</p>
+        <h3 data-i18n="page.health-and-safety.feature2.title">PIN-gated access</h3>
+        <p class="role-intro" data-i18n="page.health-and-safety.feature2.body">Encryption alone isn't the whole story. Only authorized users who enter the correct PIN can view or edit a health record, even if they otherwise have access to the student's profile.</p>
       </div>
       <div class="role-card">
-        <h3>Full audit trail</h3>
-        <p class="role-intro">Every single access to a health record is logged - who looked at what, and when. Nothing about who has viewed a child's medical information is left to guesswork.</p>
+        <h3 data-i18n="page.health-and-safety.feature3.title">Full audit trail</h3>
+        <p class="role-intro" data-i18n="page.health-and-safety.feature3.body">Every single access to a health record is logged - who looked at what, and when. Nothing about who has viewed a child's medical information is left to guesswork.</p>
       </div>
       <div class="role-card">
-        <h3>Captured at invite time</h3>
-        <p class="role-intro">Medical information can be entered before a student's account even exists. It's encrypted the instant it's submitted and automatically carried over the moment registration is completed.</p>
+        <h3 data-i18n="page.health-and-safety.feature4.title">Captured at invite time</h3>
+        <p class="role-intro" data-i18n="page.health-and-safety.feature4.body">Medical information can be entered before a student's account even exists. It's encrypted the instant it's submitted and automatically carried over the moment registration is completed.</p>
       </div>
       <div class="role-card">
-        <h3>Dependent children, handled atomically</h3>
-        <p class="role-intro">For young children who never register themselves, health data is written atomically at account creation - so there's never a window where the account exists without it.</p>
+        <h3 data-i18n="page.health-and-safety.feature5.title">Dependent children, handled atomically</h3>
+        <p class="role-intro" data-i18n="page.health-and-safety.feature5.body">For young children who never register themselves, health data is written atomically at account creation - so there's never a window where the account exists without it.</p>
       </div>
       <div class="role-card">
-        <h3>Editable after onboarding, no exceptions</h3>
-        <p class="role-intro">Data entered at invite time isn't locked in a special state. It's fully editable afterward through the same admin and parent screens used for every other student record.</p>
+        <h3 data-i18n="page.health-and-safety.feature6.title">Editable after onboarding, no exceptions</h3>
+        <p class="role-intro" data-i18n="page.health-and-safety.feature6.body">Data entered at invite time isn't locked in a special state. It's fully editable afterward through the same admin and parent screens used for every other student record.</p>
       </div>
       <div class="role-card">
-        <h3>Pre-class and pre-event alerts</h3>
-        <p class="role-intro">Teachers and admins get an alert before a class or event if a specific child's medical needs require attention - so it's surfaced automatically, not something someone has to remember to check.</p>
+        <h3 data-i18n="page.health-and-safety.feature7.title">Pre-class and pre-event alerts</h3>
+        <p class="role-intro" data-i18n="page.health-and-safety.feature7.body">Teachers and admins get an alert before a class or event if a specific child's medical needs require attention - so it's surfaced automatically, not something someone has to remember to check.</p>
       </div>
     </div>
   </div>
@@ -162,28 +167,28 @@
 
 <section class="problem-section fade-section">
   <div class="container">
-    <div class="section-label">WHAT'S RECORDED</div>
-    <h2 class="section-heading">Two tiers of access, matched to how sensitive the field actually is</h2>
+    <div class="section-label" data-i18n="page.health-and-safety.recordedLabel">WHAT'S RECORDED</div>
+    <h2 class="section-heading" data-i18n="page.health-and-safety.recordedHeading">Two tiers of access, matched to how sensitive the field actually is</h2>
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 28px;">
       <div style="background: rgba(254, 251, 240, 0.82); border: 1px solid var(--border); border-radius: 20px; padding: 32px;">
-        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 6px; color: var(--ink);">Visible to authorized parents &amp; admins</h3>
-        <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;">The information a teacher or coach may need to act on quickly.</p>
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 6px; color: var(--ink);" data-i18n="page.health-and-safety.col1.title">Visible to authorized parents &amp; admins</h3>
+        <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;" data-i18n="page.health-and-safety.col1.subtitle">The information a teacher or coach may need to act on quickly.</p>
         <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
-          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Allergies - name, severity, emergency action, medication location</li>
-          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">General health notes</li>
-          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Emergency instructions</li>
-          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Medication details</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.health-and-safety.col1.li1">Allergies - name, severity, emergency action, medication location</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.health-and-safety.col1.li2">General health notes</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.health-and-safety.col1.li3">Emergency instructions</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.health-and-safety.col1.li4">Medication details</li>
         </ul>
       </div>
       <div style="background: rgba(254, 251, 240, 0.82); border: 1px solid var(--border); border-radius: 20px; padding: 32px;">
-        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 6px; color: var(--ink);">Admin-only</h3>
-        <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;">More sensitive history, restricted to organization admins.</p>
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 6px; color: var(--ink);" data-i18n="page.health-and-safety.col2.title">Admin-only</h3>
+        <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;" data-i18n="page.health-and-safety.col2.subtitle">More sensitive history, restricted to organization admins.</p>
         <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
-          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Blood type</li>
-          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Diagnoses</li>
-          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Regular medication</li>
-          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Fractures, injuries, operations &amp; hospitalizations</li>
-          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;">Staff notes</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.health-and-safety.col2.li1">Blood type</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.health-and-safety.col2.li2">Diagnoses</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.health-and-safety.col2.li3">Regular medication</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.health-and-safety.col2.li4">Fractures, injuries, operations &amp; hospitalizations</li>
+          <li style="font-size: 14px; color: var(--muted); line-height: 1.6;" data-i18n="page.health-and-safety.col2.li5">Staff notes</li>
         </ul>
       </div>
     </div>
@@ -192,27 +197,27 @@
 
 <section class="faq-section fade-section" id="faq-section">
   <div class="container">
-    <h2 class="section-heading">FAQ's</h2>
+    <h2 class="section-heading" data-i18n="sp.faq.heading">FAQ's</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>How is health and safety data protected?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Every health and safety record is encrypted end-to-end using pgp_sym_encrypt with a key stored in a dedicated vault, not alongside the data itself. On top of encryption, access is PIN-gated - only authorized users who enter the correct PIN can view or edit a record - and every access is logged in a full audit trail.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.health-and-safety.faq1.q">How is health and safety data protected?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.health-and-safety.faq1.a">Every health and safety record is encrypted end-to-end using pgp_sym_encrypt with a key stored in a dedicated vault, not alongside the data itself. On top of encryption, access is PIN-gated - only authorized users who enter the correct PIN can view or edit a record - and every access is logged in a full audit trail.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Who can see a student's medical information?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Access is role-based and PIN-gated. Standard fields (allergies, health notes, emergency instructions, medication details) are visible to authorized parents and admins. A smaller set of admin-only fields - blood type, diagnoses, regular medication, and history of fractures, injuries, operations or hospitalizations - is restricted to admins alone.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.health-and-safety.faq2.q">Who can see a student's medical information?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.health-and-safety.faq2.a">Access is role-based and PIN-gated. Standard fields (allergies, health notes, emergency instructions, medication details) are visible to authorized parents and admins. A smaller set of admin-only fields - blood type, diagnoses, regular medication, and history of fractures, injuries, operations or hospitalizations - is restricted to admins alone.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Can medical information be collected before a student's account exists?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Yes. Health and safety data can be captured at invite time, before the student account is even created. It's encrypted the moment it's entered and automatically transferred to the student's record once registration is completed - no re-entry required.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.health-and-safety.faq3.q">Can medical information be collected before a student's account exists?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.health-and-safety.faq3.a">Yes. Health and safety data can be captured at invite time, before the student account is even created. It's encrypted the moment it's entered and automatically transferred to the student's record once registration is completed - no re-entry required.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>How does this work for young children who don't register themselves?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>For dependent children - typically young kids who never create their own account - health data is written atomically at account creation, alongside the account itself. There's no special-cased behavior afterward: it's fully editable through the same admin and parent screens as any other student record.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.health-and-safety.faq4.q">How does this work for young children who don't register themselves?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.health-and-safety.faq4.a">For dependent children - typically young kids who never create their own account - health data is written atomically at account creation, alongside the account itself. There's no special-cased behavior afterward: it's fully editable through the same admin and parent screens as any other student record.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Do teachers get warned about a child's medical needs before class?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Yes. Teachers and admins receive an alert before a class or event if a specific child's medical needs require attention, so nothing depends on someone remembering to check a file in advance.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.health-and-safety.faq5.q">Do teachers get warned about a child's medical needs before class?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.health-and-safety.faq5.a">Yes. Teachers and admins receive an alert before a class or event if a specific child's medical needs require attention, so nothing depends on someone remembering to check a file in advance.</p></div>
       </div>
     </div>
   </div>
@@ -220,10 +225,10 @@
 
 <section class="final-cta fade-section">
   <div class="container">
-    <h2>Give parents a reason to trust you with more than attendance</h2>
-    <p>See how encrypted, PIN-gated health records fit into the rest of your organization's setup - no obligation, no setup required to talk it through.</p>
+    <h2 data-i18n="page.health-and-safety.ctaHeading">Give parents a reason to trust you with more than attendance</h2>
+    <p data-i18n="page.health-and-safety.ctaBody">See how encrypted, PIN-gated health records fit into the rest of your organization's setup - no obligation, no setup required to talk it through.</p>
     <div class="cta-btns">
-      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-track="request_demo_click" data-track-source="health-safety-page-final-cta">Request a Demo</a>
+      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-i18n="access.cta" data-track="request_demo_click" data-track-source="health-safety-page-final-cta">Request a Demo</a>
     </div>
   </div>
 </section>
@@ -236,62 +241,62 @@
           <img src="/images/logo.svg" alt="All Mighty Sync" class="footer-logo" width="375" height="375" loading="lazy" />
           <span class="footer-brand-name">All Mighty Sync</span>
         </div>
-        <p class="footer-tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
       </div>
       <div class="footer-col">
-        <div class="footer-col-title">Product</div>
+        <div class="footer-col-title" data-i18n="footer.col.product">Product</div>
         <ul class="footer-links">
-          <li><a href="/#features-section">Features</a></li>
-          <li><a href="/#roles-section">Roles</a></li>
-          <li><a href="/#get-started-section">Get Started</a></li>
-          <li><a href="/#faq-section">FAQ</a></li>
+          <li><a href="/#features-section" data-i18n="sp.footer.features">Features</a></li>
+          <li><a href="/#roles-section" data-i18n="sp.footer.roles">Roles</a></li>
+          <li><a href="/#get-started-section" data-i18n="sp.footer.getStarted">Get Started</a></li>
+          <li><a href="/#faq-section" data-i18n="footer.faq">FAQ</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <div class="footer-col-title">Contact</div>
+        <div class="footer-col-title" data-i18n="footer.col.contact">Contact</div>
         <ul class="footer-links footer-links--plain">
           <li><a href="mailto:info@allmightysync.com">info@allmightysync.com</a></li>
           <li><a href="tel:+38761712776">+387 61 71 27 76</a></li>
-          <li>Sarajevo, Bosnia and Herzegovina</li>
+          <li data-i18n="contact.locationValue">Sarajevo, Bosnia and Herzegovina</li>
         </ul>
       </div>
     </div>
     <div class="footer-industries">
-      <div class="footer-col-title">Industries We Serve</div>
+      <div class="footer-col-title" data-i18n="footer.col.industries">Industries We Serve</div>
       <div class="footer-industries-list">
-        <a href="/football-club-management-software/">Football Clubs &amp; Academies</a>
-        <a href="/dance-studio-management-software/">Dance Studios</a>
-        <a href="/drama-school-management-software/">Drama Schools</a>
-        <a href="/music-school-management-software/">Music Schools</a>
-        <a href="/martial-arts-club-management-software/">Martial Arts Clubs</a>
-        <a href="/language-school-management-software/">Language Schools</a>
-        <a href="/art-school-management-software/">Art Schools</a>
-        <a href="/coding-robotics-management-software/">Coding &amp; Robotics</a>
-        <a href="/basketball-club-management-software/">Basketball Clubs</a>
-        <a href="/volleyball-club-management-software/">Volleyball Clubs</a>
-        <a href="/tennis-academy-management-software/">Tennis Academies</a>
-        <a href="/swimming-club-management-software/">Swimming Clubs</a>
-        <a href="/gymnastics-club-management-software/">Gymnastics Clubs</a>
-        <a href="/tutoring-center-management-software/">Tutoring Centers</a>
-        <a href="/after-school-activity-management-software/">After-School Programs</a>
-        <a href="/childrens-activity-center-management-software/">Children's Activity Centers</a>
-        <a href="/multi-sport-academy-management-software/">Multi-Sport Academies</a>
+        <a href="/football-club-management-software/" data-i18n="sp.ind.football">Football Clubs &amp; Academies</a>
+        <a href="/dance-studio-management-software/" data-i18n="sp.ind.dance">Dance Studios</a>
+        <a href="/drama-school-management-software/" data-i18n="sp.ind.drama">Drama Schools</a>
+        <a href="/music-school-management-software/" data-i18n="sp.ind.music">Music Schools</a>
+        <a href="/martial-arts-club-management-software/" data-i18n="sp.ind.martial">Martial Arts Clubs</a>
+        <a href="/language-school-management-software/" data-i18n="sp.ind.language">Language Schools</a>
+        <a href="/art-school-management-software/" data-i18n="sp.ind.art">Art Schools</a>
+        <a href="/coding-robotics-management-software/" data-i18n="sp.ind.coding">Coding &amp; Robotics</a>
+        <a href="/basketball-club-management-software/" data-i18n="sp.ind.basketball">Basketball Clubs</a>
+        <a href="/volleyball-club-management-software/" data-i18n="sp.ind.volleyball">Volleyball Clubs</a>
+        <a href="/tennis-academy-management-software/" data-i18n="sp.ind.tennis">Tennis Academies</a>
+        <a href="/swimming-club-management-software/" data-i18n="sp.ind.swimming">Swimming Clubs</a>
+        <a href="/gymnastics-club-management-software/" data-i18n="sp.ind.gymnastics">Gymnastics Clubs</a>
+        <a href="/tutoring-center-management-software/" data-i18n="sp.ind.tutoring">Tutoring Centers</a>
+        <a href="/after-school-activity-management-software/" data-i18n="sp.ind.afterschool">After-School Programs</a>
+        <a href="/childrens-activity-center-management-software/" data-i18n="sp.ind.childrens">Children's Activity Centers</a>
+        <a href="/multi-sport-academy-management-software/" data-i18n="sp.ind.multisport">Multi-Sport Academies</a>
       </div>
     </div>
     <div class="footer-industries">
-      <div class="footer-col-title">Platform</div>
+      <div class="footer-col-title" data-i18n="footer.col.platform">Platform</div>
       <div class="footer-industries-list">
-        <a href="/student-portfolio/">Student Portfolios</a>
-        <a href="/health-and-safety/">Health &amp; Safety</a>
-        <a href="/safety-and-compliance/">Safety &amp; Compliance</a>
-        <a href="/messaging-and-communication/">Communication</a>
-        <a href="/payments-and-finance/">Payments &amp; Finance</a>
-        <a href="/for-networks/">For Networks &amp; Franchises</a>
+        <a href="/student-portfolio/" data-i18n="sp.plat.portfolio">Student Portfolios</a>
+        <a href="/health-and-safety/" data-i18n="sp.plat.healthSafety">Health &amp; Safety</a>
+        <a href="/safety-and-compliance/" data-i18n="sp.plat.safetyCompliance">Safety &amp; Compliance</a>
+        <a href="/messaging-and-communication/" data-i18n="sp.plat.communication">Communication</a>
+        <a href="/payments-and-finance/" data-i18n="sp.plat.paymentsFinance">Payments &amp; Finance</a>
+        <a href="/for-networks/" data-i18n="sp.plat.forNetworks">For Networks &amp; Franchises</a>
       </div>
     </div>
     <div class="footer-bottom">
       <div class="footer-partners">
-        <span class="partners-label">Supported by</span>
+        <span class="partners-label" data-i18n="footer.supportedBy">Supported by</span>
         <a href="https://f787.ba/" target="_blank" rel="noopener noreferrer">
           <div class="partner-logo-dark" id="foundation-787-logo">
             <img src="/images/foundation-787-logo.svg" alt="Foundation 787" width="142" height="142" loading="lazy" />
@@ -304,24 +309,26 @@
         </a>
       </div>
       <div class="footer-bottom-right">
-        <span class="copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
-        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;">Privacy Policy</a>
+        <span class="copyright" data-i18n="footer.copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
+        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;" data-i18n="footer.privacyPolicy">Privacy Policy</a>
       </div>
     </div>
   </div>
 </footer>
 
 <div id="consent-banner" class="consent-banner" hidden>
-  <div class="consent-banner-text">
+  <div class="consent-banner-text" data-i18n-html="sp.consent.html">
     We use analytics cookies to understand how visitors use this site. See our <a href="/privacy-policy/">Privacy Policy</a>.
   </div>
   <div class="consent-banner-actions">
-    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject">Reject</button>
-    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept">Accept</button>
+    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject" data-i18n="sp.consent.reject">Reject</button>
+    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept" data-i18n="sp.consent.accept">Accept</button>
   </div>
 </div>
 
+<script>window.AMSYNC_PAGE_I18N = {"en":{"page.health-and-safety.breadcrumbLabel":"Health & Safety","page.health-and-safety.heroLabel":"TRUST & COMPLIANCE","page.health-and-safety.h1":"Every child's medical information, encrypted, PIN-gated, and only ever seen by the people who need it.","page.health-and-safety.heroBody":"Most club management tools treat allergies and emergency instructions like any other text field. All Mighty Sync treats them like what they are: sensitive medical data that needs encryption, access control, and an audit trail - not a spreadsheet column.","page.health-and-safety.trust1":"✓ End-to-end encrypted","page.health-and-safety.trust2":"✓ PIN-gated access","page.health-and-safety.trust3":"✓ Full audit trail","page.health-and-safety.featuresLabel":"HOW IT WORKS","page.health-and-safety.featuresHeading":"Built for the way medical data actually needs to be handled","page.health-and-safety.feature1.title":"End-to-end encryption","page.health-and-safety.feature1.body":"Every health and safety record is encrypted using pgp_sym_encrypt, with the encryption key held in a dedicated vault - never stored alongside the data it protects.","page.health-and-safety.feature2.title":"PIN-gated access","page.health-and-safety.feature2.body":"Encryption alone isn't the whole story. Only authorized users who enter the correct PIN can view or edit a health record, even if they otherwise have access to the student's profile.","page.health-and-safety.feature3.title":"Full audit trail","page.health-and-safety.feature3.body":"Every single access to a health record is logged - who looked at what, and when. Nothing about who has viewed a child's medical information is left to guesswork.","page.health-and-safety.feature4.title":"Captured at invite time","page.health-and-safety.feature4.body":"Medical information can be entered before a student's account even exists. It's encrypted the instant it's submitted and automatically carried over the moment registration is completed.","page.health-and-safety.feature5.title":"Dependent children, handled atomically","page.health-and-safety.feature5.body":"For young children who never register themselves, health data is written atomically at account creation - so there's never a window where the account exists without it.","page.health-and-safety.feature6.title":"Editable after onboarding, no exceptions","page.health-and-safety.feature6.body":"Data entered at invite time isn't locked in a special state. It's fully editable afterward through the same admin and parent screens used for every other student record.","page.health-and-safety.feature7.title":"Pre-class and pre-event alerts","page.health-and-safety.feature7.body":"Teachers and admins get an alert before a class or event if a specific child's medical needs require attention - so it's surfaced automatically, not something someone has to remember to check.","page.health-and-safety.recordedLabel":"WHAT'S RECORDED","page.health-and-safety.recordedHeading":"Two tiers of access, matched to how sensitive the field actually is","page.health-and-safety.col1.title":"Visible to authorized parents & admins","page.health-and-safety.col1.subtitle":"The information a teacher or coach may need to act on quickly.","page.health-and-safety.col1.li1":"Allergies - name, severity, emergency action, medication location","page.health-and-safety.col1.li2":"General health notes","page.health-and-safety.col1.li3":"Emergency instructions","page.health-and-safety.col1.li4":"Medication details","page.health-and-safety.col2.title":"Admin-only","page.health-and-safety.col2.subtitle":"More sensitive history, restricted to organization admins.","page.health-and-safety.col2.li1":"Blood type","page.health-and-safety.col2.li2":"Diagnoses","page.health-and-safety.col2.li3":"Regular medication","page.health-and-safety.col2.li4":"Fractures, injuries, operations & hospitalizations","page.health-and-safety.col2.li5":"Staff notes","page.health-and-safety.faq1.q":"How is health and safety data protected?","page.health-and-safety.faq1.a":"Every health and safety record is encrypted end-to-end using pgp_sym_encrypt with a key stored in a dedicated vault, not alongside the data itself. On top of encryption, access is PIN-gated - only authorized users who enter the correct PIN can view or edit a record - and every access is logged in a full audit trail.","page.health-and-safety.faq2.q":"Who can see a student's medical information?","page.health-and-safety.faq2.a":"Access is role-based and PIN-gated. Standard fields (allergies, health notes, emergency instructions, medication details) are visible to authorized parents and admins. A smaller set of admin-only fields - blood type, diagnoses, regular medication, and history of fractures, injuries, operations or hospitalizations - is restricted to admins alone.","page.health-and-safety.faq3.q":"Can medical information be collected before a student's account exists?","page.health-and-safety.faq3.a":"Yes. Health and safety data can be captured at invite time, before the student account is even created. It's encrypted the moment it's entered and automatically transferred to the student's record once registration is completed - no re-entry required.","page.health-and-safety.faq4.q":"How does this work for young children who don't register themselves?","page.health-and-safety.faq4.a":"For dependent children - typically young kids who never create their own account - health data is written atomically at account creation, alongside the account itself. There's no special-cased behavior afterward: it's fully editable through the same admin and parent screens as any other student record.","page.health-and-safety.faq5.q":"Do teachers get warned about a child's medical needs before class?","page.health-and-safety.faq5.a":"Yes. Teachers and admins receive an alert before a class or event if a specific child's medical needs require attention, so nothing depends on someone remembering to check a file in advance.","page.health-and-safety.ctaHeading":"Give parents a reason to trust you with more than attendance","page.health-and-safety.ctaBody":"See how encrypted, PIN-gated health records fit into the rest of your organization's setup - no obligation, no setup required to talk it through."},"bs":{"page.health-and-safety.breadcrumbLabel":"Zdravlje i Sigurnost","page.health-and-safety.heroLabel":"POVJERENJE I USKLAĐENOST","page.health-and-safety.h1":"Zdravstveni podaci svakog djeteta, enkriptirani, zaštićeni PIN-om, i vidljivi samo onima kojima su zaista potrebni.","page.health-and-safety.heroBody":"Većina alata za upravljanje klubovima tretira alergije i hitne upute kao bilo koje drugo tekstualno polje. All Mighty Sync ih tretira onako kako zaista jesu: osjetljivi medicinski podaci kojima je potrebna enkripcija, kontrola pristupa i evidencija pristupa - ne kolona u tabeli.","page.health-and-safety.trust1":"✓ Enkriptirano od početka do kraja","page.health-and-safety.trust2":"✓ Pristup zaštićen PIN-om","page.health-and-safety.trust3":"✓ Puna evidencija pristupa","page.health-and-safety.featuresLabel":"KAKO FUNKCIONIŠE","page.health-and-safety.featuresHeading":"Napravljeno za način na koji medicinski podaci zaista trebaju biti tretirani","page.health-and-safety.feature1.title":"Enkripcija od početka do kraja","page.health-and-safety.feature1.body":"Svaki zdravstveni zapis je enkriptiran pomoću pgp_sym_encrypt, s ključem za enkripciju čuvanim u posebnom vaultu - nikada pohranjen zajedno s podacima koje štiti.","page.health-and-safety.feature2.title":"Pristup zaštićen PIN-om","page.health-and-safety.feature2.body":"Enkripcija sama po sebi nije cijela priča. Samo ovlašteni korisnici koji unesu tačan PIN mogu vidjeti ili izmijeniti zdravstveni zapis, čak i ako inače imaju pristup profilu polaznika.","page.health-and-safety.feature3.title":"Puna evidencija pristupa","page.health-and-safety.feature3.body":"Svaki pojedinačni pristup zdravstvenom zapisu se evidentira - ko je šta pogledao i kada. Ništa o tome ko je vidio zdravstvene podatke djeteta nije prepušteno nagađanju.","page.health-and-safety.feature4.title":"Prikupljeno u trenutku pozivnice","page.health-and-safety.feature4.body":"Medicinski podaci mogu se unijeti prije nego što nalog polaznika uopšte postoji. Enkriptirani su u trenutku unosa i automatski preneseni čim se registracija završi.","page.health-and-safety.feature5.title":"Zavisna djeca, obrađena atomarno","page.health-and-safety.feature5.body":"Za malu djecu koja se nikada sama ne registruju, zdravstveni podaci se upisuju atomarno prilikom kreiranja naloga - tako da nikada ne postoji period kada nalog postoji bez njih.","page.health-and-safety.feature6.title":"Izmjenjivo nakon onboardinga, bez izuzetaka","page.health-and-safety.feature6.body":"Podaci uneseni u trenutku pozivnice nisu zaključani u posebnom stanju. Potpuno su izmjenjivi kasnije kroz iste admin i roditeljske ekrane koji se koriste za svaki drugi zapis polaznika.","page.health-and-safety.feature7.title":"Upozorenja prije časa i događaja","page.health-and-safety.feature7.body":"Nastavnici i administratori dobijaju upozorenje prije časa ili događaja ako medicinske potrebe određenog djeteta zahtijevaju pažnju - tako da se to automatski pojavljuje, a ne nešto što neko mora zapamtiti da provjeri.","page.health-and-safety.recordedLabel":"ŠTA SE EVIDENTIRA","page.health-and-safety.recordedHeading":"Dva nivoa pristupa, usklađena s tim koliko je polje zaista osjetljivo","page.health-and-safety.col1.title":"Vidljivo ovlaštenim roditeljima i administratorima","page.health-and-safety.col1.subtitle":"Informacije koje nastavniku ili treneru mogu trebati za brzu reakciju.","page.health-and-safety.col1.li1":"Alergije - naziv, ozbiljnost, hitna mjera, lokacija lijeka","page.health-and-safety.col1.li2":"Opšte zdravstvene bilješke","page.health-and-safety.col1.li3":"Hitne upute","page.health-and-safety.col1.li4":"Detalji o lijekovima","page.health-and-safety.col2.title":"Samo za administratore","page.health-and-safety.col2.subtitle":"Osjetljivija historija, ograničena samo na administratore organizacije.","page.health-and-safety.col2.li1":"Krvna grupa","page.health-and-safety.col2.li2":"Dijagnoze","page.health-and-safety.col2.li3":"Redovni lijekovi","page.health-and-safety.col2.li4":"Prijelomi, povrede, operacije i hospitalizacije","page.health-and-safety.col2.li5":"Bilješke osoblja","page.health-and-safety.faq1.q":"Kako su zdravstveni i sigurnosni podaci zaštićeni?","page.health-and-safety.faq1.a":"Svaki zdravstveni zapis je enkriptiran od početka do kraja pomoću pgp_sym_encrypt s ključem pohranjenim u posebnom vaultu, ne zajedno s podacima. Uz enkripciju, pristup je zaštićen PIN-om - samo ovlašteni korisnici koji unesu tačan PIN mogu vidjeti ili izmijeniti zapis - a svaki pristup se evidentira u punoj evidenciji.","page.health-and-safety.faq2.q":"Ko može vidjeti medicinske podatke polaznika?","page.health-and-safety.faq2.a":"Pristup je zasnovan na ulozi i zaštićen PIN-om. Standardna polja (alergije, zdravstvene bilješke, hitne upute, detalji o lijekovima) vidljiva su ovlaštenim roditeljima i administratorima. Manji skup polja samo za administratore - krvna grupa, dijagnoze, redovni lijekovi, historija prijeloma, povreda, operacija ili hospitalizacija - ograničen je isključivo na administratore.","page.health-and-safety.faq3.q":"Mogu li se medicinski podaci prikupiti prije nego što nalog polaznika postoji?","page.health-and-safety.faq3.a":"Da. Zdravstveni i sigurnosni podaci mogu se prikupiti u trenutku pozivnice, prije nego što nalog polaznika uopšte bude kreiran. Enkriptirani su u trenutku unosa i automatski preneseni u zapis polaznika čim se registracija završi - bez potrebe za ponovnim unosom.","page.health-and-safety.faq4.q":"Kako ovo funkcioniše za malu djecu koja se sama ne registruju?","page.health-and-safety.faq4.a":"Za zavisnu djecu - obično malu djecu koja nikada ne kreiraju vlastiti nalog - zdravstveni podaci se upisuju atomarno prilikom kreiranja naloga, zajedno sa samim nalogom. Nema posebnog ponašanja kasnije: potpuno su izmjenjivi kroz iste admin i roditeljske ekrane kao i svaki drugi zapis polaznika.","page.health-and-safety.faq5.q":"Da li nastavnici dobijaju upozorenje o medicinskim potrebama djeteta prije časa?","page.health-and-safety.faq5.a":"Da. Nastavnici i administratori dobijaju upozorenje prije časa ili događaja ako medicinske potrebe određenog djeteta zahtijevaju pažnju, tako da ništa ne zavisi od toga da li će se neko sjetiti provjeriti dosje unaprijed.","page.health-and-safety.ctaHeading":"Dajte roditeljima razlog da vam vjeruju za više od prisustva","page.health-and-safety.ctaBody":"Pogledajte kako enkriptirani, PIN-zaštićeni zdravstveni zapisi uklapaju u ostatak postavki vaše organizacije - bez obaveza, bez potrebe za postavljanjem da biste razgovarali o tome."},"de":{"page.health-and-safety.breadcrumbLabel":"Gesundheit & Sicherheit","page.health-and-safety.heroLabel":"VERTRAUEN & COMPLIANCE","page.health-and-safety.h1":"Die medizinischen Daten jedes Kindes, verschlüsselt, PIN-geschützt und nur für diejenigen sichtbar, die sie wirklich brauchen.","page.health-and-safety.heroBody":"Die meisten Vereinsverwaltungstools behandeln Allergien und Notfallanweisungen wie jedes andere Textfeld. All Mighty Sync behandelt sie als das, was sie sind: sensible medizinische Daten, die Verschlüsselung, Zugriffskontrolle und ein Prüfprotokoll benötigen - keine Tabellenspalte.","page.health-and-safety.trust1":"✓ Ende-zu-Ende verschlüsselt","page.health-and-safety.trust2":"✓ PIN-geschützter Zugriff","page.health-and-safety.trust3":"✓ Vollständiges Prüfprotokoll","page.health-and-safety.featuresLabel":"SO FUNKTIONIERT ES","page.health-and-safety.featuresHeading":"Gebaut für den Umgang, den medizinische Daten wirklich brauchen","page.health-and-safety.feature1.title":"Ende-zu-Ende-Verschlüsselung","page.health-and-safety.feature1.body":"Jeder Gesundheits- und Sicherheitsdatensatz wird mit pgp_sym_encrypt verschlüsselt, wobei der Verschlüsselungsschlüssel in einem dedizierten Vault liegt - nie zusammen mit den Daten gespeichert, die er schützt.","page.health-and-safety.feature2.title":"PIN-geschützter Zugriff","page.health-and-safety.feature2.body":"Verschlüsselung allein ist nicht alles. Nur autorisierte Nutzer, die die richtige PIN eingeben, können einen Gesundheitsdatensatz einsehen oder bearbeiten, selbst wenn sie sonst Zugriff auf das Schülerprofil haben.","page.health-and-safety.feature3.title":"Vollständiges Prüfprotokoll","page.health-and-safety.feature3.body":"Jeder einzelne Zugriff auf einen Gesundheitsdatensatz wird protokolliert - wer was wann angesehen hat. Nichts darüber, wer die medizinischen Daten eines Kindes eingesehen hat, bleibt dem Rätselraten überlassen.","page.health-and-safety.feature4.title":"Erfasst zum Zeitpunkt der Einladung","page.health-and-safety.feature4.body":"Medizinische Informationen können eingegeben werden, bevor das Konto eines Schülers überhaupt existiert. Sie werden im Moment der Übermittlung verschlüsselt und automatisch übernommen, sobald die Registrierung abgeschlossen ist.","page.health-and-safety.feature5.title":"Abhängige Kinder, atomar verarbeitet","page.health-and-safety.feature5.body":"Für kleine Kinder, die sich nie selbst registrieren, werden Gesundheitsdaten atomar bei der Kontoerstellung geschrieben - es gibt also nie ein Zeitfenster, in dem das Konto ohne sie existiert.","page.health-and-safety.feature6.title":"Nach dem Onboarding bearbeitbar, ohne Ausnahmen","page.health-and-safety.feature6.body":"Bei der Einladung eingegebene Daten sind nicht in einem Sonderzustand gesperrt. Sie sind später über dieselben Admin- und Elternbildschirme wie jeder andere Schülerdatensatz vollständig bearbeitbar.","page.health-and-safety.feature7.title":"Warnungen vor dem Unterricht und vor Veranstaltungen","page.health-and-safety.feature7.body":"Lehrkräfte und Admins erhalten eine Warnung vor einem Unterricht oder einer Veranstaltung, wenn die medizinischen Bedürfnisse eines bestimmten Kindes Aufmerksamkeit erfordern - automatisch angezeigt, ohne dass jemand daran denken muss, nachzusehen.","page.health-and-safety.recordedLabel":"WAS ERFASST WIRD","page.health-and-safety.recordedHeading":"Zwei Zugriffsstufen, passend zur Sensibilität des jeweiligen Feldes","page.health-and-safety.col1.title":"Sichtbar für autorisierte Eltern & Admins","page.health-and-safety.col1.subtitle":"Informationen, auf die eine Lehrkraft oder ein Trainer schnell reagieren muss.","page.health-and-safety.col1.li1":"Allergien - Name, Schweregrad, Notfallmaßnahme, Ort der Medikamente","page.health-and-safety.col1.li2":"Allgemeine Gesundheitsnotizen","page.health-and-safety.col1.li3":"Notfallanweisungen","page.health-and-safety.col1.li4":"Medikamentendetails","page.health-and-safety.col2.title":"Nur für Admins","page.health-and-safety.col2.subtitle":"Sensiblere Historie, beschränkt auf Organisations-Admins.","page.health-and-safety.col2.li1":"Blutgruppe","page.health-and-safety.col2.li2":"Diagnosen","page.health-and-safety.col2.li3":"Dauermedikation","page.health-and-safety.col2.li4":"Brüche, Verletzungen, Operationen & Krankenhausaufenthalte","page.health-and-safety.col2.li5":"Personalnotizen","page.health-and-safety.faq1.q":"Wie werden Gesundheits- und Sicherheitsdaten geschützt?","page.health-and-safety.faq1.a":"Jeder Gesundheits- und Sicherheitsdatensatz wird Ende-zu-Ende mit pgp_sym_encrypt verschlüsselt, mit einem Schlüssel in einem dedizierten Vault, nicht zusammen mit den Daten selbst. Zusätzlich zur Verschlüsselung ist der Zugriff PIN-geschützt - nur autorisierte Nutzer mit der richtigen PIN können einen Datensatz einsehen oder bearbeiten - und jeder Zugriff wird in einem vollständigen Protokoll erfasst.","page.health-and-safety.faq2.q":"Wer kann die medizinischen Informationen eines Schülers sehen?","page.health-and-safety.faq2.a":"Der Zugriff ist rollenbasiert und PIN-geschützt. Standardfelder (Allergien, Gesundheitsnotizen, Notfallanweisungen, Medikamentendetails) sind für autorisierte Eltern und Admins sichtbar. Ein kleinerer Satz nur für Admins - Blutgruppe, Diagnosen, Dauermedikation sowie Historie von Brüchen, Verletzungen, Operationen oder Krankenhausaufenthalten - ist ausschließlich Admins vorbehalten.","page.health-and-safety.faq3.q":"Können medizinische Informationen erfasst werden, bevor das Konto eines Schülers existiert?","page.health-and-safety.faq3.a":"Ja. Gesundheits- und Sicherheitsdaten können zum Zeitpunkt der Einladung erfasst werden, bevor das Schülerkonto überhaupt erstellt wird. Sie werden im Moment der Eingabe verschlüsselt und automatisch in den Schülerdatensatz übertragen, sobald die Registrierung abgeschlossen ist - keine erneute Eingabe nötig.","page.health-and-safety.faq4.q":"Wie funktioniert das bei kleinen Kindern, die sich nicht selbst registrieren?","page.health-and-safety.faq4.a":"Für abhängige Kinder - typischerweise kleine Kinder, die nie ein eigenes Konto erstellen - werden Gesundheitsdaten atomar bei der Kontoerstellung geschrieben, zusammen mit dem Konto selbst. Danach gibt es kein Sonderverhalten: Sie sind über dieselben Admin- und Elternbildschirme wie jeder andere Schülerdatensatz vollständig bearbeitbar.","page.health-and-safety.faq5.q":"Werden Lehrkräfte vor dem Unterricht über die medizinischen Bedürfnisse eines Kindes gewarnt?","page.health-and-safety.faq5.a":"Ja. Lehrkräfte und Admins erhalten eine Warnung vor einem Unterricht oder einer Veranstaltung, wenn die medizinischen Bedürfnisse eines bestimmten Kindes Aufmerksamkeit erfordern, sodass nichts davon abhängt, dass sich jemand daran erinnert, vorher nachzusehen.","page.health-and-safety.ctaHeading":"Geben Sie Eltern einen Grund, Ihnen mehr als nur die Anwesenheit anzuvertrauen","page.health-and-safety.ctaBody":"Sehen Sie, wie verschlüsselte, PIN-geschützte Gesundheitsdatensätze in den Rest der Einrichtung Ihrer Organisation passen - unverbindlich, ohne Einrichtungsaufwand für das Gespräch."}};</script>
+<script src="/js/i18n.min.js?v=27" defer></script>
 <script src="/js/consent.min.js?v=1" defer></script>
-<script src="/js/script.min.js?v=17" defer></script>
+<script src="/js/script.min.js?v=18" defer></script>
 </body>
 </html>

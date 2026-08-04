@@ -101,43 +101,48 @@
       <span class="brand-text">All Mighty Sync</span>
     </a>
     <div class="nav-links">
-      <a href="/#features-section" data-track="feature_navigation_click" data-track-source="safety-compliance-page-nav">FEATURES</a>
-      <a href="/#roles-section" data-track="audience_navigation_click" data-track-source="safety-compliance-page-nav">ROLES</a>
-      <a href="/#contact-section" data-track="contact_click" data-track-source="safety-compliance-page-nav">CONTACT</a>
+      <a href="/#features-section" data-i18n="sp.nav.features" data-track="feature_navigation_click" data-track-source="safety-compliance-page-nav">FEATURES</a>
+      <a href="/#roles-section" data-i18n="sp.nav.roles" data-track="audience_navigation_click" data-track-source="safety-compliance-page-nav">ROLES</a>
+      <a href="/#contact-section" data-i18n="sp.nav.contact" data-track="contact_click" data-track-source="safety-compliance-page-nav">CONTACT</a>
+      <div class="lang-switcher" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="bs">BH</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="de">DE</button>
+      </div>
     </div>
   </div>
 </nav>
 
 <section class="problem-section" style="padding-top: 64px;">
   <div class="container">
-    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);">Home</a> &rsaquo; Safety &amp; Compliance</p>
-    <div class="section-label">DOCUMENTATION &amp; COMPLIANCE</div>
-    <h1 class="section-heading">Incident reports, checklists and consent tracking that hold up when someone actually needs them.</h1>
-    <p class="hero-sub" style="max-width: 760px;">Safety documentation only matters if it's accurate, scoped correctly, and there when you need it. All Mighty Sync builds incident reporting, safety checklists, media consent and excuse letters into the same platform your organization already runs on - not a separate binder or shared drive.</p>
-    <a href="/#contact-section" class="btn-demo" data-track="request_demo_click" data-track-source="safety-compliance-page-intro">Request a Demo</a>
+    <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;"><a href="/" style="color: var(--muted);" data-i18n="sp.breadcrumb.home">Home</a> &rsaquo; <span data-i18n="page.safety-and-compliance.breadcrumbLabel">Safety &amp; Compliance</span></p>
+    <div class="section-label" data-i18n="page.safety-and-compliance.heroLabel">DOCUMENTATION &amp; COMPLIANCE</div>
+    <h1 class="section-heading" data-i18n="page.safety-and-compliance.h1">Incident reports, checklists and consent tracking that hold up when someone actually needs them.</h1>
+    <p class="hero-sub" style="max-width: 760px;" data-i18n="page.safety-and-compliance.heroBody">Safety documentation only matters if it's accurate, scoped correctly, and there when you need it. All Mighty Sync builds incident reporting, safety checklists, media consent and excuse letters into the same platform your organization already runs on - not a separate binder or shared drive.</p>
+    <a href="/#contact-section" class="btn-demo" data-i18n="access.cta" data-track="request_demo_click" data-track-source="safety-compliance-page-intro">Request a Demo</a>
   </div>
 </section>
 
 <section class="features-section fade-section" id="features-section">
   <div class="container">
-    <div class="section-label">INCIDENT REPORTS</div>
-    <h2 class="section-heading">Documented properly, seen by exactly the right people</h2>
+    <div class="section-label" data-i18n="page.safety-and-compliance.incidentsLabel">INCIDENT REPORTS</div>
+    <h2 class="section-heading" data-i18n="page.safety-and-compliance.incidentsHeading">Documented properly, seen by exactly the right people</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>Structured, not free-text</h3>
-        <p class="role-intro">Every incident report has a title, description, type and severity, with specific students tagged - so reports are searchable and consistent, not a wall of unstructured notes.</p>
+        <h3 data-i18n="page.safety-and-compliance.feature1.title">Structured, not free-text</h3>
+        <p class="role-intro" data-i18n="page.safety-and-compliance.feature1.body">Every incident report has a title, description, type and severity, with specific students tagged - so reports are searchable and consistent, not a wall of unstructured notes.</p>
       </div>
       <div class="role-card">
-        <h3>Notify only who needs to know</h3>
-        <p class="role-intro">Choose whether to notify admins and/or parents at the moment the report is created - nothing goes out that the reporter didn't explicitly choose to send.</p>
+        <h3 data-i18n="page.safety-and-compliance.feature2.title">Notify only who needs to know</h3>
+        <p class="role-intro" data-i18n="page.safety-and-compliance.feature2.body">Choose whether to notify admins and/or parents at the moment the report is created - nothing goes out that the reporter didn't explicitly choose to send.</p>
       </div>
       <div class="role-card">
-        <h3>Visibility scoped by role</h3>
-        <p class="role-intro">Reporters see their own reports, admins see everything in the organization, and parents and students only see incidents they're personally named in - never a broadcast.</p>
+        <h3 data-i18n="page.safety-and-compliance.feature3.title">Visibility scoped by role</h3>
+        <p class="role-intro" data-i18n="page.safety-and-compliance.feature3.body">Reporters see their own reports, admins see everything in the organization, and parents and students only see incidents they're personally named in - never a broadcast.</p>
       </div>
       <div class="role-card">
-        <h3>Scoped comment notifications</h3>
-        <p class="role-intro">Comments on an incident notify only the people tagged in it, never the whole organization - keeping follow-up discussion as scoped as the report itself.</p>
+        <h3 data-i18n="page.safety-and-compliance.feature4.title">Scoped comment notifications</h3>
+        <p class="role-intro" data-i18n="page.safety-and-compliance.feature4.body">Comments on an incident notify only the people tagged in it, never the whole organization - keeping follow-up discussion as scoped as the report itself.</p>
       </div>
     </div>
   </div>
@@ -145,32 +150,32 @@
 
 <section class="problem-section fade-section">
   <div class="container">
-    <div class="section-label">CHECKLISTS</div>
-    <h2 class="section-heading">Pre-class checks, equipment audits and post-event reviews - with admin oversight built in</h2>
-    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;">Checklists are created by teachers or admins and are private by default, or can be shared to a whole group with notifications sent to every member. Admins always have full visibility over every checklist in the organization - including teachers' private ones - enforced at the database permission level, not just hidden behind a setting. In practice, that covers pre-class safety checks, equipment audits, and post-event reviews.</p>
+    <div class="section-label" data-i18n="page.safety-and-compliance.checklistsLabel">CHECKLISTS</div>
+    <h2 class="section-heading" data-i18n="page.safety-and-compliance.checklistsHeading">Pre-class checks, equipment audits and post-event reviews - with admin oversight built in</h2>
+    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;" data-i18n="page.safety-and-compliance.checklistsBody">Checklists are created by teachers or admins and are private by default, or can be shared to a whole group with notifications sent to every member. Admins always have full visibility over every checklist in the organization - including teachers' private ones - enforced at the database permission level, not just hidden behind a setting. In practice, that covers pre-class safety checks, equipment audits, and post-event reviews.</p>
   </div>
 </section>
 
 <section class="features-section fade-section">
   <div class="container">
-    <div class="section-label">MEDIA CONSENT &amp; AGREEMENTS</div>
-    <h2 class="section-heading">Consent that's enforced automatically, not just filed away</h2>
+    <div class="section-label" data-i18n="page.safety-and-compliance.consentLabel">MEDIA CONSENT &amp; AGREEMENTS</div>
+    <h2 class="section-heading" data-i18n="page.safety-and-compliance.consentHeading">Consent that's enforced automatically, not just filed away</h2>
     <div class="roles-grid">
       <div class="role-card">
-        <h3>Captured on first login</h3>
-        <p class="role-intro">Per-child media consent is captured the first time a parent logs in - no separate paper form to chase down or lose track of.</p>
+        <h3 data-i18n="page.safety-and-compliance.feature5.title">Captured on first login</h3>
+        <p class="role-intro" data-i18n="page.safety-and-compliance.feature5.body">Per-child media consent is captured the first time a parent logs in - no separate paper form to chase down or lose track of.</p>
       </div>
       <div class="role-card">
-        <h3>Configurable onboarding agreements</h3>
-        <p class="role-intro">Onboarding agreements are configurable per organization, with separate parent and teacher versions, set up from Organization Settings.</p>
+        <h3 data-i18n="page.safety-and-compliance.feature6.title">Configurable onboarding agreements</h3>
+        <p class="role-intro" data-i18n="page.safety-and-compliance.feature6.body">Onboarding agreements are configurable per organization, with separate parent and teacher versions, set up from Organization Settings.</p>
       </div>
       <div class="role-card">
-        <h3>Alerts before class or event</h3>
-        <p class="role-intro">Answers are stored and enforced automatically: teachers and admins see an alert before any class or event if a specific child's media use is restricted.</p>
+        <h3 data-i18n="page.safety-and-compliance.feature7.title">Alerts before class or event</h3>
+        <p class="role-intro" data-i18n="page.safety-and-compliance.feature7.body">Answers are stored and enforced automatically: teachers and admins see an alert before any class or event if a specific child's media use is restricted.</p>
       </div>
       <div class="role-card">
-        <h3>Set once, applied everywhere</h3>
-        <p class="role-intro">Once configured in Organization Settings, consent rules apply consistently across every class and event - not re-checked manually each time.</p>
+        <h3 data-i18n="page.safety-and-compliance.feature8.title">Set once, applied everywhere</h3>
+        <p class="role-intro" data-i18n="page.safety-and-compliance.feature8.body">Once configured in Organization Settings, consent rules apply consistently across every class and event - not re-checked manually each time.</p>
       </div>
     </div>
   </div>
@@ -178,35 +183,35 @@
 
 <section class="problem-section fade-section">
   <div class="container">
-    <div class="section-label">EXCUSE LETTERS</div>
-    <h2 class="section-heading">Branded, generated in seconds, from the Admin Tools menu</h2>
-    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;">Generate excuse letters for one student, multiple groups, or the entire organization, covering a single day or a date range. Choose one combined PDF or one PDF per student, automatically branded with your organization's logo, name and address - reached directly from the Admin Tools menu.</p>
+    <div class="section-label" data-i18n="page.safety-and-compliance.lettersLabel">EXCUSE LETTERS</div>
+    <h2 class="section-heading" data-i18n="page.safety-and-compliance.lettersHeading">Branded, generated in seconds, from the Admin Tools menu</h2>
+    <p class="hero-sub" style="max-width: 760px; margin-bottom: 0;" data-i18n="page.safety-and-compliance.lettersBody">Generate excuse letters for one student, multiple groups, or the entire organization, covering a single day or a date range. Choose one combined PDF or one PDF per student, automatically branded with your organization's logo, name and address - reached directly from the Admin Tools menu.</p>
   </div>
 </section>
 
 <section class="faq-section fade-section" id="faq-section">
   <div class="container">
-    <h2 class="section-heading">FAQ's</h2>
+    <h2 class="section-heading" data-i18n="sp.faq.heading">FAQ's</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Who can see an incident report?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Visibility is scoped by role. The person who reported it sees their own reports, admins see every incident in the organization, and parents or students only see incidents they're personally tagged in - never a broadcast of everyone's incidents.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.safety-and-compliance.faq1.q">Who can see an incident report?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.safety-and-compliance.faq1.a">Visibility is scoped by role. The person who reported it sees their own reports, admins see every incident in the organization, and parents or students only see incidents they're personally tagged in - never a broadcast of everyone's incidents.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Can admins see teachers' private checklists?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Yes. Checklists are private by default or can be shared to a group with notifications, but admins have full visibility over every checklist in the organization, including teachers' private ones - enforced at the database permission level, not just hidden in the interface.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.safety-and-compliance.faq2.q">Can admins see teachers' private checklists?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.safety-and-compliance.faq2.a">Yes. Checklists are private by default or can be shared to a group with notifications, but admins have full visibility over every checklist in the organization, including teachers' private ones - enforced at the database permission level, not just hidden in the interface.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>How is media consent tracked?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Per-child media consent is captured on the parent's first login. Teachers and admins then get an alert before any class or event if a specific child's media use is restricted, so restricted consent is enforced automatically rather than relying on someone remembering.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.safety-and-compliance.faq3.q">How is media consent tracked?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.safety-and-compliance.faq3.a">Per-child media consent is captured on the parent's first login. Teachers and admins then get an alert before any class or event if a specific child's media use is restricted, so restricted consent is enforced automatically rather than relying on someone remembering.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Can I generate excuse letters for a whole group at once?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Yes. Branded excuse letters can be generated for one student, multiple groups, or the entire organization, for a single day or a date range, as either one combined PDF or one PDF per student - auto-branded with your organization's logo, name and address.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.safety-and-compliance.faq4.q">Can I generate excuse letters for a whole group at once?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.safety-and-compliance.faq4.a">Yes. Branded excuse letters can be generated for one student, multiple groups, or the entire organization, for a single day or a date range, as either one combined PDF or one PDF per student - auto-branded with your organization's logo, name and address.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Are incident reports created atomically?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a"><p>Yes. An incident report - including its tagged students and notification settings - is created in a single atomic operation, so there's no risk of a partially-saved report.</p></div>
+        <button class="faq-q" aria-expanded="false"><span data-i18n="page.safety-and-compliance.faq5.q">Are incident reports created atomically?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p data-i18n="page.safety-and-compliance.faq5.a">Yes. An incident report - including its tagged students and notification settings - is created in a single atomic operation, so there's no risk of a partially-saved report.</p></div>
       </div>
     </div>
   </div>
@@ -214,10 +219,10 @@
 
 <section class="final-cta fade-section">
   <div class="container">
-    <h2>See the compliance layer built into your daily workflow</h2>
-    <p>Request a demo and see how incident reports, checklists and consent tracking fit into how your organization already runs.</p>
+    <h2 data-i18n="page.safety-and-compliance.ctaHeading">See the compliance layer built into your daily workflow</h2>
+    <p data-i18n="page.safety-and-compliance.ctaBody">Request a demo and see how incident reports, checklists and consent tracking fit into how your organization already runs.</p>
     <div class="cta-btns">
-      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-track="request_demo_click" data-track-source="safety-compliance-page-final-cta">Request a Demo</a>
+      <a href="/#contact-section" class="btn-primary btn-primary--cream" data-i18n="access.cta" data-track="request_demo_click" data-track-source="safety-compliance-page-final-cta">Request a Demo</a>
     </div>
   </div>
 </section>
@@ -230,62 +235,62 @@
           <img src="/images/logo.svg" alt="All Mighty Sync" class="footer-logo" width="375" height="375" loading="lazy" />
           <span class="footer-brand-name">All Mighty Sync</span>
         </div>
-        <p class="footer-tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
       </div>
       <div class="footer-col">
-        <div class="footer-col-title">Product</div>
+        <div class="footer-col-title" data-i18n="footer.col.product">Product</div>
         <ul class="footer-links">
-          <li><a href="/#features-section">Features</a></li>
-          <li><a href="/#roles-section">Roles</a></li>
-          <li><a href="/#get-started-section">Get Started</a></li>
-          <li><a href="/#faq-section">FAQ</a></li>
+          <li><a href="/#features-section" data-i18n="sp.footer.features">Features</a></li>
+          <li><a href="/#roles-section" data-i18n="sp.footer.roles">Roles</a></li>
+          <li><a href="/#get-started-section" data-i18n="sp.footer.getStarted">Get Started</a></li>
+          <li><a href="/#faq-section" data-i18n="footer.faq">FAQ</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <div class="footer-col-title">Contact</div>
+        <div class="footer-col-title" data-i18n="footer.col.contact">Contact</div>
         <ul class="footer-links footer-links--plain">
           <li><a href="mailto:info@allmightysync.com">info@allmightysync.com</a></li>
           <li><a href="tel:+38761712776">+387 61 71 27 76</a></li>
-          <li>Sarajevo, Bosnia and Herzegovina</li>
+          <li data-i18n="contact.locationValue">Sarajevo, Bosnia and Herzegovina</li>
         </ul>
       </div>
     </div>
     <div class="footer-industries">
-      <div class="footer-col-title">Industries We Serve</div>
+      <div class="footer-col-title" data-i18n="footer.col.industries">Industries We Serve</div>
       <div class="footer-industries-list">
-        <a href="/football-club-management-software/">Football Clubs &amp; Academies</a>
-        <a href="/dance-studio-management-software/">Dance Studios</a>
-        <a href="/drama-school-management-software/">Drama Schools</a>
-        <a href="/music-school-management-software/">Music Schools</a>
-        <a href="/martial-arts-club-management-software/">Martial Arts Clubs</a>
-        <a href="/language-school-management-software/">Language Schools</a>
-        <a href="/art-school-management-software/">Art Schools</a>
-        <a href="/coding-robotics-management-software/">Coding &amp; Robotics</a>
-        <a href="/basketball-club-management-software/">Basketball Clubs</a>
-        <a href="/volleyball-club-management-software/">Volleyball Clubs</a>
-        <a href="/tennis-academy-management-software/">Tennis Academies</a>
-        <a href="/swimming-club-management-software/">Swimming Clubs</a>
-        <a href="/gymnastics-club-management-software/">Gymnastics Clubs</a>
-        <a href="/tutoring-center-management-software/">Tutoring Centers</a>
-        <a href="/after-school-activity-management-software/">After-School Programs</a>
-        <a href="/childrens-activity-center-management-software/">Children's Activity Centers</a>
-        <a href="/multi-sport-academy-management-software/">Multi-Sport Academies</a>
+        <a href="/football-club-management-software/" data-i18n="sp.ind.football">Football Clubs &amp; Academies</a>
+        <a href="/dance-studio-management-software/" data-i18n="sp.ind.dance">Dance Studios</a>
+        <a href="/drama-school-management-software/" data-i18n="sp.ind.drama">Drama Schools</a>
+        <a href="/music-school-management-software/" data-i18n="sp.ind.music">Music Schools</a>
+        <a href="/martial-arts-club-management-software/" data-i18n="sp.ind.martial">Martial Arts Clubs</a>
+        <a href="/language-school-management-software/" data-i18n="sp.ind.language">Language Schools</a>
+        <a href="/art-school-management-software/" data-i18n="sp.ind.art">Art Schools</a>
+        <a href="/coding-robotics-management-software/" data-i18n="sp.ind.coding">Coding &amp; Robotics</a>
+        <a href="/basketball-club-management-software/" data-i18n="sp.ind.basketball">Basketball Clubs</a>
+        <a href="/volleyball-club-management-software/" data-i18n="sp.ind.volleyball">Volleyball Clubs</a>
+        <a href="/tennis-academy-management-software/" data-i18n="sp.ind.tennis">Tennis Academies</a>
+        <a href="/swimming-club-management-software/" data-i18n="sp.ind.swimming">Swimming Clubs</a>
+        <a href="/gymnastics-club-management-software/" data-i18n="sp.ind.gymnastics">Gymnastics Clubs</a>
+        <a href="/tutoring-center-management-software/" data-i18n="sp.ind.tutoring">Tutoring Centers</a>
+        <a href="/after-school-activity-management-software/" data-i18n="sp.ind.afterschool">After-School Programs</a>
+        <a href="/childrens-activity-center-management-software/" data-i18n="sp.ind.childrens">Children's Activity Centers</a>
+        <a href="/multi-sport-academy-management-software/" data-i18n="sp.ind.multisport">Multi-Sport Academies</a>
       </div>
     </div>
     <div class="footer-industries">
-      <div class="footer-col-title">Platform</div>
+      <div class="footer-col-title" data-i18n="footer.col.platform">Platform</div>
       <div class="footer-industries-list">
-        <a href="/student-portfolio/">Student Portfolios</a>
-        <a href="/health-and-safety/">Health &amp; Safety</a>
-        <a href="/safety-and-compliance/">Safety &amp; Compliance</a>
-        <a href="/messaging-and-communication/">Communication</a>
-        <a href="/payments-and-finance/">Payments &amp; Finance</a>
-        <a href="/for-networks/">For Networks &amp; Franchises</a>
+        <a href="/student-portfolio/" data-i18n="sp.plat.portfolio">Student Portfolios</a>
+        <a href="/health-and-safety/" data-i18n="sp.plat.healthSafety">Health &amp; Safety</a>
+        <a href="/safety-and-compliance/" data-i18n="sp.plat.safetyCompliance">Safety &amp; Compliance</a>
+        <a href="/messaging-and-communication/" data-i18n="sp.plat.communication">Communication</a>
+        <a href="/payments-and-finance/" data-i18n="sp.plat.paymentsFinance">Payments &amp; Finance</a>
+        <a href="/for-networks/" data-i18n="sp.plat.forNetworks">For Networks &amp; Franchises</a>
       </div>
     </div>
     <div class="footer-bottom">
       <div class="footer-partners">
-        <span class="partners-label">Supported by</span>
+        <span class="partners-label" data-i18n="footer.supportedBy">Supported by</span>
         <a href="https://f787.ba/" target="_blank" rel="noopener noreferrer">
           <div class="partner-logo-dark" id="foundation-787-logo">
             <img src="/images/foundation-787-logo.svg" alt="Foundation 787" width="142" height="142" loading="lazy" />
@@ -298,24 +303,26 @@
         </a>
       </div>
       <div class="footer-bottom-right">
-        <span class="copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
-        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;">Privacy Policy</a>
+        <span class="copyright" data-i18n="footer.copyright">&copy; 2026 All Mighty Sync. All rights reserved.</span>
+        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;" data-i18n="footer.privacyPolicy">Privacy Policy</a>
       </div>
     </div>
   </div>
 </footer>
 
 <div id="consent-banner" class="consent-banner" hidden>
-  <div class="consent-banner-text">
+  <div class="consent-banner-text" data-i18n-html="sp.consent.html">
     We use analytics cookies to understand how visitors use this site. See our <a href="/privacy-policy/">Privacy Policy</a>.
   </div>
   <div class="consent-banner-actions">
-    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject">Reject</button>
-    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept">Accept</button>
+    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject" data-i18n="sp.consent.reject">Reject</button>
+    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept" data-i18n="sp.consent.accept">Accept</button>
   </div>
 </div>
 
+<script>window.AMSYNC_PAGE_I18N = {"en":{"page.safety-and-compliance.breadcrumbLabel":"Safety & Compliance","page.safety-and-compliance.heroLabel":"DOCUMENTATION & COMPLIANCE","page.safety-and-compliance.h1":"Incident reports, checklists and consent tracking that hold up when someone actually needs them.","page.safety-and-compliance.heroBody":"Safety documentation only matters if it's accurate, scoped correctly, and there when you need it. All Mighty Sync builds incident reporting, safety checklists, media consent and excuse letters into the same platform your organization already runs on - not a separate binder or shared drive.","page.safety-and-compliance.incidentsLabel":"INCIDENT REPORTS","page.safety-and-compliance.incidentsHeading":"Documented properly, seen by exactly the right people","page.safety-and-compliance.feature1.title":"Structured, not free-text","page.safety-and-compliance.feature1.body":"Every incident report has a title, description, type and severity, with specific students tagged - so reports are searchable and consistent, not a wall of unstructured notes.","page.safety-and-compliance.feature2.title":"Notify only who needs to know","page.safety-and-compliance.feature2.body":"Choose whether to notify admins and/or parents at the moment the report is created - nothing goes out that the reporter didn't explicitly choose to send.","page.safety-and-compliance.feature3.title":"Visibility scoped by role","page.safety-and-compliance.feature3.body":"Reporters see their own reports, admins see everything in the organization, and parents and students only see incidents they're personally named in - never a broadcast.","page.safety-and-compliance.feature4.title":"Scoped comment notifications","page.safety-and-compliance.feature4.body":"Comments on an incident notify only the people tagged in it, never the whole organization - keeping follow-up discussion as scoped as the report itself.","page.safety-and-compliance.checklistsLabel":"CHECKLISTS","page.safety-and-compliance.checklistsHeading":"Pre-class checks, equipment audits and post-event reviews - with admin oversight built in","page.safety-and-compliance.checklistsBody":"Checklists are created by teachers or admins and are private by default, or can be shared to a whole group with notifications sent to every member. Admins always have full visibility over every checklist in the organization - including teachers' private ones - enforced at the database permission level, not just hidden behind a setting. In practice, that covers pre-class safety checks, equipment audits, and post-event reviews.","page.safety-and-compliance.consentLabel":"MEDIA CONSENT & AGREEMENTS","page.safety-and-compliance.consentHeading":"Consent that's enforced automatically, not just filed away","page.safety-and-compliance.feature5.title":"Captured on first login","page.safety-and-compliance.feature5.body":"Per-child media consent is captured the first time a parent logs in - no separate paper form to chase down or lose track of.","page.safety-and-compliance.feature6.title":"Configurable onboarding agreements","page.safety-and-compliance.feature6.body":"Onboarding agreements are configurable per organization, with separate parent and teacher versions, set up from Organization Settings.","page.safety-and-compliance.feature7.title":"Alerts before class or event","page.safety-and-compliance.feature7.body":"Answers are stored and enforced automatically: teachers and admins see an alert before any class or event if a specific child's media use is restricted.","page.safety-and-compliance.feature8.title":"Set once, applied everywhere","page.safety-and-compliance.feature8.body":"Once configured in Organization Settings, consent rules apply consistently across every class and event - not re-checked manually each time.","page.safety-and-compliance.lettersLabel":"EXCUSE LETTERS","page.safety-and-compliance.lettersHeading":"Branded, generated in seconds, from the Admin Tools menu","page.safety-and-compliance.lettersBody":"Generate excuse letters for one student, multiple groups, or the entire organization, covering a single day or a date range. Choose one combined PDF or one PDF per student, automatically branded with your organization's logo, name and address - reached directly from the Admin Tools menu.","page.safety-and-compliance.faq1.q":"Who can see an incident report?","page.safety-and-compliance.faq1.a":"Visibility is scoped by role. The person who reported it sees their own reports, admins see every incident in the organization, and parents or students only see incidents they're personally tagged in - never a broadcast of everyone's incidents.","page.safety-and-compliance.faq2.q":"Can admins see teachers' private checklists?","page.safety-and-compliance.faq2.a":"Yes. Checklists are private by default or can be shared to a group with notifications, but admins have full visibility over every checklist in the organization, including teachers' private ones - enforced at the database permission level, not just hidden in the interface.","page.safety-and-compliance.faq3.q":"How is media consent tracked?","page.safety-and-compliance.faq3.a":"Per-child media consent is captured on the parent's first login. Teachers and admins then get an alert before any class or event if a specific child's media use is restricted, so restricted consent is enforced automatically rather than relying on someone remembering.","page.safety-and-compliance.faq4.q":"Can I generate excuse letters for a whole group at once?","page.safety-and-compliance.faq4.a":"Yes. Branded excuse letters can be generated for one student, multiple groups, or the entire organization, for a single day or a date range, as either one combined PDF or one PDF per student - auto-branded with your organization's logo, name and address.","page.safety-and-compliance.faq5.q":"Are incident reports created atomically?","page.safety-and-compliance.faq5.a":"Yes. An incident report - including its tagged students and notification settings - is created in a single atomic operation, so there's no risk of a partially-saved report.","page.safety-and-compliance.ctaHeading":"See the compliance layer built into your daily workflow","page.safety-and-compliance.ctaBody":"Request a demo and see how incident reports, checklists and consent tracking fit into how your organization already runs."},"bs":{"page.safety-and-compliance.breadcrumbLabel":"Sigurnost i Usklađenost","page.safety-and-compliance.heroLabel":"DOKUMENTACIJA I USKLAĐENOST","page.safety-and-compliance.h1":"Izvještaji o incidentima, checkliste i praćenje saglasnosti koji izdrže kada su zaista potrebni.","page.safety-and-compliance.heroBody":"Sigurnosna dokumentacija je bitna samo ako je tačna, ispravno ograničena i dostupna kada vam zatreba. All Mighty Sync ugrađuje prijavu incidenata, sigurnosne checkliste, saglasnost za medije i opravdanja u istu platformu koju vaša organizacija već koristi - ne poseban registrator ili dijeljeni disk.","page.safety-and-compliance.incidentsLabel":"IZVJEŠTAJI O INCIDENTIMA","page.safety-and-compliance.incidentsHeading":"Ispravno dokumentovano, vidljivo tačno pravim ljudima","page.safety-and-compliance.feature1.title":"Strukturirano, ne slobodan tekst","page.safety-and-compliance.feature1.body":"Svaki izvještaj o incidentu ima naslov, opis, vrstu i ozbiljnost, s označenim konkretnim polaznicima - tako da su izvještaji pretraživi i dosljedni, ne zid nestrukturiranih bilješki.","page.safety-and-compliance.feature2.title":"Obavijestite samo one kojima je potrebno","page.safety-and-compliance.feature2.body":"Odaberite da li obavijestiti administratore i/ili roditelje u trenutku kreiranja izvještaja - ništa se ne šalje što izvjestilac izričito nije odabrao da pošalje.","page.safety-and-compliance.feature3.title":"Vidljivost ograničena po ulozi","page.safety-and-compliance.feature3.body":"Izvjestioci vide svoje izvještaje, administratori vide sve u organizaciji, a roditelji i polaznici vide samo incidente u kojima su lično navedeni - nikada opšta objava.","page.safety-and-compliance.feature4.title":"Ograničena obavještenja o komentarima","page.safety-and-compliance.feature4.body":"Komentari na incident obavještavaju samo osobe označene u njemu, nikada cijelu organizaciju - držeći naknadnu diskusiju jednako ograničenom kao i sam izvještaj.","page.safety-and-compliance.checklistsLabel":"CHECKLISTE","page.safety-and-compliance.checklistsHeading":"Provjere prije časa, pregledi opreme i pregledi nakon događaja - s ugrađenim admin nadzorom","page.safety-and-compliance.checklistsBody":"Checkliste kreiraju nastavnici ili administratori i po defaultu su privatne, ili se mogu podijeliti cijeloj grupi uz obavijesti poslane svakom članu. Administratori uvijek imaju punu vidljivost nad svakom checklistom u organizaciji - uključujući privatne checkliste nastavnika - primijenjeno na nivou dozvola baze podataka, ne samo skriveno iza postavke. U praksi, to pokriva sigurnosne provjere prije časa, preglede opreme i preglede nakon događaja.","page.safety-and-compliance.consentLabel":"SAGLASNOST ZA MEDIJE I UGOVORI","page.safety-and-compliance.consentHeading":"Saglasnost koja se automatski primjenjuje, ne samo arhivira","page.safety-and-compliance.feature5.title":"Prikupljena prilikom prve prijave","page.safety-and-compliance.feature5.body":"Saglasnost za medije po djetetu prikuplja se pri prvoj prijavi roditelja - bez posebnog papirnog obrasca koji treba tražiti ili izgubiti.","page.safety-and-compliance.feature6.title":"Konfigurabilni ugovori za onboarding","page.safety-and-compliance.feature6.body":"Ugovori za onboarding se konfigurišu po organizaciji, s odvojenim verzijama za roditelje i nastavnike, postavljeni iz Postavki organizacije.","page.safety-and-compliance.feature7.title":"Upozorenja prije časa ili događaja","page.safety-and-compliance.feature7.body":"Odgovori se pohranjuju i automatski primjenjuju: nastavnici i administratori vide upozorenje prije časa ili događaja ako je korištenje medija određenog djeteta ograničeno.","page.safety-and-compliance.feature8.title":"Postavite jednom, primjenjuje se svugdje","page.safety-and-compliance.feature8.body":"Jednom konfigurisana u Postavkama organizacije, pravila saglasnosti dosljedno se primjenjuju na svaki čas i događaj - ne provjeravaju se ručno svaki put.","page.safety-and-compliance.lettersLabel":"OPRAVDANJA","page.safety-and-compliance.lettersHeading":"Brendirano, generisano za nekoliko sekundi, iz menija Admin Alati","page.safety-and-compliance.lettersBody":"Generišite opravdanja za jednog polaznika, više grupa ili cijelu organizaciju, za jedan dan ili period datuma. Odaberite jedan kombinovani PDF ili jedan PDF po polazniku, automatski brendiran logom, nazivom i adresom vaše organizacije - dostupno direktno iz menija Admin Alati.","page.safety-and-compliance.faq1.q":"Ko može vidjeti izvještaj o incidentu?","page.safety-and-compliance.faq1.a":"Vidljivost je ograničena po ulozi. Osoba koja je prijavila incident vidi svoje izvještaje, administratori vide svaki incident u organizaciji, a roditelji ili polaznici vide samo incidente u kojima su lično označeni - nikada opšta objava svih incidenata.","page.safety-and-compliance.faq2.q":"Mogu li administratori vidjeti privatne checkliste nastavnika?","page.safety-and-compliance.faq2.a":"Da. Checkliste su po defaultu privatne ili se mogu podijeliti grupi uz obavijesti, ali administratori imaju punu vidljivost nad svakom checklistom u organizaciji, uključujući privatne checkliste nastavnika - primijenjeno na nivou dozvola baze podataka, ne samo skriveno u interfejsu.","page.safety-and-compliance.faq3.q":"Kako se prati saglasnost za medije?","page.safety-and-compliance.faq3.a":"Saglasnost za medije po djetetu prikuplja se pri prvoj prijavi roditelja. Nastavnici i administratori zatim dobijaju upozorenje prije bilo kojeg časa ili događaja ako je korištenje medija određenog djeteta ograničeno, tako da se ograničena saglasnost automatski primjenjuje umjesto oslanjanja na nečije pamćenje.","page.safety-and-compliance.faq4.q":"Mogu li generisati opravdanja za cijelu grupu odjednom?","page.safety-and-compliance.faq4.a":"Da. Brendirana opravdanja mogu se generisati za jednog polaznika, više grupa ili cijelu organizaciju, za jedan dan ili period datuma, kao jedan kombinovani PDF ili jedan PDF po polazniku - automatski brendiran logom, nazivom i adresom vaše organizacije.","page.safety-and-compliance.faq5.q":"Da li se izvještaji o incidentima kreiraju atomarno?","page.safety-and-compliance.faq5.a":"Da. Izvještaj o incidentu - uključujući označene polaznike i postavke obavještavanja - kreira se u jednoj atomarnoj operaciji, tako da nema rizika od djelimično sačuvanog izvještaja.","page.safety-and-compliance.ctaHeading":"Pogledajte sloj usklađenosti ugrađen u vaš svakodnevni rad","page.safety-and-compliance.ctaBody":"Zatražite demo i pogledajte kako se izvještaji o incidentima, checkliste i praćenje saglasnosti uklapaju u to kako vaša organizacija već funkcioniše."},"de":{"page.safety-and-compliance.breadcrumbLabel":"Sicherheit & Compliance","page.safety-and-compliance.heroLabel":"DOKUMENTATION & COMPLIANCE","page.safety-and-compliance.h1":"Vorfallberichte, Checklisten und Einwilligungsverfolgung, die standhalten, wenn sie wirklich gebraucht werden.","page.safety-and-compliance.heroBody":"Sicherheitsdokumentation ist nur dann wertvoll, wenn sie korrekt, richtig eingegrenzt und bei Bedarf verfügbar ist. All Mighty Sync integriert Vorfallmeldungen, Sicherheitschecklisten, Medieneinwilligung und Entschuldigungsschreiben in dieselbe Plattform, die Ihre Organisation bereits nutzt - kein separater Ordner oder gemeinsames Laufwerk.","page.safety-and-compliance.incidentsLabel":"VORFALLBERICHTE","page.safety-and-compliance.incidentsHeading":"Ordentlich dokumentiert, sichtbar für genau die richtigen Personen","page.safety-and-compliance.feature1.title":"Strukturiert, kein Freitext","page.safety-and-compliance.feature1.body":"Jeder Vorfallbericht hat einen Titel, eine Beschreibung, einen Typ und einen Schweregrad, mit markierten Schülern - so sind Berichte durchsuchbar und einheitlich, keine Wand unstrukturierter Notizen.","page.safety-and-compliance.feature2.title":"Nur benachrichtigen, wer es wissen muss","page.safety-and-compliance.feature2.body":"Wählen Sie, ob Admins und/oder Eltern beim Erstellen des Berichts benachrichtigt werden - nichts wird versendet, was der Melder nicht ausdrücklich gewählt hat.","page.safety-and-compliance.feature3.title":"Sichtbarkeit nach Rolle eingegrenzt","page.safety-and-compliance.feature3.body":"Melder sehen ihre eigenen Berichte, Admins sehen alles in der Organisation, und Eltern und Schüler sehen nur Vorfälle, in denen sie persönlich genannt sind - nie eine Rundsendung.","page.safety-and-compliance.feature4.title":"Eingegrenzte Kommentarbenachrichtigungen","page.safety-and-compliance.feature4.body":"Kommentare zu einem Vorfall benachrichtigen nur die darin markierten Personen, nie die gesamte Organisation - so bleibt die Folgediskussion so eingegrenzt wie der Bericht selbst.","page.safety-and-compliance.checklistsLabel":"CHECKLISTEN","page.safety-and-compliance.checklistsHeading":"Sicherheitschecks vor dem Unterricht, Ausrüstungsprüfungen und Nachbesprechungen - mit eingebauter Admin-Aufsicht","page.safety-and-compliance.checklistsBody":"Checklisten werden von Lehrkräften oder Admins erstellt und sind standardmäßig privat, oder können mit einer ganzen Gruppe geteilt werden, wobei jedes Mitglied benachrichtigt wird. Admins haben immer volle Sichtbarkeit über jede Checkliste in der Organisation - einschließlich privater Checklisten von Lehrkräften - durchgesetzt auf Datenbankberechtigungsebene, nicht nur hinter einer Einstellung versteckt. In der Praxis deckt das Sicherheitschecks vor dem Unterricht, Ausrüstungsprüfungen und Nachbesprechungen ab.","page.safety-and-compliance.consentLabel":"MEDIENEINWILLIGUNG & VEREINBARUNGEN","page.safety-and-compliance.consentHeading":"Einwilligung, die automatisch durchgesetzt wird, nicht nur abgelegt","page.safety-and-compliance.feature5.title":"Erfasst beim ersten Login","page.safety-and-compliance.feature5.body":"Die Medieneinwilligung pro Kind wird beim ersten Login eines Elternteils erfasst - kein separates Papierformular, dem man hinterherlaufen oder das man verlieren kann.","page.safety-and-compliance.feature6.title":"Konfigurierbare Onboarding-Vereinbarungen","page.safety-and-compliance.feature6.body":"Onboarding-Vereinbarungen sind pro Organisation konfigurierbar, mit separaten Eltern- und Lehrerversionen, eingerichtet über die Organisationseinstellungen.","page.safety-and-compliance.feature7.title":"Warnungen vor Unterricht oder Veranstaltung","page.safety-and-compliance.feature7.body":"Antworten werden gespeichert und automatisch durchgesetzt: Lehrkräfte und Admins sehen eine Warnung vor jedem Unterricht oder jeder Veranstaltung, wenn die Mediennutzung eines bestimmten Kindes eingeschränkt ist.","page.safety-and-compliance.feature8.title":"Einmal einstellen, überall angewendet","page.safety-and-compliance.feature8.body":"Einmal in den Organisationseinstellungen konfiguriert, gelten die Einwilligungsregeln durchgängig für jeden Unterricht und jede Veranstaltung - nicht jedes Mal manuell geprüft.","page.safety-and-compliance.lettersLabel":"ENTSCHULDIGUNGSSCHREIBEN","page.safety-and-compliance.lettersHeading":"Gebrandet, in Sekunden erstellt, aus dem Admin-Tools-Menü","page.safety-and-compliance.lettersBody":"Erstellen Sie Entschuldigungsschreiben für einen Schüler, mehrere Gruppen oder die gesamte Organisation, für einen einzelnen Tag oder einen Datumsbereich. Wählen Sie ein kombiniertes PDF oder ein PDF pro Schüler, automatisch gebrandet mit Logo, Name und Adresse Ihrer Organisation - direkt aus dem Admin-Tools-Menü erreichbar.","page.safety-and-compliance.faq1.q":"Wer kann einen Vorfallbericht sehen?","page.safety-and-compliance.faq1.a":"Die Sichtbarkeit ist nach Rolle eingegrenzt. Die Person, die gemeldet hat, sieht ihre eigenen Berichte, Admins sehen jeden Vorfall in der Organisation, und Eltern oder Schüler sehen nur Vorfälle, in denen sie persönlich markiert sind - nie eine Rundsendung aller Vorfälle.","page.safety-and-compliance.faq2.q":"Können Admins private Checklisten von Lehrkräften sehen?","page.safety-and-compliance.faq2.a":"Ja. Checklisten sind standardmäßig privat oder können mit einer Gruppe geteilt werden, aber Admins haben volle Sichtbarkeit über jede Checkliste in der Organisation, einschließlich privater Checklisten von Lehrkräften - durchgesetzt auf Datenbankberechtigungsebene, nicht nur in der Oberfläche versteckt.","page.safety-and-compliance.faq3.q":"Wie wird die Medieneinwilligung verfolgt?","page.safety-and-compliance.faq3.a":"Die Medieneinwilligung pro Kind wird beim ersten Login des Elternteils erfasst. Lehrkräfte und Admins erhalten dann eine Warnung vor jedem Unterricht oder jeder Veranstaltung, wenn die Mediennutzung eines bestimmten Kindes eingeschränkt ist, sodass eingeschränkte Einwilligung automatisch durchgesetzt wird, statt sich darauf zu verlassen, dass sich jemand erinnert.","page.safety-and-compliance.faq4.q":"Kann ich Entschuldigungsschreiben für eine ganze Gruppe auf einmal erstellen?","page.safety-and-compliance.faq4.a":"Ja. Gebrandete Entschuldigungsschreiben können für einen Schüler, mehrere Gruppen oder die gesamte Organisation erstellt werden, für einen einzelnen Tag oder einen Datumsbereich, entweder als ein kombiniertes PDF oder ein PDF pro Schüler - automatisch gebrandet mit Logo, Name und Adresse Ihrer Organisation.","page.safety-and-compliance.faq5.q":"Werden Vorfallberichte atomar erstellt?","page.safety-and-compliance.faq5.a":"Ja. Ein Vorfallbericht - einschließlich markierter Schüler und Benachrichtigungseinstellungen - wird in einer einzigen atomaren Operation erstellt, sodass kein Risiko eines teilweise gespeicherten Berichts besteht.","page.safety-and-compliance.ctaHeading":"Sehen Sie die Compliance-Ebene, die in Ihren täglichen Ablauf integriert ist","page.safety-and-compliance.ctaBody":"Fordern Sie eine Demo an und sehen Sie, wie Vorfallberichte, Checklisten und Einwilligungsverfolgung in die bestehenden Abläufe Ihrer Organisation passen."}};</script>
+<script src="/js/i18n.min.js?v=27" defer></script>
 <script src="/js/consent.min.js?v=1" defer></script>
-<script src="/js/script.min.js?v=17" defer></script>
+<script src="/js/script.min.js?v=18" defer></script>
 </body>
 </html>
