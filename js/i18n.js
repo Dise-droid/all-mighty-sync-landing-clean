@@ -262,14 +262,6 @@
             "sp.plat.paymentsFinance": "Plaćanja i Finansije",
             "sp.plat.forNetworks": "Za Mreže i Franšize",
 
-            "founders.label": "TIM",
-            "founders.heading": "All Mighty Sync su napravili ljudi koji su živjeli problem.",
-            "founders.body1": "Anja Ćurković i Edis Bilić kreirali su All Mighty Sync nakon godina promatranja iste scene: izvanredni treneri i nastavnici provode sate svake sedmice na WhatsApp grupama, Excel fajlovima, papirnim listama i telefonskim pozivima.",
-            "founders.body2": "Sati koji nisu provedeni u sali. Sati koji nisu provedeni u studiju. Sati koji nisu provedeni u razvoju polaznika.",
-            "founders.body3": "Tehnologija za rješavanje ovog problema već je postojala. Nije postojala platforma koja razumije kako vannastavne organizacije zaista funkcionišu - pa su je izgradili.",
-            "founders.built": "Izgrađeno u Sarajevu. Podržano od Foundacije 787. Prepoznato i mentorirano od BHBAN Network.",
-            "team.edis.role": "CPO & CO-FOUNDER",
-            "team.anja.role": "CEO & CO-FOUNDER",
 
             "faq.label": "PITANJA I ODGOVORI",
             "faq.heading": "FAQ's",
@@ -592,14 +584,6 @@
             "sp.plat.paymentsFinance": "Payments & Finance",
             "sp.plat.forNetworks": "For Networks & Franchises",
 
-            "founders.label": "THE TEAM",
-            "founders.heading": "All Mighty Sync was built by people who lived the problem.",
-            "founders.body1": "Anja Ćurković and Edis Bilić created All Mighty Sync after spending years watching the same scene repeat itself: outstanding coaches and teachers spending hours every week on WhatsApp threads, Excel files, paper lists and phone calls.",
-            "founders.body2": "Hours that weren't spent in the gym. Hours that weren't spent in the studio. Hours that weren't spent developing students.",
-            "founders.body3": "The technology to solve this problem already existed. What didn't exist was a platform that understood how extracurricular organizations actually work - so they built it.",
-            "founders.built": "Built in Sarajevo. Supported by Foundation 787. Recognized and mentored by BHBAN Network.",
-            "team.edis.role": "CPO & CO-FOUNDER",
-            "team.anja.role": "CEO & CO-FOUNDER",
 
             "faq.label": "FAQ",
             "faq.heading": "FAQ's",
@@ -922,14 +906,6 @@
             "sp.plat.paymentsFinance": "Zahlungen & Finanzen",
             "sp.plat.forNetworks": "Für Netzwerke & Franchises",
 
-            "founders.label": "DAS TEAM",
-            "founders.heading": "All Mighty Sync wurde von Menschen gebaut, die das Problem selbst erlebt haben.",
-            "founders.body1": "Anja Ćurković und Edis Bilić haben All Mighty Sync entwickelt, nachdem sie jahrelang dieselbe Szene beobachtet haben: herausragende Trainer und Lehrer verbringen jede Woche Stunden mit WhatsApp-Gruppen, Excel-Dateien, Papierlisten und Telefonanrufen.",
-            "founders.body2": "Stunden, die nicht in der Sporthalle verbracht wurden. Stunden, die nicht im Studio verbracht wurden. Stunden, die nicht mit der Entwicklung von Schülern verbracht wurden.",
-            "founders.body3": "Die Technologie zur Lösung dieses Problems existierte bereits. Was nicht existierte, war eine Plattform, die versteht, wie außerschulische Organisationen tatsächlich funktionieren - also haben sie eine gebaut.",
-            "founders.built": "Gebaut in Sarajevo. Unterstützt von Foundation 787. Anerkannt und betreut vom BHBAN Network.",
-            "team.edis.role": "CPO & CO-FOUNDER",
-            "team.anja.role": "CEO & CO-FOUNDER",
 
             "faq.label": "FAQ",
             "faq.heading": "FAQ's",
