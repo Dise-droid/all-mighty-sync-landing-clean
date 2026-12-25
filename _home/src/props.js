@@ -115,8 +115,8 @@ export function buildProps() {
 
   // Contemporary Teens as on the attendance screen: 6 present, 1 late
   add("klass", [[1.35, 1.6], [1.95, 1.05], [2.5, 1.6], [1.5, 0.4], [2.2, 0.1], [2.75, 0.65], [1.8, -0.75]].map(([x, z], i) => pin(i === 3 ? "#E8744A" : "#4CAF82", x, z)));
-  // The calendar screen: orange classes on Mon and Wed, violet ones on Tue and Thu
-  const days = []; for (let d = 1; d <= 31; d++) { const k = d + 1, w = k % 7, r = Math.floor(k / 7); if (w >= 1 && w <= 4 && !(w === 4 && r === 5)) days.push(pin(w % 2 ? "#E88E24" : "#8B5CF6", ((w + 0.68) * 7.5) / 7 - 3.75, r + 0.62 - 2.5, d === 24 ? 1.25 : 0.72)); }
+  // The calendar screen: orange classes on Mon and Wed, violet ones on Tue and Thu; the 7th and 8th are left out, they would stand in front of the phone
+  const days = []; for (let d = 1; d <= 31; d++) { const k = d + 1, w = k % 7, r = Math.floor(k / 7); if (w >= 1 && w <= 4 && d !== 7 && d !== 8) days.push(pin(w % 2 ? "#E88E24" : "#8B5CF6", ((w + 0.68) * 7.5) / 7 - 3.75, r + 0.62 - 2.5, d === 24 ? 1.25 : 0.72)); }
   add("days", days);
   const climber = pin("#E88E24", stepX(0), stepZ(0)); X.climber = climber;
   add("steps", STEPS.map((h, i) => box(0.35, h, 0.6, i === 4 ? indigo : mat("#fff6e2"), stepX(i), h / 2, stepZ(i), 0.025)), climber);

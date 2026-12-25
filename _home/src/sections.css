@@ -10,7 +10,6 @@ main a:not(.btn), footer a { color:inherit; text-underline-offset:4px; text-deco
 .is3d .long { min-height:190svh; }
 .is3d .role { min-height:115svh; }
 .is3d .disciplines { min-height:170svh; }
-.is3d .closing .trio { display:none; }
 
 .disc { list-style:none; padding:0; margin:1.2rem 0 0 -10px; display:flex; flex-wrap:wrap; }
 .disc button, .disc a, .disc span { display:block; border:0; background:none; font:600 1.02rem/1.2 "Inter Variable",sans-serif; color:var(--soft); padding:9px 10px; text-decoration:none; }
