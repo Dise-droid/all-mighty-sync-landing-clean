@@ -1,5 +1,7 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+<!-- Source of the homepage. Text comes from src/copy.js: English is written into this file at build time.
+     Build and publish to the repo root: npm run release (see README.md) -->
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,7 +17,7 @@
   <!-- Google Consent Mode defaults - placed first, before any stylesheet,
        so this doesn't get stuck in the "wait for CSS" queue a script
        placed after a blocking stylesheet is forced into. -->
-  <script src="js/ga-config.min.js?v=1" defer></script>
+  <script src="/js/ga-config.min.js?v=1" defer></script>
 
   <!-- Primary SEO -->
   <title>Club Management Software for Sports, Arts and Education | All Mighty Sync</title>
@@ -40,22 +42,18 @@
   <meta name="twitter:description" content="Manage attendance, scheduling, memberships, payments, parent communication and student progress in one platform built for sports clubs, academies and activity schools." />
   <meta name="twitter:image" content="https://allmightysync.com/images/og-image.png" />
 
-  <meta name="theme-color" content="#E88E24" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link id="font-css" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <meta name="theme-color" content="#FEFBF0" />
 
   <!-- Icons -->
-  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png" />
-  <link rel="icon" type="image/png" sizes="512x512" href="images/icon-512.png" />
-  <link rel="manifest" href="site.webmanifest" />
-
-  <link rel="stylesheet" href="css/style.css?v=29" />
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/images/icon-512.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <script src="/home-media/early.js"></script>
+  <script src="/js/consent.min.js?v=1" defer></script>
+  <script src="/js/script.min.js?v=18" defer></script>
 
   <script type="application/ld+json">
   {
@@ -89,589 +87,276 @@
     ]
   }
   </script>
+  <script type="module" crossorigin src="/home-assets/index-Ct_QbfCL.js"></script>
+  <link rel="stylesheet" crossorigin href="/home-assets/index-Bm0bRpBs.css">
 </head>
 <body>
-
-<!-- NAVBAR -->
-<nav class="navbar">
-  <div class="container">
-    <div class="brand">
-      <img src="images/logo.svg" alt="All Mighty Sync" width="375" height="375" />
-      <span class="brand-text">All Mighty Sync</span>
-    </div>
-    <div class="nav-links">
-      <a href="#features-section" data-i18n="nav.features" data-track="feature_navigation_click" data-track-source="nav">FEATURES</a>
-      <a href="#roles-section" data-i18n="nav.roles" data-track="audience_navigation_click" data-track-source="nav">ROLES</a>
-      <a href="#get-started-section" data-i18n="nav.getStarted">GET STARTED</a>
-      <a href="#contact-section" data-i18n="nav.contact" data-track="contact_click" data-track-source="nav">CONTACT</a>
-      <div class="lang-switcher notranslate" translate="no" role="group" aria-label="Language">
-        <button type="button" class="lang-btn active" data-lang="bs">BH</button>
-        <button type="button" class="lang-btn" data-lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="de">DE</button>
-      </div>
-    </div>
+<a class="skip" href="#home" data-t="skip">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="#home"><img src="/images/logo.svg" alt="" width="40" height="40"><span>All Mighty Sync</span></a>
+  <nav class="links">
+    <a href="#features-section" data-t="nav.day" data-track="feature_navigation_click" data-track-source="nav">Platform</a>
+    <a href="#roles-section" data-t="nav.roles" data-track="audience_navigation_click" data-track-source="nav">For who</a>
+    <a href="#get-started-section" data-t="nav.start">Get started</a>
+    <a href="#contact-section" data-t="nav.contact" data-track="contact_click" data-track-source="nav">Contact</a>
+  </nav>
+  <div class="langs notranslate" translate="no" role="group" aria-label="Language">
+    <button type="button" class="lang-btn" data-lang="bs">BH</button><button type="button" class="lang-btn" data-lang="en">EN</button><button type="button" class="lang-btn" data-lang="de">DE</button>
   </div>
-</nav>
-
-<!-- SECTION 1: HERO -->
-<section class="hero" id="home">
-  <div class="container">
-    <div class="hero-visual">
-      <picture>
-        <source srcset="images/hero-phones-500.webp 500w, images/hero-phones-1000.webp 1000w, images/hero-phones.webp 1700w" sizes="(max-width: 900px) 90vw, 825px" type="image/webp" />
-        <img src="images/hero-phones.png" alt="All Mighty Sync club management app showing QR attendance, organisation overview and reporting screens" width="1700" height="830" fetchpriority="high" />
-      </picture>
+</header>
+<main>
+  <div class="stage" aria-hidden="true"><canvas id="scene"></canvas></div>
+  <section class="beat hero" id="home">
+    <div class="text">
+      <h1 data-t="hero.h">Put the group chat on mute.</h1>
+      <p data-t="hero.p">Schedules, attendance, progress, payments and messages for your whole organization, in one app.</p>
+      <p class="actions"><a class="btn" href="#contact-section" data-t="cta" data-track="request_demo_click" data-track-source="hero">Book a demo</a></p>
     </div>
-    <div class="hero-content">
-      <h1 id="hero-title" data-i18n-html="hero.title">Put the group chat on mute! <span class="accent">All your information is now in one place.</span></h1>
-      <p id="hero-subtitle" class="hero-sub" data-i18n="hero.subtitle">All Mighty Sync is club management software that brings attendance, student development, scheduling, communication, payments and reporting into one platform - built for sports clubs, academies and activity schools.</p>
-      <div class="trust-row">
-        <span class="trust-item" data-i18n="hero.trust1">✓ Attendance</span>
-        <span class="trust-item" data-i18n="hero.trust2">✓ Portfolios</span>
-        <span class="trust-item" data-i18n="hero.trust3">✓ Payments</span>
-        <span class="trust-item" data-i18n="hero.trust4">✓ Scheduling</span>
-        <span class="trust-item" data-i18n="hero.trust5">✓ Notifications</span>
-        <span class="trust-item" data-i18n="hero.trust6">✓ Reports</span>
-      </div>
-      <div class="access-notice">
-        <span class="access-badge" data-i18n="access.headline">All Mighty Sync is available on stores!</span>
-        <div class="access-split">
-          <div class="access-col">
-            <h4 class="access-col-title" data-i18n="access.org.title">Do you lead a school, club or organization?</h4>
-            <p class="access-col-body" data-i18n="access.org.body">Contact us and we'll activate AMS for your organization.</p>
-            <a href="#contact-section" class="btn-demo" data-i18n="access.cta" data-track="request_demo_click" data-track-source="hero">Request a Demo</a>
-          </div>
-          <div class="access-col">
-            <h4 class="access-col-title" data-i18n="access.member.title">Are you a teacher, parent or student?</h4>
-            <p class="access-col-body" data-i18n="access.member.body">Ask your school's administrator for an invitation to join.</p>
-          </div>
-        </div>
-      </div>
+    <figure class="trio"><img data-img="hero-trio" data-alt="hero.alt" src="/home-media/en/hero-trio.webp" srcset="/home-media/en/hero-trio-640.webp 640w, /home-media/en/hero-trio.webp 1366w" sizes="(max-width:820px) 320px, 50vw" width="1366" height="1100" fetchpriority="high" alt="Three phones with the parent home, teacher home and dance portfolio screens"></figure>
+  </section>
+  <section class="beat long" id="problem">
+    <div class="text">
+      <p class="label" data-t="pro.l">The problem</p>
+      <h2 data-t="pro.h">Five tools, and something still slips through.</h2>
+      <p data-t="pro.p">Chats, spreadsheets, paper lists. Put them away and see today's class, your groups and your week on one screen.</p>
     </div>
+    <figure class="phone"><img data-img="teacher-home" data-alt="pro.alt" src="/home-media/en/teacher-home.webp" width="1206" height="2622" loading="lazy" alt="Teacher home: the class happening now and the week at a glance"></figure>
+  </section>
+  <section class="beat " id="features-section">
+    <div class="text">
+      <p class="label" data-t="att.l">Attendance</p>
+      <h2 data-t="att.h">Attendance in seconds. Parents know right away.</h2>
+      <p data-t="att.p">Mark each student present, late, absent or excused. Students can also check themselves in with a QR code.</p>
+    </div>
+    <figure class="phone"><img data-img="attendance-class" data-alt="att.alt" src="/home-media/en/attendance-class.webp" width="1206" height="2622" loading="lazy" alt="Attendance for one class, student by student"></figure>
+  </section>
+  <section class="beat " id="schedule">
+    <div class="text">
+      <p class="label" data-t="sch.l">Schedule</p>
+      <h2 data-t="sch.h">Everyone sees the current timetable.</h2>
+      <p data-t="sch.p">Recurring classes, one-off classes and events in one calendar. When a class is moved or cancelled, every role sees it at once.</p>
+    </div>
+    <figure class="phone"><img data-img="schedule-calendar" data-alt="sch.alt" src="/home-media/en/schedule-calendar.webp" width="1206" height="2622" loading="lazy" alt="Calendar of classes and events for the month"></figure>
+  </section>
+  <section class="beat long" id="progress">
+    <div class="text">
+      <p class="label" data-t="por.l">Student portfolio</p>
+      <h2 data-t="por.h">Progress you can show, not just describe.</h2>
+      <p data-t="por.p">Teachers record assessments for each discipline. Students and parents see progress over time and a skill profile.</p>
+    </div>
+    <figure class="phone"><img data-img="portfolio-dance" data-alt="por.alt" src="/home-media/en/portfolio-dance.webp" width="1206" height="2622" loading="lazy" alt="Dance results for the season and a skill profile"></figure>
+  </section>
+  <section class="beat " id="payments">
+    <div class="text">
+      <p class="label" data-t="pay.l">Payments</p>
+      <h2 data-t="pay.h">Always know who has paid and who has not.</h2>
+      <p data-t="pay.p">Families see what is due and for which child, and send proof of a bank transfer. You approve it, or record cash. The money goes straight to you.</p>
+    </div>
+    <figure class="phone"><img data-img="payments-parent" data-alt="pay.alt" src="/home-media/en/payments-parent.webp" width="1206" height="2622" loading="lazy" alt="Amount due this month and the two children it is for"></figure>
+  </section>
+  <section class="beat " id="messages">
+    <div class="text">
+      <p class="label" data-t="msg.l">Messages</p>
+      <h2 data-t="msg.h">One channel instead of five group chats.</h2>
+      <p data-t="msg.p">Direct conversations, and announcements to a group or a role, with push notifications.</p>
+    </div>
+    <figure class="phone"><img data-img="messages-inbox" data-alt="msg.alt" src="/home-media/en/messages-inbox.webp" width="1206" height="2622" loading="lazy" alt="A parent's conversation with the coach about Saturday training"></figure>
+  </section>
+  <section class="beat role" id="roles-section">
+    <div class="text">
+      <p class="label" data-t="own.l">For owners</p>
+      <h2 data-t="own.h">You run the whole show.</h2>
+      <p data-t="own.p">Members, groups, schedule, payments and settings. Even the words are yours: call it a class, a training or a rehearsal.</p>
+    </div>
+    <figure class="phone"><img data-img="terminology" data-alt="own.alt" src="/home-media/en/terminology.webp" width="1206" height="2622" loading="lazy" alt="Terminology settings: the organization chooses its own words"></figure>
+  </section>
+  <section class="beat role" id="role-teacher">
+    <div class="text">
+      <p class="label" data-t="tea.l">For teachers and coaches</p>
+      <h2 data-t="tea.h">Open the class and start.</h2>
+      <p data-t="tea.p">Your groups, attendance, assessments and notes. If you are ill, ask for a substitute and colleagues see the request.</p>
+    </div>
+    <figure class="phone"><img data-img="teacher-classes" data-alt="tea.alt" src="/home-media/en/teacher-classes.webp" width="1206" height="2622" loading="lazy" alt="Today's class and the teacher's groups"></figure>
+  </section>
+  <section class="beat role" id="role-student">
+    <div class="text">
+      <p class="label" data-t="stu.l">For students</p>
+      <h2 data-t="stu.h">Know what is next, and how far you have come.</h2>
+      <p data-t="stu.p">Your next class, your attendance, your results and your messages. Only yours.</p>
+    </div>
+    <figure class="phone"><img data-img="student-home" data-alt="stu.alt" src="/home-media/en/student-home.webp" width="1206" height="2622" loading="lazy" alt="Student home: next class and attendance history"></figure>
+  </section>
+  <section class="beat role" id="role-parent">
+    <div class="text">
+      <p class="label" data-t="par.l">For parents</p>
+      <h2 data-t="par.h">Every child, one account.</h2>
+      <p data-t="par.p">Switch between your children to see attendance, upcoming classes and payments, and send an excuse before a class.</p>
+    </div>
+    <figure class="phone"><img data-img="attendance-parent" data-alt="par.alt" src="/home-media/en/attendance-parent.webp" width="1206" height="2622" loading="lazy" alt="A child's attendance rate and upcoming classes"></figure>
+  </section>
+  <section class="beat disciplines" id="disciplines">
+    <div class="text">
+      <p class="label" data-t="dis.l">Disciplines</p>
+      <h2 data-t="dis.h">Built for what you teach.</h2>
+      <p data-t="dis.p">15 disciplines come with ready-made assessments. Pick one and watch the floor.</p>
+      <ul class="disc" id="disc">
+        <li data-d="dance" data-p="/dance-studio-management-software/"><a href="/dance-studio-management-software/" data-t="d.dance">Dance</a></li>
+        <li data-d="football" data-p="/football-club-management-software/"><a href="/football-club-management-software/" data-t="d.football">Football</a></li>
+        <li data-d="basketball" data-p="/basketball-club-management-software/"><a href="/basketball-club-management-software/" data-t="d.basketball">Basketball</a></li>
+        <li data-d="volleyball" data-p="/volleyball-club-management-software/"><a href="/volleyball-club-management-software/" data-t="d.volleyball">Volleyball</a></li>
+        <li data-d="acting" data-p="/drama-school-management-software/"><a href="/drama-school-management-software/" data-t="d.acting">Acting</a></li>
+        <li data-d="music" data-p="/music-school-management-software/"><a href="/music-school-management-software/" data-t="d.music">Music</a></li>
+        <li data-d="martial" data-p="/martial-arts-club-management-software/"><a href="/martial-arts-club-management-software/" data-t="d.martial">Martial arts</a></li>
+        <li data-d="swimming" data-p="/swimming-club-management-software/"><a href="/swimming-club-management-software/" data-t="d.swimming">Swimming</a></li>
+        <li data-d="athletics"><span data-t="d.athletics">Athletics</span></li>
+        <li data-d="handball"><span data-t="d.handball">Handball</span></li>
+        <li data-d="futsal"><span data-t="d.futsal">Futsal</span></li>
+        <li data-d="breaking"><span data-t="d.breaking">Breaking</span></li>
+        <li data-d="fitness"><span data-t="d.fitness">Fitness</span></li>
+        <li data-d="drawing" data-p="/art-school-management-software/"><a href="/art-school-management-software/" data-t="d.drawing">Drawing and painting</a></li>
+        <li data-d="programming" data-p="/coding-robotics-management-software/"><a href="/coding-robotics-management-software/" data-t="d.programming">Programming</a></li>
+        <li data-d="other" data-p="/tennis-academy-management-software/"><a href="/tennis-academy-management-software/" data-t="d.other">Tennis and others</a></li>
+      </ul>
+      <div class="disc-info" id="disc-info" aria-live="polite"></div>
+    </div>
+    <figure class="phone"><img data-img="formation-editor" data-alt="dis.alt" src="/home-media/en/formation-editor.webp" width="1206" height="2622" loading="lazy" alt="A dance routine on the studio floor plan"></figure>
+  </section>
+  <section class="beat " id="one-account">
+    <div class="text">
+      <p class="label" data-t="one.l">One account</p>
+      <h2 data-t="one.h">Two schools, two roles, one login.</h2>
+      <p data-t="one.p">A parent with children in two schools. A teacher who works in two places. Switch between organizations; their data never mixes.</p>
+    </div>
+    <figure class="phone"><img data-img="parent-home" data-alt="one.alt" src="/home-media/en/parent-home.webp" width="1206" height="2622" loading="lazy" alt="Parent home with both children"></figure>
+  </section>
+  <section class="beat " id="your-brand">
+    <div class="text">
+      <p class="label" data-t="brand.l">Your brand</p>
+      <h2 data-t="brand.h">Your logo. Your colours. Your words.</h2>
+      <p data-t="brand.p">Members open the app and see your organization. Try it with your colour.</p>
+      <div class="swatches" id="swatches" role="group" data-aria="brand.pick" aria-label="Pick a colour"></div>
+    </div>
+    <figure class="phone"><img data-img="branding" data-alt="brand.alt" src="/home-media/en/branding.webp" width="1206" height="2622" loading="lazy" alt="Theme settings: the organization's own colours"></figure>
+  </section>
+  <div class="plain" id="plain">
+    <section id="get-started-section">
+      <h2 data-t="set.h">Set up in days, not months.</h2>
+      <ol class="steps">
+        <li><h3 data-t="set.1h">Talk to us</h3><p data-t="set.1p">Tell us how your organization works. We activate it for you.</p></li>
+        <li><h3 data-t="set.2h">Follow the guided setup</h3><p data-t="set.2p">Your admin adds the details, schedule and terminology, step by step.</p></li>
+        <li><h3 data-t="set.3h">Invite everyone by e-mail</h3><p data-t="set.3p">Teachers, students and parents get an invitation with a code and join.</p></li>
+      </ol>
+    </section>
+    <section id="compare">
+      <h2 data-t="cmp.h">What changes on Monday.</h2>
+      <table>
+        <thead><tr><td></td><th scope="col" data-t="cmp.old">Until now</th><th scope="col" data-t="cmp.new">With All Mighty Sync</th></tr></thead>
+        <tbody>
+        <tr><th scope="row" data-t="cmp.1a">Attendance</th><td data-t="cmp.1b">Paper lists</td><td data-t="cmp.1c">Marked per class, exported to Excel or PDF</td></tr>
+        <tr><th scope="row" data-t="cmp.2a">Schedule changes</th><td data-t="cmp.2b">A round of messages</td><td data-t="cmp.2c">One calendar, updated for every role</td></tr>
+        <tr><th scope="row" data-t="cmp.3a">Fees</th><td data-t="cmp.3b">A spreadsheet and reminders</td><td data-t="cmp.3c">Balances and history for every student</td></tr>
+        <tr><th scope="row" data-t="cmp.4a">Teacher is ill</th><td data-t="cmp.4b">Phone calls</td><td data-t="cmp.4c">An open request colleagues can see</td></tr>
+        <tr><th scope="row" data-t="cmp.5a">Letters for school</th><td data-t="cmp.5b">Written by hand</td><td data-t="cmp.5c">Branded PDFs for the students you choose</td></tr>
+        <tr><th scope="row" data-t="cmp.6a">Consent forms</th><td data-t="cmp.6b">Paper in a folder</td><td data-t="cmp.6c">Forms filled in when people join</td></tr>
+        </tbody>
+      </table>
+      <p class="more"><a href="/for-networks/" data-t="cmp.net">Running several schools or a franchise? See the tools for networks</a></p>
+    </section>
+    <section id="faq-section">
+      <h2 data-t="faq.h">Questions we get</h2>
+      <div class="faq">
+      <details><summary data-t="faq.q1">How do people join?</summary><p data-t="faq.a1">By invitation. We activate your organization, then your admin invites teachers, students and parents by e-mail. Nobody can sign up alone.</p></details>
+      <details><summary data-t="faq.q2">How long does setup take?</summary><p data-t="faq.a2">Days. A guided setup takes your admin through the organization details, schedule, terminology and inviting teachers.</p></details>
+      <details><summary data-t="faq.q3">Can parents pay by card in the app?</summary><p data-t="faq.a3">No. Payments go directly to your organization by bank transfer or cash. The app keeps track of what is due, what is paid and the proof of payment.</p></details>
+      <details><summary data-t="faq.q4">Is there a web version?</summary><p data-t="faq.a4">Yes. All Mighty Sync runs on iPhone, Android and in the browser.</p></details>
+      <details><summary data-t="faq.q5">Which languages does the app speak?</summary><p data-t="faq.a5">English, Bosnian, Croatian, Serbian and German. Each person chooses their own, and notifications arrive in that language.</p></details>
+      <details><summary data-t="faq.q6">Can one person belong to several organizations?</summary><p data-t="faq.a6">Yes, and in different roles: a parent in one and a teacher in another, with one login.</p></details>
+      <details><summary data-t="faq.q7">What if our discipline is not on the list?</summary><p data-t="faq.a7">Build your own test with any number of fields and measurement types. You can add age and gender bands so results turn into ratings.</p></details>
+      <details><summary data-t="faq.q8">Who sees a student's data?</summary><p data-t="faq.a8">Students see only their own, parents only their children's, teachers their own groups. The admin sees the whole organization, and never another one.</p></details>
+      <details><summary data-t="faq.q9">Can we export our data?</summary><p data-t="faq.a9">Attendance exports to Excel and PDF, and student portfolios to PDF.</p></details>
+      </div>
+    </section>
   </div>
-</section>
-
-<!-- SECTION 2: THE PROBLEM -->
-<section class="problem-section fade-section">
-  <div class="container">
-    <div class="section-label" data-i18n="problem.label">THE PROBLEM</div>
-    <h2 id="problem-heading" class="section-heading" data-i18n="problem.heading">Running a great organization shouldn't require five different tools.</h2>
-    <div class="problem-flow">
-      <div class="problem-tools">
-        <div class="tool-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> <span data-i18n="problem.tool1">chats &amp; groups</span></div>
-        <div class="tool-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg> <span data-i18n="problem.tool2">Excel</span></div>
-        <div class="tool-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg> <span data-i18n="problem.tool3">paper</span></div>
-        <div class="tool-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> <span data-i18n="problem.tool4">Mail</span></div>
-        <div class="tool-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.8 19.79 19.79 0 0 1 1.61 5.18 2 2 0 0 1 3.59 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.54a16 16 0 0 0 6.55 6.55l1.61-1.61a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span data-i18n="problem.tool5">calls</span></div>
-        <div class="tool-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span data-i18n="problem.tool6">calendar</span></div>
-      </div>
-      <div class="problem-converge">
-        <div class="converge-arrow">↓</div>
-        <div class="converge-label" data-i18n="problem.converge">all land on one desk</div>
-        <div class="converge-arrow">↓</div>
-        <div class="converge-solution">
-          <img src="images/logo.svg" alt="All Mighty Sync" width="375" height="375" loading="lazy" />
-          <span>All Mighty Sync</span>
-        </div>
-      </div>
+  <section class="beat closing" id="closing">
+    <div class="text">
+      <h2 data-t="end.h">Ready when your next class is.</h2>
+      <p data-t="end.p">Show us how you work today. We will show you the same week in the app.</p>
+      <p class="actions"><a class="btn" href="#contact-section" data-t="cta" data-track="request_demo_click" data-track-source="final_cta">Book a demo</a></p>
     </div>
-    <p id="problem-body" class="problem-body" data-i18n="problem.body">How much time does each of these separate steps take? And how much patience? Manage teachers, groups, schedules, attendance, materials, parents and finances without ten different tools.</p>
-  </div>
-</section>
-
-<!-- SECTION 4: FEATURES -->
-<section class="features-section fade-section" id="features-section">
-  <div class="container">
-    <div class="section-label" data-i18n="features.label">THE PLATFORM</div>
-    <h2 class="section-heading" data-i18n="features.heading">One app for your entire organization. From the first class to the last payment.</h2>
-
-    <div class="feature-block feature-block--img-left">
-      <div class="feature-block-visual">
-        <div class="app-preview app-preview--orange">
-          <div class="app-preview-pill" data-i18n="features.block1.previewLabel">Organisation Overview</div>
-          <div class="app-stats-row">
-            <div class="app-stat"><span class="app-stat-num">156</span><span class="app-stat-label" data-i18n="features.stat.students">Students</span></div>
-            <div class="app-stat"><span class="app-stat-num">12</span><span class="app-stat-label" data-i18n="features.stat.teachers">Teachers</span></div>
-            <div class="app-stat"><span class="app-stat-num">98</span><span class="app-stat-label" data-i18n="features.stat.parents">Parents</span></div>
-            <div class="app-stat"><span class="app-stat-num">24</span><span class="app-stat-label" data-i18n="features.stat.events">Events</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="feature-block-content">
-        <div class="feature-tag" data-i18n="features.block1.tag">Administration</div>
-        <h3 data-i18n="features.block1.title">Organization Management</h3>
-        <p data-i18n="features.block1.body">Everything in one control center. Invite members, create groups, configure roles and permissions, review payments, and broadcast announcements - all from your phone.</p>
-        <div class="feature-taglist">
-          <span class="feature-tag-chip" data-i18n="features.block1.tag1">Member records &amp; management</span>
-          <span class="feature-tag-chip" data-i18n="features.block1.tag2">Membership payments</span>
-          <span class="feature-tag-chip" data-i18n="features.block1.tag3">Attendance &amp; results per group and individual</span>
-          <span class="feature-tag-chip" data-i18n="features.block1.tag4">Reports on every metric</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="feature-block feature-block--img-right">
-      <div class="feature-block-visual">
-        <picture>
-          <source srcset="images/finance-screenshot-500.webp 500w, images/finance-screenshot-700.webp 800w, images/finance-screenshot.webp 1100w" sizes="(max-width: 900px) calc(100vw - 32px), 524px" type="image/webp" />
-          <img class="finance-screenshot" src="images/finance-screenshot.png" alt="All Mighty Sync memberships and finance screens showing collected payments, unpaid members and revenue trend" width="1100" height="953" loading="lazy" />
-        </picture>
-      </div>
-      <div class="feature-block-content">
-        <div class="feature-tag feature-tag--green" data-i18n="features.block3.tag">Finance</div>
-        <h3 data-i18n="features.block3.title">Payments and Finance</h3>
-        <p data-i18n="features.block3.body">Monthly membership fees, one-time charges, proof-upload workflow, one-tap approval, full payment history. Everything your finance process needs - without a spreadsheet in sight.</p>
-        <ul class="feature-list">
-          <li data-i18n="features.block3.li1">Monthly membership ledger with proof upload</li>
-          <li data-i18n="features.block3.li2">One-time charges targeted to individual, group, or school</li>
-          <li data-i18n="features.block3.li3">Admin review - approve or reject with one tap</li>
-          <li data-i18n="features.block3.li4">Automatic payment notification to payers</li>
-          <li data-i18n="features.block3.li5">Financial overview dashboard and full history</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature-block feature-block--img-left">
-      <div class="feature-block-content">
-        <div class="feature-tag" data-i18n="features.block4.tag">Communication</div>
-        <h3 data-i18n="features.block4.title">Real-Time Communication</h3>
-        <p data-i18n="features.block4.body">Every change is communicated through push notifications, and you get updates inside the app - no noise, no extra messages.</p>
-        <ul class="feature-list">
-          <li data-i18n="features.block4.li1">Instant push notifications on iOS and Android</li>
-          <li data-i18n="features.block4.li2">In-app notification center with full history</li>
-          <li data-i18n="features.block4.li3">Teacher substitution with automated notification chain</li>
-          <li data-i18n="features.block4.li4">Group and organization-wide announcements</li>
-          <li data-i18n="features.block4.li5">Direct messaging between admins and teachers</li>
-        </ul>
-      </div>
-      <div class="feature-block-visual">
-        <picture>
-          <source srcset="images/notifications-hero-500.webp 500w, images/notifications-hero-700.webp 800w, images/notifications-hero.webp 1100w" sizes="(max-width: 900px) calc(100vw - 32px), 524px" type="image/webp" />
-          <img class="notifications-screenshot" src="images/notifications-hero.png" alt="All Mighty Sync notifications, messaging and lock-screen alerts" width="1100" height="953" loading="lazy" />
-        </picture>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 5: DISCIPLINES -->
-<section class="disciplines-section fade-section">
-  <div class="container">
-    <div class="section-label" data-i18n="disciplines.label">DISCIPLINES</div>
-    <h2 class="section-heading" data-i18n="disciplines.heading">The platform adapts to your organization. Not the other way around.</h2>
-    <p class="section-sub" data-i18n="disciplines.sub">Every discipline works differently. All Mighty Sync knows that.</p>
-    <div class="disc-tabs" role="tablist" aria-label="Disciplines">
-      <button class="disc-tab active" data-disc="football" data-i18n="disc.football.tab" role="tab" id="disc-tab-football" aria-controls="disc-panel-football" aria-selected="true">Football</button>
-      <button class="disc-tab" data-disc="dance" data-i18n="disc.dance.tab" role="tab" id="disc-tab-dance" aria-controls="disc-panel-dance" aria-selected="false">Dance</button>
-      <button class="disc-tab" data-disc="drama" data-i18n="disc.drama.tab" role="tab" id="disc-tab-drama" aria-controls="disc-panel-drama" aria-selected="false">Drama</button>
-      <button class="disc-tab" data-disc="music" data-i18n="disc.music.tab" role="tab" id="disc-tab-music" aria-controls="disc-panel-music" aria-selected="false">Music</button>
-      <button class="disc-tab" data-disc="martial" data-i18n="disc.martial.tab" role="tab" id="disc-tab-martial" aria-controls="disc-panel-martial" aria-selected="false">Martial Arts</button>
-      <button class="disc-tab" data-disc="language" data-i18n="disc.language.tab" role="tab" id="disc-tab-language" aria-controls="disc-panel-language" aria-selected="false">Language</button>
-      <button class="disc-tab" data-disc="art" data-i18n="disc.art.tab" role="tab" id="disc-tab-art" aria-controls="disc-panel-art" aria-selected="false">Art</button>
-      <button class="disc-tab" data-disc="coding" data-i18n="disc.coding.tab" role="tab" id="disc-tab-coding" aria-controls="disc-panel-coding" aria-selected="false">Coding</button>
-    </div>
-    <div class="disc-content">
-      <div class="disc-panel active" data-disc="football" role="tabpanel" id="disc-panel-football" aria-labelledby="disc-tab-football" tabindex="0"><h3 data-i18n="disc.football.title">Football &amp; Team Sports</h3><p data-i18n="disc.football.body">Track sprint times, strength benchmarks, technical skill ratings, match performance and physical progression. Coaches see improvement over weeks and months, not just session-by-session.</p><a class="disc-panel-link" href="/football-club-management-software/">Learn more about football club management &rarr;</a></div>
-      <div class="disc-panel" data-disc="dance" role="tabpanel" id="disc-panel-dance" aria-labelledby="disc-tab-dance" tabindex="0"><h3 data-i18n="disc.dance.title">Dance</h3><p data-i18n="disc.dance.body">Evaluate technique across categories: posture, musicality, coordination, artistry, stage presence. Track choreography progression. Log performance videos. Build a visual artistic portfolio that grows with every student.</p><a class="disc-panel-link" href="/dance-studio-management-software/">Learn more about dance studio management &rarr;</a></div>
-      <div class="disc-panel" data-disc="drama" role="tabpanel" id="disc-panel-drama" aria-labelledby="disc-tab-drama" tabindex="0"><h3 data-i18n="disc.drama.title">Drama &amp; Performing Arts</h3><p data-i18n="disc.drama.body">Assess scene work, monologue delivery, improvisation, stage confidence. Record audition results and performance history. Build an audition-ready portfolio every student can carry with them.</p><a class="disc-panel-link" href="/drama-school-management-software/">Learn more about drama school management &rarr;</a></div>
-      <div class="disc-panel" data-disc="music" role="tabpanel" id="disc-panel-music" aria-labelledby="disc-tab-music" tabindex="0"><h3 data-i18n="disc.music.title">Music</h3><p data-i18n="disc.music.body">Track grade and level progression, repertoire completion, theory knowledge and performance recordings. Link sessions to specific pieces or programs.</p><a class="disc-panel-link" href="/music-school-management-software/">Learn more about music school management &rarr;</a></div>
-      <div class="disc-panel" data-disc="martial" role="tabpanel" id="disc-panel-martial" aria-labelledby="disc-tab-martial" tabindex="0"><h3 data-i18n="disc.martial.title">Martial Arts</h3><p data-i18n="disc.martial.body">Monitor belt and grade progression, sparring evaluations, technique ratings per category, competition results and physical conditioning benchmarks.</p><a class="disc-panel-link" href="/martial-arts-club-management-software/">Learn more about martial arts club management &rarr;</a></div>
-      <div class="disc-panel" data-disc="language" role="tabpanel" id="disc-panel-language" aria-labelledby="disc-tab-language" tabindex="0"><h3 data-i18n="disc.language.title">Language Schools</h3><p data-i18n="disc.language.body">Monitor speaking, writing, listening and reading levels per student. Track textbook and module progress. Log verbal assessments and vocabulary benchmarks.</p><a class="disc-panel-link" href="/language-school-management-software/">Learn more about language school management &rarr;</a></div>
-      <div class="disc-panel" data-disc="art" role="tabpanel" id="disc-panel-art" aria-labelledby="disc-tab-art" tabindex="0"><h3 data-i18n="disc.art.title">Art</h3><p data-i18n="disc.art.body">Log creative works by date and medium. Track technique development, project completion, exhibition results and teacher critique notes.</p><a class="disc-panel-link" href="/art-school-management-software/">Learn more about art school management &rarr;</a></div>
-      <div class="disc-panel" data-disc="coding" role="tabpanel" id="disc-panel-coding" aria-labelledby="disc-tab-coding" tabindex="0"><h3 data-i18n="disc.coding.title">Coding &amp; Robotics</h3><p data-i18n="disc.coding.body">Track project completions, skill levels per language or technology, challenge results, mentorship notes and portfolio entries.</p><a class="disc-panel-link" href="/coding-robotics-management-software/">Learn more about coding &amp; robotics club management &rarr;</a></div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 6: ROLES -->
-<section class="roles-section fade-section" id="roles-section">
-  <div class="container">
-    <div class="section-label" data-i18n="roles.label">FOR EVERYONE</div>
-    <h2 class="section-heading" data-i18n="roles.heading">Four roles. One platform. Nobody left behind.</h2>
-    <div class="roles-grid">
-
-      <div class="role-card">
-        <div class="role-icon role-icon--orange">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-        </div>
-        <h3 data-i18n="roles.admin.title">Management</h3>
-        <p class="role-intro" data-i18n="roles.admin.intro">You built this organization. Now run it without administrative chaos.</p>
-        <div class="role-tags">
-          <span class="role-tag" data-i18n="roles.admin.tag1">User management</span>
-          <span class="role-tag" data-i18n="roles.admin.tag2">Finance</span>
-          <span class="role-tag" data-i18n="roles.admin.tag3">Attendance</span>
-          <span class="role-tag" data-i18n="roles.admin.tag4">Reports</span>
-        </div>
-        <div class="role-result"><span data-i18n="roles.admin.result">You spend your time building the organization. Not chasing spreadsheets.</span></div>
-      </div>
-
-      <div class="role-card">
-        <div class="role-icon role-icon--indigo">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-        </div>
-        <h3 data-i18n="roles.teacher.title">Teachers &amp; Coaches</h3>
-        <p class="role-intro" data-i18n="roles.teacher.intro">Everything you need to run a class is on your phone.</p>
-        <div class="role-tags">
-          <span class="role-tag" data-i18n="roles.teacher.tag1">Attendance log</span>
-          <span class="role-tag" data-i18n="roles.teacher.tag2">Materials</span>
-          <span class="role-tag" data-i18n="roles.teacher.tag3">Substitutes</span>
-          <span class="role-tag" data-i18n="roles.teacher.tag4">Schedules</span>
-        </div>
-        <div class="role-result"><span data-i18n="roles.teacher.result">Less time on admin. More time with students.</span></div>
-      </div>
-
-      <div class="role-card">
-        <div class="role-icon role-icon--orange">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </div>
-        <h3 data-i18n="roles.parent.title">Parents</h3>
-        <p class="role-intro" data-i18n="roles.parent.intro">You trust us with your child. We make sure you're never left in the dark.</p>
-        <div class="role-tags">
-          <span class="role-tag" data-i18n="roles.parent.tag1">Track your children</span>
-          <span class="role-tag" data-i18n="roles.parent.tag2">Notifications</span>
-          <span class="role-tag" data-i18n="roles.parent.tag3">Materials</span>
-          <span class="role-tag" data-i18n="roles.parent.tag4">Attendance</span>
-        </div>
-        <div class="role-result"><span data-i18n="roles.parent.result">Complete visibility into your child's progress, without endless messages to the teacher.</span></div>
-      </div>
-
-      <div class="role-card">
-        <div class="role-icon role-icon--indigo">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-        </div>
-        <h3 data-i18n="roles.student.title">Students</h3>
-        <p class="role-intro" data-i18n="roles.student.intro">Your schedule, your progress, your organization - all in one place.</p>
-        <div class="role-tags">
-          <span class="role-tag" data-i18n="roles.student.tag1">Schedule</span>
-          <span class="role-tag" data-i18n="roles.student.tag2">Assignments</span>
-          <span class="role-tag" data-i18n="roles.student.tag3">Materials</span>
-          <span class="role-tag" data-i18n="roles.student.tag4">Tournaments</span>
-        </div>
-        <div class="role-result"><span data-i18n="roles.student.result">You know exactly where you stand. And you can see yourself getting better.</span></div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 7: PORTFOLIO -->
-<section class="portfolio-section fade-section">
-  <div class="container">
-    <div class="portfolio-inner">
-      <div class="portfolio-text">
-        <div class="section-label" data-i18n="portfolio.label">STUDENT DEVELOPMENT</div>
-        <h2 data-i18n="portfolio.heading">Every achievement deserves to be remembered.</h2>
-        <p class="section-sub" data-i18n="portfolio.sub">All Mighty Sync builds a development portfolio for every student across their entire journey - not just one season.</p>
-        <p data-i18n="portfolio.body1">All results, assessments, notes, competitions, photos and videos stay in one place and follow the student even when they change teachers or organizations.</p>
-        <p data-i18n="portfolio.body2">Parents track progress in real time, while AI analyzes the results and suggests concrete next steps for development.</p>
-        <ul class="feature-list">
-          <li data-i18n="portfolio.li1">Development portfolio across the entire journey</li>
-          <li data-i18n="portfolio.li2">Results and assessments with progress history</li>
-          <li data-i18n="portfolio.li3">Discipline-specific metrics and benchmarks</li>
-          <li data-i18n="portfolio.li4">Photos and videos</li>
-          <li data-i18n="portfolio.li5">Portfolio transfers between organizations</li>
-          <li data-i18n="portfolio.li6">AI recommendations for continued development</li>
-        </ul>
-      </div>
-      <div class="portfolio-cards">
-        <picture>
-          <source srcset="images/portfolio-screenshot-500.webp 480w, images/portfolio-screenshot-700.webp 750w, images/portfolio-screenshot.webp 1250w" sizes="(max-width: 900px) calc(100vw - 32px), 611px" type="image/webp" />
-          <img class="portfolio-screenshot" src="images/portfolio-screenshot.png" alt="All Mighty Sync student portfolio screens showing skill profile, coach insights and benchmark scale" width="1250" height="1083" loading="lazy" />
-        </picture>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 8: ECOSYSTEM -->
-<section class="ecosystem-section fade-section">
-  <div class="container">
-    <div class="section-label" data-i18n="ecosystem.label">ONE ECOSYSTEM</div>
-    <h2 class="section-heading" data-i18n="ecosystem.heading">One account. Every organization. Everything connected.</h2>
-    <p class="section-sub" data-i18n="ecosystem.sub">All Mighty Sync is not a tool you use inside one school. It is the platform you carry with you.</p>
-    <div class="eco-grid">
-      <div class="eco-card"><div class="eco-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h4 data-i18n="eco.s1.title">A parent with two children</h4><p data-i18n="eco.s1.body">One child in a football academy. Another in a dance school. Two organizations. One account. One notification center. Both portfolios. Both payments. Always together.</p></div>
-      <div class="eco-card"><div class="eco-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><h4 data-i18n="eco.s2.title">A teacher working in two places</h4><p data-i18n="eco.s2.body">Teaches drama on Tuesdays and a language school on Thursdays. Two organizations. One login. Their groups, schedules, and student lists for both - one device.</p></div>
-      <div class="eco-card"><div class="eco-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div><h4 data-i18n="eco.s3.title">A student who changes schools</h4><p data-i18n="eco.s3.body">Moves from one football club to another. Their benchmark history, assessments, and development portfolio transfer with them - because it belongs to them, not to the old club.</p></div>
-      <div class="eco-card"><div class="eco-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></div><h4 data-i18n="eco.s4.title">An organization with multiple disciplines</h4><p data-i18n="eco.s4.body">A private academy running football, dance, and music simultaneously. Each discipline has its own groups, portfolio structure, and terminology. All managed from one admin account.</p></div>
-    </div>
-    <p class="eco-closing" data-i18n="ecosystem.closing">Everyone sees exactly what they are allowed to see. Nothing more. Nothing crosses between organizations. But the experience is seamless - because you only ever need one account.</p>
-  </div>
-</section>
-
-<!-- SECTION 9: IDENTITY (dark) -->
-<section class="identity-section fade-section">
-  <div class="container">
-    <div class="section-label identity-label" data-i18n="identity.label">YOUR IDENTITY</div>
-    <h2 data-i18n="identity.heading">All Mighty Sync provides the technology. Your organization keeps its identity.</h2>
-    <div class="identity-body">
-      <p data-i18n="identity.body1">When your members open the app, they see your organization. Your name. Your structure. Your terminology. If you call your groups "squads" - the app says squads. If your evaluation categories have specific names - they appear exactly as you define them.</p>
-      <p data-i18n="identity.body2">Every organization on All Mighty Sync is completely distinct. Your disciplines, your schedules, your payment setup - all configured exactly for you. You are not adapting to a generic platform. The platform is adapting to you.</p>
-      <p class="identity-close" data-i18n="identity.close">We build and maintain the technology. You focus on building something great.</p>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 10: GETTING STARTED -->
-<section class="onboarding-section fade-section" id="get-started-section">
-  <div class="container">
-    <div class="section-label" data-i18n="onboarding.label">GETTING STARTED</div>
-    <h2 class="section-heading" data-i18n="onboarding.heading">From first call to fully operational - faster than you expect.</h2>
-    <p class="section-sub" data-i18n="onboarding.sub">No IT department required. Our team walks you through it once, and then you're running on your own.</p>
-    <div class="steps-grid">
-      <div class="step-card"><div class="step-num">01</div><h4 data-i18n="onboarding.s1.title">Meet with our team</h4><p data-i18n="onboarding.s1.body">We learn how your organization works, which disciplines you run, and what structure makes sense for you. We agree on the setup approach together.</p></div>
-      <div class="step-card"><div class="step-num">02</div><h4 data-i18n="onboarding.s2.title">We set up your organization</h4><p data-i18n="onboarding.s2.body">Your administrator receives access and guidance to configure groups, disciplines, terminology, schedules, and permissions. We are available throughout.</p></div>
-      <div class="step-card"><div class="step-num">03</div><h4 data-i18n="onboarding.s3.title">Invite your people</h4><p data-i18n="onboarding.s3.body">Invite teachers, students and parents all at once - with a single click. Everyone receives an email invitation and joins an organization that's already structured and ready. They open the app and everything is there.</p></div>
-      <div class="step-card"><div class="step-num">04</div><h4 data-i18n="onboarding.s4.title">Operate independently</h4><p data-i18n="onboarding.s4.body">Day-to-day, your organization runs through the platform. Our team remains available if you need us, but the admin controls everything.</p></div>
-    </div>
-    <div class="onboarding-cta"><a href="#contact-section" class="btn-primary" data-i18n="onboarding.cta" data-track="request_demo_click" data-track-source="onboarding">Request a Demo</a></div>
-  </div>
-</section>
-
-<!-- SECTION 11: COMPARISON -->
-<section class="comparison-section fade-section">
-  <div class="container">
-    <div class="section-label" data-i18n="comparison.label">WHY ALL MIGHTY SYNC</div>
-    <h2 class="section-heading" data-i18n="comparison.heading">Why All Mighty Sync is built differently</h2>
-    <p class="section-sub" data-i18n="comparison.sub">Everything you need to run your organization - finally in one place.</p>
-    <div class="why-grid">
-      <div class="role-card">
-        <h3 data-i18n="why.1.title">Not generic software - built for your sport or art</h3>
-        <ul class="role-list">
-          <li data-i18n="why.1.li1">Tailored to extracurricular organizations: sports clubs, dance &amp; music schools, academies</li>
-          <li data-i18n="why.1.li2">Adapts to your terminology - "Player," "Athlete," "Dancer," "Member" - you choose</li>
-          <li data-i18n="why.1.li3">Custom skill benchmarks and fitness testing that match your discipline</li>
-          <li data-i18n="why.1.li4">Long-term development portfolios, not just attendance sheets</li>
-        </ul>
-      </div>
-      <div class="role-card">
-        <h3 data-i18n="why.2.title">One account that actually works for everyone</h3>
-        <ul class="role-list">
-          <li data-i18n="why.2.li1">One person can be admin, teacher and parent across different organizations</li>
-          <li data-i18n="why.2.li2">See everything in one place, switch roles instantly</li>
-          <li data-i18n="why.2.li3">No separate portals or paid add-ons for parents</li>
-          <li data-i18n="why.2.li4">Full visibility for every role: management, teachers, parents, students</li>
-        </ul>
-      </div>
-      <div class="role-card">
-        <h3 data-i18n="why.3.title">Stop juggling five different tools</h3>
-        <ul class="role-list">
-          <li data-i18n="why.3.li1">Real-time push notifications replace WhatsApp groups and email chains</li>
-          <li data-i18n="why.3.li2">Automated substitute teacher requests - no more panic phone calls</li>
-          <li data-i18n="why.3.li3">Live dashboards and exportable reports instead of Excel sheets</li>
-          <li data-i18n="why.3.li4">Branded excuse letters in seconds, not handwritten every time</li>
-        </ul>
-      </div>
-      <div class="role-card">
-        <h3 data-i18n="why.4.title">Safety isn't an afterthought</h3>
-        <ul class="role-list">
-          <li data-i18n="why.4.li1">Encrypted, PIN-protected health &amp; safety records per student</li>
-          <li data-i18n="why.4.li2">Digital parent agreements and media/photo consent on file</li>
-          <li data-i18n="why.4.li3">Incident reports with scoped visibility - only those who need to know</li>
-          <li data-i18n="why.4.li4">Checklists for pre-class safety checks and equipment audits</li>
-        </ul>
-      </div>
-      <div class="role-card">
-        <h3 data-i18n="why.5.title">Grow from one class to a whole network</h3>
-        <ul class="role-list">
-          <li data-i18n="why.5.li1">Manage multiple schools, venues and tournaments as you grow</li>
-          <li data-i18n="why.5.li2">Student portfolios follow them across schools - no lost history</li>
-        </ul>
-        <a href="/for-networks/" style="font-size: 13px; font-weight: 600; color: var(--orange); margin-top: 2px;" data-i18n="why.5.link">See tools for networks &amp; franchises &rarr;</a>
-      </div>
-      <div class="role-card">
-        <h3 data-i18n="why.6.title">Feels like your organization, not generic software</h3>
-        <ul class="role-list">
-          <li data-i18n="why.6.li1">Your logo and colors throughout the app</li>
-          <li data-i18n="why.6.li2">Custom terminology per organization</li>
-          <li data-i18n="why.6.li3">Available in English, Bosnian, Croatian, Serbian and German - each user picks their own</li>
-          <li data-i18n="why.6.li4">Clean, professional interface that matches your brand</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 13: FAQ -->
-<section class="faq-section fade-section" id="faq-section">
-  <div class="container">
-    <div class="section-label" data-i18n="faq.label">FAQ</div>
-    <h2 class="section-heading" data-i18n="faq.heading">FAQ's</h2>
-    <div class="faq-cols">
-      <div class="faq-list">
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q1">How long does it take to get set up?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a1">Most organizations are fully operational within a few days of the initial meeting. The setup process is guided - we walk your admin through the configuration and you begin inviting members once the structure is in place.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q2">Do we need an IT department or technical expertise?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a2">No. Everything is configured by your admin through the app. No code, no servers, no technical setup required. If you can run a WhatsApp group, you can set up All Mighty Sync.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q3">How does the invitation process work?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a3">Your admin contacts us and we activate your organization. The admin then invites teachers, students and parents by email from the app. They receive a link, create an account, and join an organization that is already ready.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q4">Can parents follow multiple children in different organizations?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a4">Yes. A parent can have children in completely separate organizations and manage all of them from a single account and notification feed.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q5">Can a teacher work in multiple organizations?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a5">Yes. A teacher can belong to multiple organizations simultaneously. They switch between them within the same login.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q6">Can terminology be customised?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a6">Yes. Admins define what groups, disciplines, levels and evaluation categories are called inside their organization. The platform uses your language, not a generic one.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q7">What disciplines does the platform support?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a7">Football, basketball, dance, drama, music, gymnastics, martial arts, coding, robotics, language schools, art, and any custom discipline you define. The portfolio and assessment structure adapts per discipline.</p></div></div>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q8">What does a student portfolio contain?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a8">Benchmark results with dates and values, structured teacher assessments per skill category, competition results, training photos and videos, teacher notes, and achievement milestones. The structure is defined per discipline.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q9">Do parents see the full portfolio?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a9">Yes. Parents have real-time access to their child's full development portfolio, including benchmark progression, teacher notes and assessment history.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q10">What payment types are supported?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a10">Monthly membership fees with a proof-upload and admin review workflow, and one-time charges (competition fees, materials, events) targeted to individuals, groups or the whole organization.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q11">Is there a web version?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a11">Yes. All Mighty Sync is natively built for mobile devices (iOS and Android), but there's also a fully operational web version - identical to the mobile app in every feature.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q12">What languages does the app support?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a12">English, Bosnian, Croatian, Serbian, and German. The language can be set per user independently of the organization language.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q13">Can we export financial reports?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a13">Yes. Admins have access to a financial overview and payment history they can review and export.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span data-i18n="faq.q14">What happens if I need support after setup?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p data-i18n="faq.a14">Our team is available 24/7. For day-to-day operations your admin is fully independent, but we're reachable around the clock if something unexpected comes up.</p></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact fade-section" id="contact-section">
-  <div class="container">
+    <figure class="trio"><img data-img="hero-trio" data-alt="hero.alt" src="/home-media/en/hero-trio.webp" srcset="/home-media/en/hero-trio-640.webp 640w, /home-media/en/hero-trio.webp 1366w" sizes="(max-width:820px) 320px, 50vw" width="1366" height="1100" loading="lazy" alt="Three phones with the parent home, teacher home and dance portfolio screens"></figure>
+  </section>
+  <section class="contact" id="contact-section">
     <div>
-      <h2 data-i18n="contact.title">Do you have any questions?</h2>
-      <h3 data-i18n="contact.subtitle">Contact us!</h3>
-      <p class="lead" data-i18n="contact.lead">We are happy to hear from you. Send us a message and we will reply as soon as possible.</p>
-      <div class="contact-info">
-        <div><strong data-i18n="contact.emailLabel">Email:</strong> <span><a href="mailto:info@allmightysync.com" data-track="email_click">info@allmightysync.com</a></span></div>
-        <div><strong data-i18n="contact.phoneLabel">Phone:</strong> <span><a href="tel:+38761712776" data-track="phone_click">+387 61 71 27 76</a></span></div>
-        <div><strong data-i18n="contact.locationLabel">Location:</strong> <span data-i18n="contact.locationValue">Sarajevo, Bosnia and Herzegovina</span></div>
-      </div>
+      <h2 data-t="con.h">Book a demo</h2>
+      <p data-t="con.p">Write a few words about your organization and we will get back to you.</p>
+      <address>
+        <a href="mailto:info@allmightysync.com" data-track="email_click">info@allmightysync.com</a>
+        <a href="tel:+38761712776" data-track="phone_click">+387 61 71 27 76</a>
+        <span data-t="con.place">Sarajevo, Bosnia and Herzegovina</span>
+      </address>
     </div>
-    <form id="contactForm" class="contact-form" novalidate>
-      <div class="form-row">
-        <input type="text" name="ime" placeholder="First name" data-i18n-placeholder="form.firstName" required />
-        <input type="text" name="prezime" placeholder="Last name" data-i18n-placeholder="form.lastName" required />
-      </div>
-      <input type="email" name="email" placeholder="Email" data-i18n-placeholder="form.email" required />
-      <textarea name="poruka" placeholder="Your message..." data-i18n-placeholder="form.message" required></textarea>
+    <form id="contactForm">
+      <label><span data-t="form.first">First name</span><input type="text" name="ime" autocomplete="given-name" required></label>
+      <label><span data-t="form.last">Last name</span><input type="text" name="prezime" autocomplete="family-name" required></label>
+      <label class="wide"><span data-t="form.email">E-mail</span><input type="email" name="email" autocomplete="email" required></label>
+      <label class="wide"><span data-t="form.msg">Message</span><textarea name="poruka" rows="5" required></textarea></label>
       <div class="form-message" role="status" aria-live="polite"></div>
-      <button type="submit" class="submit-btn" data-i18n="form.submit">SEND</button>
+      <button type="submit" class="btn" data-t="form.send">SEND</button>
     </form>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <div class="about"><p class="brand"><img src="/images/logo.svg" alt="" width="40" height="40"><span>All Mighty Sync</span></p>
+      <p data-t="foot.line">Built in Sarajevo for schools and clubs.</p><p data-t="foot.access">Members join by invitation from their organization.</p>
+      <h2 data-t="foot.app">Get the app (for invited members)</h2>
+      <ul class="apps">
+        <li><a id="app-store" href="https://apps.apple.com/ba/app/all-mighty-sync/id6776313753"><img data-badge="app-store.svg" src="/home-media/en/app-store.svg" alt="App Store" width="144" height="48" loading="lazy"></a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.allmightysync.ams"><img data-badge="google-play.png" src="/home-media/en/google-play.png" alt="Google Play" width="162" height="48" loading="lazy"></a></li>
+      </ul>
+      <p><a href="https://app.allmightysync.com" data-t="foot.web">Open the web app</a></p>
+      <p><a href="/about/" data-t="foot.about">About</a></p><p><a href="/privacy-policy/" data-t="foot.privacy">Privacy Policy</a></p>
+    </div>
+    <nav data-aria="foot.ind" aria-label="Who we serve"><h2 data-t="foot.ind">Who we serve</h2>
+        <ul class="two">
+          <li><a href="/football-club-management-software/" data-t="sp.ind.football">Football Clubs &amp; Academies</a></li>
+          <li><a href="/dance-studio-management-software/" data-t="sp.ind.dance">Dance Studios</a></li>
+          <li><a href="/drama-school-management-software/" data-t="sp.ind.drama">Drama Schools</a></li>
+          <li><a href="/music-school-management-software/" data-t="sp.ind.music">Music Schools</a></li>
+          <li><a href="/martial-arts-club-management-software/" data-t="sp.ind.martial">Martial Arts Clubs</a></li>
+          <li><a href="/language-school-management-software/" data-t="sp.ind.language">Language Schools</a></li>
+          <li><a href="/art-school-management-software/" data-t="sp.ind.art">Art Schools</a></li>
+          <li><a href="/coding-robotics-management-software/" data-t="sp.ind.coding">Coding &amp; Robotics</a></li>
+          <li><a href="/basketball-club-management-software/" data-t="sp.ind.basketball">Basketball Clubs</a></li>
+          <li><a href="/volleyball-club-management-software/" data-t="sp.ind.volleyball">Volleyball Clubs</a></li>
+          <li><a href="/tennis-academy-management-software/" data-t="sp.ind.tennis">Tennis Academies</a></li>
+          <li><a href="/swimming-club-management-software/" data-t="sp.ind.swimming">Swimming Clubs</a></li>
+          <li><a href="/gymnastics-club-management-software/" data-t="sp.ind.gymnastics">Gymnastics Clubs</a></li>
+          <li><a href="/tutoring-center-management-software/" data-t="sp.ind.tutoring">Tutoring Centers</a></li>
+          <li><a href="/after-school-activity-management-software/" data-t="sp.ind.afterschool">After-School Programs</a></li>
+          <li><a href="/childrens-activity-center-management-software/" data-t="sp.ind.childrens">Children's Activity Centers</a></li>
+          <li><a href="/multi-sport-academy-management-software/" data-t="sp.ind.multisport">Multi-Sport Academies</a></li>
+        </ul></nav>
+    <nav data-aria="foot.plat" aria-label="Platform"><h2 data-t="foot.plat">Platform</h2>
+        <ul>
+          <li><a href="/student-portfolio/" data-t="sp.plat.portfolio">Student Portfolios</a></li>
+          <li><a href="/health-and-safety/" data-t="sp.plat.healthSafety">Health &amp; Safety</a></li>
+          <li><a href="/safety-and-compliance/" data-t="sp.plat.safetyCompliance">Safety &amp; Compliance</a></li>
+          <li><a href="/messaging-and-communication/" data-t="sp.plat.communication">Communication</a></li>
+          <li><a href="/payments-and-finance/" data-t="sp.plat.paymentsFinance">Payments &amp; Finance</a></li>
+          <li><a href="/for-networks/" data-t="sp.plat.forNetworks">For Networks &amp; Franchises</a></li>
+        </ul></nav>
   </div>
-</section>
-
-<!-- FINAL CTA (dark) -->
-<section class="final-cta fade-section">
-  <div class="container">
-    <h2 id="final-cta-heading" data-i18n="cta.heading">Spend more time developing people. Spend less time on paperwork.</h2>
-    <p id="final-cta-sub" data-i18n="cta.sub">Whether you lead a football academy, dance school, drama studio, music school or any other extracurricular organization - All Mighty Sync connects every part of your operation so you can focus on what actually matters.</p>
-    <div class="cta-btns">
-      <a id="final-cta-button" href="#contact-section" class="btn-primary btn-primary--cream" data-i18n="nav.contact" data-track="contact_click" data-track-source="final_cta">Contact</a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-cols">
-      <div class="footer-col footer-col--brand">
-        <div class="footer-brand-row">
-          <img src="images/logo.svg" alt="All Mighty Sync" class="footer-logo" width="375" height="375" loading="lazy" />
-          <span class="footer-brand-name">All Mighty Sync</span>
-        </div>
-        <p class="footer-tagline" data-i18n="footer.tagline">Built for extracurricular organizations. Built in Sarajevo.</p>
-      </div>
-      <div class="footer-col">
-        <div class="footer-col-title" data-i18n="footer.col.product">Product</div>
-        <ul class="footer-links">
-          <li><a href="#features-section" data-i18n="nav.features" data-track="feature_navigation_click" data-track-source="footer">Features</a></li>
-          <li><a href="#roles-section" data-i18n="nav.roles" data-track="audience_navigation_click" data-track-source="footer">Roles</a></li>
-          <li><a href="#get-started-section" data-i18n="nav.getStarted">Get Started</a></li>
-          <li><a href="#faq-section" data-i18n="footer.faq">FAQ</a></li>
-          <li><a href="/about/" data-i18n="footer.about">About</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <div class="footer-col-title" data-i18n="footer.col.contact">Contact</div>
-        <ul class="footer-links footer-links--plain">
-          <li>info@allmightysync.com</li>
-          <li>+387 61 71 27 76</li>
-          <li data-i18n="contact.locationValue">Sarajevo, Bosnia and Herzegovina</li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <div class="footer-col-title" data-i18n="footer.col.access">Access</div>
-        <p class="footer-access-note" data-i18n="footer.access.note">Available by invitation from your organization.</p>
-        <a href="#contact-section" class="footer-access-cta" data-i18n="access.cta" data-track="request_demo_click" data-track-source="footer">Request a Demo</a>
-      </div>
-    </div>
-    <div class="footer-industries">
-      <div class="footer-col-title" data-i18n="footer.col.industries">Industries We Serve</div>
-      <div class="footer-industries-list">
-        <a href="/football-club-management-software/" data-i18n="sp.ind.football">Football Clubs &amp; Academies</a>
-        <a href="/dance-studio-management-software/" data-i18n="sp.ind.dance">Dance Studios</a>
-        <a href="/drama-school-management-software/" data-i18n="sp.ind.drama">Drama Schools</a>
-        <a href="/music-school-management-software/" data-i18n="sp.ind.music">Music Schools</a>
-        <a href="/martial-arts-club-management-software/" data-i18n="sp.ind.martial">Martial Arts Clubs</a>
-        <a href="/language-school-management-software/" data-i18n="sp.ind.language">Language Schools</a>
-        <a href="/art-school-management-software/" data-i18n="sp.ind.art">Art Schools</a>
-        <a href="/coding-robotics-management-software/" data-i18n="sp.ind.coding">Coding &amp; Robotics</a>
-        <a href="/basketball-club-management-software/" data-i18n="sp.ind.basketball">Basketball Clubs</a>
-        <a href="/volleyball-club-management-software/" data-i18n="sp.ind.volleyball">Volleyball Clubs</a>
-        <a href="/tennis-academy-management-software/" data-i18n="sp.ind.tennis">Tennis Academies</a>
-        <a href="/swimming-club-management-software/" data-i18n="sp.ind.swimming">Swimming Clubs</a>
-        <a href="/gymnastics-club-management-software/" data-i18n="sp.ind.gymnastics">Gymnastics Clubs</a>
-        <a href="/tutoring-center-management-software/" data-i18n="sp.ind.tutoring">Tutoring Centers</a>
-        <a href="/after-school-activity-management-software/" data-i18n="sp.ind.afterschool">After-School Programs</a>
-        <a href="/childrens-activity-center-management-software/" data-i18n="sp.ind.childrens">Children's Activity Centers</a>
-        <a href="/multi-sport-academy-management-software/" data-i18n="sp.ind.multisport">Multi-Sport Academies</a>
-      </div>
-    </div>
-    <div class="footer-industries">
-      <div class="footer-col-title" data-i18n="footer.col.platform">Platform</div>
-      <div class="footer-industries-list">
-        <a href="/student-portfolio/" data-i18n="sp.plat.portfolio">Student Portfolios</a>
-        <a href="/health-and-safety/" data-i18n="sp.plat.healthSafety">Health &amp; Safety</a>
-        <a href="/safety-and-compliance/" data-i18n="sp.plat.safetyCompliance">Safety &amp; Compliance</a>
-        <a href="/messaging-and-communication/" data-i18n="sp.plat.communication">Communication</a>
-        <a href="/payments-and-finance/" data-i18n="sp.plat.paymentsFinance">Payments &amp; Finance</a>
-        <a href="/for-networks/" data-i18n="sp.plat.forNetworks">For Networks &amp; Franchises</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="footer-partners">
-        <span class="partners-label" data-i18n="footer.supportedBy">Supported by</span>
-        <a href="https://f787.ba/" target="_blank" rel="noopener noreferrer">
-          <div class="partner-logo-dark" id="foundation-787-logo">
-            <img src="images/foundation-787-logo.svg" alt="Foundation 787" width="142" height="142" loading="lazy" />
-          </div>
-        </a>
-        <a href="https://www.corebridge.ba/" target="_blank" rel="noopener noreferrer">
-          <div class="partner-logo-dark" id="corebridge-logo">
-            <img src="images/corebridge-logo.svg" alt="Core Bridge" width="651" height="400" loading="lazy" />
-          </div>
-        </a>
-        <!-- INCONVENIENCE STORE - hidden until ready -->
-        <!--
-        <div class="partner-logo-dark" id="inconvenience-store-logo">
-          <img src="images/inconvenience-store-logo-white.png" alt="Inconvenience Store" />
-        </div>
-        -->
-      </div>
-      <div class="footer-bottom-right">
-        <span class="copyright" data-i18n="footer.copyright">© 2026 All Mighty Sync. All rights reserved.</span>
-        <a href="/privacy-policy/" style="font-size: 13px; color: #3D3D3D;" data-i18n="footer.privacyPolicy">Privacy Policy</a>
-        <div class="lang-switcher notranslate" translate="no" role="group" aria-label="Language">
-          <button type="button" class="lang-btn" data-lang="bs">BH</button>
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
-          <button type="button" class="lang-btn" data-lang="de">DE</button>
-        </div>
-      </div>
-    </div>
+  <div class="base">
+    <span data-t="foot.copy">© 2026 All Mighty Sync. All rights reserved.</span>
+    <span class="partners"><span data-t="foot.by">Supported by</span>
+      <a href="https://f787.ba/" target="_blank" rel="noopener noreferrer"><img src="/images/foundation-787-logo.svg" alt="Foundation 787" width="56" height="56" loading="lazy"></a>
+      <a href="https://www.corebridge.ba/" target="_blank" rel="noopener noreferrer"><img src="/images/corebridge-logo.svg" alt="Core Bridge" width="72" height="44" loading="lazy"></a></span>
   </div>
 </footer>
-
-<!-- COOKIE CONSENT BANNER -->
-<div id="consent-banner" class="consent-banner" hidden>
-  <div class="consent-banner-text" data-i18n-html="sp.consent.html">
-    We use analytics cookies to understand how visitors use this site. See our <a href="/privacy-policy/">Privacy Policy</a>.
-  </div>
-  <div class="consent-banner-actions">
-    <button type="button" id="consent-reject" class="consent-btn consent-btn--reject" data-i18n="sp.consent.reject">Reject</button>
-    <button type="button" id="consent-accept" class="consent-btn consent-btn--accept" data-i18n="sp.consent.accept">Accept</button>
-  </div>
+<div id="consent-banner" class="consent" hidden>
+  <p><span data-t="ck.p">We use analytics cookies to understand how visitors use this site.</span> <a href="/privacy-policy/" data-t="foot.privacy">Privacy Policy</a></p>
+  <div><button type="button" id="consent-reject" data-t="ck.no">Reject</button><button type="button" id="consent-accept" data-t="ck.yes">Accept</button></div>
 </div>
-
-<script src="js/i18n.min.js?v=28" defer></script>
-<script src="js/industry.min.js?v=1" defer></script>
-<script src="js/consent.min.js?v=1" defer></script>
-<script src="js/script.min.js?v=18" defer></script>
 </body>
 </html>

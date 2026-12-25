@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<!-- Source of the homepage. Text comes from src/copy.js: English is written into this file at build time.
+     Build and publish to the repo root: npm run release (see README.md) -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' https://www.googletagmanager.com;
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+    font-src 'self' https://fonts.gstatic.com;
+    img-src 'self' data:;
+    connect-src 'self' https://api.web3forms.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.google.com;
+  ">
+
+  <!-- Google Consent Mode defaults - placed first, before any stylesheet,
+       so this doesn't get stuck in the "wait for CSS" queue a script
+       placed after a blocking stylesheet is forced into. -->
+  <script src="/js/ga-config.min.js?v=1" defer></script>
+
+  <!-- Primary SEO -->
+  <title>Club Management Software for Sports, Arts and Education | All Mighty Sync</title>
+  <meta name="description" content="Manage attendance, scheduling, memberships, payments, parent communication and student progress in one platform built for sports clubs, academies and activity schools." />
+  <link rel="canonical" href="https://allmightysync.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="All Mighty Sync" />
+  <meta property="og:url" content="https://allmightysync.com/" />
+  <meta property="og:title" content="Club Management Software for Sports, Arts and Education" />
+  <meta property="og:description" content="Manage attendance, scheduling, memberships, payments, parent communication and student progress in one platform built for sports clubs, academies and activity schools." />
+  <meta property="og:image" content="https://allmightysync.com/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="All Mighty Sync - club management software showing QR attendance, organisation overview, group management and reporting screens" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Club Management Software for Sports, Arts and Education" />
+  <meta name="twitter:description" content="Manage attendance, scheduling, memberships, payments, parent communication and student progress in one platform built for sports clubs, academies and activity schools." />
+  <meta name="twitter:image" content="https://allmightysync.com/images/og-image.png" />
+
+  <meta name="theme-color" content="#FEFBF0" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/images/icon-512.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="stylesheet" href="/src/all.css">
+  <script src="/home-media/early.js"></script>
+  <script type="module" src="/src/main.js"></script>
+  <script src="/js/consent.min.js?v=1" defer></script>
+  <script src="/js/script.min.js?v=18" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://allmightysync.com/#organization",
+        "name": "All Mighty Sync",
+        "url": "https://allmightysync.com/",
+        "logo": "https://allmightysync.com/images/icon-512.png",
+        "email": "info@allmightysync.com",
+        "description": "All Mighty Sync builds club management software for sports clubs, academies, studios and schools - covering attendance, scheduling, payments, communication and student progress tracking."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://allmightysync.com/#website",
+        "name": "All Mighty Sync",
+        "url": "https://allmightysync.com/",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://allmightysync.com/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "All Mighty Sync",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "iOS, Android, Web",
+        "description": "Club management software for sports clubs, academies, studios and schools. Manage attendance, QR check-in, scheduling, groups, payments, communication and student progress in one platform.",
+        "url": "https://allmightysync.com/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#home" data-t="skip"></a>
+<header class="nav">
+  <a class="brand" href="#home"><img src="/images/logo.svg" alt="" width="40" height="40"><span>All Mighty Sync</span></a>
+  <nav class="links">
+    <a href="#features-section" data-t="nav.day" data-track="feature_navigation_click" data-track-source="nav"></a>
+    <a href="#roles-section" data-t="nav.roles" data-track="audience_navigation_click" data-track-source="nav"></a>
+    <a href="#get-started-section" data-t="nav.start"></a>
+    <a href="#contact-section" data-t="nav.contact" data-track="contact_click" data-track-source="nav"></a>
+  </nav>
+  <div class="langs notranslate" translate="no" role="group" aria-label="Language">
+    <button type="button" class="lang-btn" data-lang="bs">BH</button><button type="button" class="lang-btn" data-lang="en">EN</button><button type="button" class="lang-btn" data-lang="de">DE</button>
+  </div>
+</header>
+<main>
+  <div class="stage" aria-hidden="true"><canvas id="scene"></canvas></div>
+  <section class="beat hero" id="home">
+    <div class="text">
+      <h1 data-t="hero.h"></h1>
+      <p data-t="hero.p"></p>
+      <p class="actions"><a class="btn" href="#contact-section" data-t="cta" data-track="request_demo_click" data-track-source="hero"></a></p>
+    </div>
+    <figure class="trio"><img data-img="hero-trio" data-alt="hero.alt" src="/home-media/en/hero-trio.webp" srcset="/home-media/en/hero-trio-640.webp 640w, /home-media/en/hero-trio.webp 1366w" sizes="(max-width:820px) 320px, 50vw" width="1366" height="1100" fetchpriority="high" alt=""></figure>
+  </section>
+  <section class="beat long" id="problem">
+    <div class="text">
+      <p class="label" data-t="pro.l"></p>
+      <h2 data-t="pro.h"></h2>
+      <p data-t="pro.p"></p>
+    </div>
+    <figure class="phone"><img data-img="teacher-home" data-alt="pro.alt" src="/home-media/en/teacher-home.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat " id="features-section">
+    <div class="text">
+      <p class="label" data-t="att.l"></p>
+      <h2 data-t="att.h"></h2>
+      <p data-t="att.p"></p>
+    </div>
+    <figure class="phone"><img data-img="attendance-class" data-alt="att.alt" src="/home-media/en/attendance-class.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat " id="schedule">
+    <div class="text">
+      <p class="label" data-t="sch.l"></p>
+      <h2 data-t="sch.h"></h2>
+      <p data-t="sch.p"></p>
+    </div>
+    <figure class="phone"><img data-img="schedule-calendar" data-alt="sch.alt" src="/home-media/en/schedule-calendar.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat long" id="progress">
+    <div class="text">
+      <p class="label" data-t="por.l"></p>
+      <h2 data-t="por.h"></h2>
+      <p data-t="por.p"></p>
+    </div>
+    <figure class="phone"><img data-img="portfolio-dance" data-alt="por.alt" src="/home-media/en/portfolio-dance.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat " id="payments">
+    <div class="text">
+      <p class="label" data-t="pay.l"></p>
+      <h2 data-t="pay.h"></h2>
+      <p data-t="pay.p"></p>
+    </div>
+    <figure class="phone"><img data-img="payments-parent" data-alt="pay.alt" src="/home-media/en/payments-parent.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat " id="messages">
+    <div class="text">
+      <p class="label" data-t="msg.l"></p>
+      <h2 data-t="msg.h"></h2>
+      <p data-t="msg.p"></p>
+    </div>
+    <figure class="phone"><img data-img="messages-inbox" data-alt="msg.alt" src="/home-media/en/messages-inbox.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat role" id="roles-section">
+    <div class="text">
+      <p class="label" data-t="own.l"></p>
+      <h2 data-t="own.h"></h2>
+      <p data-t="own.p"></p>
+    </div>
+    <figure class="phone"><img data-img="terminology" data-alt="own.alt" src="/home-media/en/terminology.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat role" id="role-teacher">
+    <div class="text">
+      <p class="label" data-t="tea.l"></p>
+      <h2 data-t="tea.h"></h2>
+      <p data-t="tea.p"></p>
+    </div>
+    <figure class="phone"><img data-img="teacher-classes" data-alt="tea.alt" src="/home-media/en/teacher-classes.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat role" id="role-student">
+    <div class="text">
+      <p class="label" data-t="stu.l"></p>
+      <h2 data-t="stu.h"></h2>
+      <p data-t="stu.p"></p>
+    </div>
+    <figure class="phone"><img data-img="student-home" data-alt="stu.alt" src="/home-media/en/student-home.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat role" id="role-parent">
+    <div class="text">
+      <p class="label" data-t="par.l"></p>
+      <h2 data-t="par.h"></h2>
+      <p data-t="par.p"></p>
+    </div>
+    <figure class="phone"><img data-img="attendance-parent" data-alt="par.alt" src="/home-media/en/attendance-parent.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat disciplines" id="disciplines">
+    <div class="text">
+      <p class="label" data-t="dis.l"></p>
+      <h2 data-t="dis.h"></h2>
+      <p data-t="dis.p"></p>
+      <ul class="disc" id="disc">
+        <li data-d="dance" data-p="/dance-studio-management-software/"><a href="/dance-studio-management-software/" data-t="d.dance"></a></li>
+        <li data-d="football" data-p="/football-club-management-software/"><a href="/football-club-management-software/" data-t="d.football"></a></li>
+        <li data-d="basketball" data-p="/basketball-club-management-software/"><a href="/basketball-club-management-software/" data-t="d.basketball"></a></li>
+        <li data-d="volleyball" data-p="/volleyball-club-management-software/"><a href="/volleyball-club-management-software/" data-t="d.volleyball"></a></li>
+        <li data-d="acting" data-p="/drama-school-management-software/"><a href="/drama-school-management-software/" data-t="d.acting"></a></li>
+        <li data-d="music" data-p="/music-school-management-software/"><a href="/music-school-management-software/" data-t="d.music"></a></li>
+        <li data-d="martial" data-p="/martial-arts-club-management-software/"><a href="/martial-arts-club-management-software/" data-t="d.martial"></a></li>
+        <li data-d="swimming" data-p="/swimming-club-management-software/"><a href="/swimming-club-management-software/" data-t="d.swimming"></a></li>
+        <li data-d="athletics"><span data-t="d.athletics"></span></li>
+        <li data-d="handball"><span data-t="d.handball"></span></li>
+        <li data-d="futsal"><span data-t="d.futsal"></span></li>
+        <li data-d="breaking"><span data-t="d.breaking"></span></li>
+        <li data-d="fitness"><span data-t="d.fitness"></span></li>
+        <li data-d="drawing" data-p="/art-school-management-software/"><a href="/art-school-management-software/" data-t="d.drawing"></a></li>
+        <li data-d="programming" data-p="/coding-robotics-management-software/"><a href="/coding-robotics-management-software/" data-t="d.programming"></a></li>
+        <li data-d="other" data-p="/tennis-academy-management-software/"><a href="/tennis-academy-management-software/" data-t="d.other"></a></li>
+      </ul>
+      <div class="disc-info" id="disc-info" aria-live="polite"></div>
+    </div>
+    <figure class="phone"><img data-img="formation-editor" data-alt="dis.alt" src="/home-media/en/formation-editor.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat " id="one-account">
+    <div class="text">
+      <p class="label" data-t="one.l"></p>
+      <h2 data-t="one.h"></h2>
+      <p data-t="one.p"></p>
+    </div>
+    <figure class="phone"><img data-img="parent-home" data-alt="one.alt" src="/home-media/en/parent-home.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <section class="beat " id="your-brand">
+    <div class="text">
+      <p class="label" data-t="brand.l"></p>
+      <h2 data-t="brand.h"></h2>
+      <p data-t="brand.p"></p>
+      <div class="swatches" id="swatches" role="group" data-aria="brand.pick"></div>
+    </div>
+    <figure class="phone"><img data-img="branding" data-alt="brand.alt" src="/home-media/en/branding.webp" width="1206" height="2622" loading="lazy" alt=""></figure>
+  </section>
+  <div class="plain" id="plain">
+    <section id="get-started-section">
+      <h2 data-t="set.h"></h2>
+      <ol class="steps">
+        <li><h3 data-t="set.1h"></h3><p data-t="set.1p"></p></li>
+        <li><h3 data-t="set.2h"></h3><p data-t="set.2p"></p></li>
+        <li><h3 data-t="set.3h"></h3><p data-t="set.3p"></p></li>
+      </ol>
+    </section>
+    <section id="compare">
+      <h2 data-t="cmp.h"></h2>
+      <table>
+        <thead><tr><td></td><th scope="col" data-t="cmp.old"></th><th scope="col" data-t="cmp.new"></th></tr></thead>
+        <tbody>
+        <tr><th scope="row" data-t="cmp.1a"></th><td data-t="cmp.1b"></td><td data-t="cmp.1c"></td></tr>
+        <tr><th scope="row" data-t="cmp.2a"></th><td data-t="cmp.2b"></td><td data-t="cmp.2c"></td></tr>
+        <tr><th scope="row" data-t="cmp.3a"></th><td data-t="cmp.3b"></td><td data-t="cmp.3c"></td></tr>
+        <tr><th scope="row" data-t="cmp.4a"></th><td data-t="cmp.4b"></td><td data-t="cmp.4c"></td></tr>
+        <tr><th scope="row" data-t="cmp.5a"></th><td data-t="cmp.5b"></td><td data-t="cmp.5c"></td></tr>
+        <tr><th scope="row" data-t="cmp.6a"></th><td data-t="cmp.6b"></td><td data-t="cmp.6c"></td></tr>
+        </tbody>
+      </table>
+      <p class="more"><a href="/for-networks/" data-t="cmp.net"></a></p>
+    </section>
+    <section id="faq-section">
+      <h2 data-t="faq.h"></h2>
+      <div class="faq">
+      <details><summary data-t="faq.q1"></summary><p data-t="faq.a1"></p></details>
+      <details><summary data-t="faq.q2"></summary><p data-t="faq.a2"></p></details>
+      <details><summary data-t="faq.q3"></summary><p data-t="faq.a3"></p></details>
+      <details><summary data-t="faq.q4"></summary><p data-t="faq.a4"></p></details>
+      <details><summary data-t="faq.q5"></summary><p data-t="faq.a5"></p></details>
+      <details><summary data-t="faq.q6"></summary><p data-t="faq.a6"></p></details>
+      <details><summary data-t="faq.q7"></summary><p data-t="faq.a7"></p></details>
+      <details><summary data-t="faq.q8"></summary><p data-t="faq.a8"></p></details>
+      <details><summary data-t="faq.q9"></summary><p data-t="faq.a9"></p></details>
+      </div>
+    </section>
+  </div>
+  <section class="beat closing" id="closing">
+    <div class="text">
+      <h2 data-t="end.h"></h2>
+      <p data-t="end.p"></p>
+      <p class="actions"><a class="btn" href="#contact-section" data-t="cta" data-track="request_demo_click" data-track-source="final_cta"></a></p>
+    </div>
+    <figure class="trio"><img data-img="hero-trio" data-alt="hero.alt" src="/home-media/en/hero-trio.webp" srcset="/home-media/en/hero-trio-640.webp 640w, /home-media/en/hero-trio.webp 1366w" sizes="(max-width:820px) 320px, 50vw" width="1366" height="1100" loading="lazy" alt=""></figure>
+  </section>
+  <section class="contact" id="contact-section">
+    <div>
+      <h2 data-t="con.h"></h2>
+      <p data-t="con.p"></p>
+      <address>
+        <a href="mailto:info@allmightysync.com" data-track="email_click">info@allmightysync.com</a>
+        <a href="tel:+38761712776" data-track="phone_click">+387 61 71 27 76</a>
+        <span data-t="con.place"></span>
+      </address>
+    </div>
+    <form id="contactForm">
+      <label><span data-t="form.first"></span><input type="text" name="ime" autocomplete="given-name" required></label>
+      <label><span data-t="form.last"></span><input type="text" name="prezime" autocomplete="family-name" required></label>
+      <label class="wide"><span data-t="form.email"></span><input type="email" name="email" autocomplete="email" required></label>
+      <label class="wide"><span data-t="form.msg"></span><textarea name="poruka" rows="5" required></textarea></label>
+      <div class="form-message" role="status" aria-live="polite"></div>
+      <button type="submit" class="btn" data-t="form.send"></button>
+    </form>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <div class="about"><p class="brand"><img src="/images/logo.svg" alt="" width="40" height="40"><span>All Mighty Sync</span></p>
+      <p data-t="foot.line"></p><p data-t="foot.access"></p>
+      <h2 data-t="foot.app"></h2>
+      <ul class="apps">
+        <li><a id="app-store" href="https://apps.apple.com/ba/app/all-mighty-sync/id6776313753"><img data-badge="app-store.svg" src="/home-media/en/app-store.svg" alt="App Store" width="144" height="48" loading="lazy"></a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.allmightysync.ams"><img data-badge="google-play.png" src="/home-media/en/google-play.png" alt="Google Play" width="162" height="48" loading="lazy"></a></li>
+      </ul>
+      <p><a href="https://app.allmightysync.com" data-t="foot.web"></a></p>
+      <p><a href="/about/" data-t="foot.about"></a></p><p><a href="/privacy-policy/" data-t="foot.privacy"></a></p>
+    </div>
+    <nav data-aria="foot.ind"><h2 data-t="foot.ind"></h2>
+        <ul class="two">
+          <li><a href="/football-club-management-software/" data-t="sp.ind.football"></a></li>
+          <li><a href="/dance-studio-management-software/" data-t="sp.ind.dance"></a></li>
+          <li><a href="/drama-school-management-software/" data-t="sp.ind.drama"></a></li>
+          <li><a href="/music-school-management-software/" data-t="sp.ind.music"></a></li>
+          <li><a href="/martial-arts-club-management-software/" data-t="sp.ind.martial"></a></li>
+          <li><a href="/language-school-management-software/" data-t="sp.ind.language"></a></li>
+          <li><a href="/art-school-management-software/" data-t="sp.ind.art"></a></li>
+          <li><a href="/coding-robotics-management-software/" data-t="sp.ind.coding"></a></li>
+          <li><a href="/basketball-club-management-software/" data-t="sp.ind.basketball"></a></li>
+          <li><a href="/volleyball-club-management-software/" data-t="sp.ind.volleyball"></a></li>
+          <li><a href="/tennis-academy-management-software/" data-t="sp.ind.tennis"></a></li>
+          <li><a href="/swimming-club-management-software/" data-t="sp.ind.swimming"></a></li>
+          <li><a href="/gymnastics-club-management-software/" data-t="sp.ind.gymnastics"></a></li>
+          <li><a href="/tutoring-center-management-software/" data-t="sp.ind.tutoring"></a></li>
+          <li><a href="/after-school-activity-management-software/" data-t="sp.ind.afterschool"></a></li>
+          <li><a href="/childrens-activity-center-management-software/" data-t="sp.ind.childrens"></a></li>
+          <li><a href="/multi-sport-academy-management-software/" data-t="sp.ind.multisport"></a></li>
+        </ul></nav>
+    <nav data-aria="foot.plat"><h2 data-t="foot.plat"></h2>
+        <ul>
+          <li><a href="/student-portfolio/" data-t="sp.plat.portfolio"></a></li>
+          <li><a href="/health-and-safety/" data-t="sp.plat.healthSafety"></a></li>
+          <li><a href="/safety-and-compliance/" data-t="sp.plat.safetyCompliance"></a></li>
+          <li><a href="/messaging-and-communication/" data-t="sp.plat.communication"></a></li>
+          <li><a href="/payments-and-finance/" data-t="sp.plat.paymentsFinance"></a></li>
+          <li><a href="/for-networks/" data-t="sp.plat.forNetworks"></a></li>
+        </ul></nav>
+  </div>
+  <div class="base">
+    <span data-t="foot.copy"></span>
+    <span class="partners"><span data-t="foot.by"></span>
+      <a href="https://f787.ba/" target="_blank" rel="noopener noreferrer"><img src="/images/foundation-787-logo.svg" alt="Foundation 787" width="56" height="56" loading="lazy"></a>
+      <a href="https://www.corebridge.ba/" target="_blank" rel="noopener noreferrer"><img src="/images/corebridge-logo.svg" alt="Core Bridge" width="72" height="44" loading="lazy"></a></span>
+  </div>
+</footer>
+<div id="consent-banner" class="consent" hidden>
+  <p><span data-t="ck.p"></span> <a href="/privacy-policy/" data-t="foot.privacy"></a></p>
+  <div><button type="button" id="consent-reject" data-t="ck.no"></button><button type="button" id="consent-accept" data-t="ck.yes"></button></div>
+</div>
+</body>
+</html>
