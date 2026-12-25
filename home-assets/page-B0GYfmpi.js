@@ -1,1 +1,0 @@
-import{n,t}from"./lang-BWFSURk2.js";var{copy:e,beats:r}=JSON.parse(document.getElementById(`page-data`).textContent),i,a;t(e,window.AMS_HOME.lang,n=>{a=n,i?.setLang(n)}),r.length&&n(()=>a,n=>{i=n},r);

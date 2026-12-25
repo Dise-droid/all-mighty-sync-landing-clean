@@ -151,7 +151,7 @@ export function buildProps() {
   add("schools", house(orange, 1.9, -0.6, 1.35), house(indigo, 1.25, 1.25, 0.85), house(mat("#4CAF82"), 2.2, 1.45, 0.85), house(mat("#7B7BD6"), 3.05, 0.9, 0.85));
 
   const card = (w, h, map) => { const e = cream, f = new THREE.MeshStandardMaterial({ map, roughness: 0.9 }); return mesh(new THREE.BoxGeometry(w, h, 0.035), [e, e, e, e, f, f]); };
-  const place = [[-2.7, 1.3, 1.3], [-1.9, 2.6, 0.9], [2.1, 3.4, 0.6], [2.9, 1.5, 1.2], [1.7, 0.9, 2], [-1.7, 0.6, 2], [-2.6, 2.4, -1], [2.7, 2.5, -0.7], [1.75, 2.2, 1.2], [-1.6, 3.7, -0.4], [3.2, 0.45, 0.2], [-3, 0.4, 0.2], [0.2, 0.45, 2.2], [3.1, 3.6, -0.2]];
+  const place = [[-2.7, 1.3, 1.3], [-1.9, 2.6, 0.9], [2.1, 3.4, 0.6], [2.9, 1.5, 1.2], [1.7, 0.9, 2], [-1.7, 0.6, 2], [-3, 2.75, 0.3], [2.7, 2.5, -0.7], [1.75, 2.2, 1.2], [-2.55, 3.85, 0.3], [3.2, 0.45, 0.2], [-3, 0.4, 0.2], [0.2, 0.45, 2.2], [3.1, 3.6, -0.2]];
   X.clutter = place.map((p, i) => { const o = i % 3 === 0 ? bubble(["#4CAF82", "#fffaf0", "#7B7BD6", "#E88E24", "#4CAF82"][i / 3]) : i % 3 === 1 ? card(0.95, 0.66, table) : card(0.6, 0.81, paper); o.userData = { p: new THREE.Vector3(...p), r: [Math.sin(i * 9) * 0.35, Math.sin(i * 5) * 0.5, Math.sin(i * 7) * 0.3], d: (i * 5) % 14 / 14 }; return o; });
   add("clutter", X.clutter);
   return { P, X };

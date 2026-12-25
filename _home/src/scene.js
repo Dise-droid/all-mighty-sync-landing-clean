@@ -320,6 +320,7 @@ export async function createScene(canvas, sections, plain, lang0, beats = HOME) 
         const u = o.userData, g = ease(clamp((h - u.d * 0.6) / 0.45, 0, 1));
         o.position.lerpVectors(u.p, inPhone, g);
         o.position.x += Math.sin(g * 2.4) * (1 - g) * 0.6; o.position.y += Math.sin(time * 0.9 + u.d * 20) * 0.05 * (1 - g);
+        o.position.z += Math.sin(Math.PI * g) * 1.1; // in an arc, so nothing cuts through the side of the phone
         o.rotation.set(u.r[0] + g * 2, u.r[1] + g * 3, u.r[2]); o.scale.setScalar(Math.max(0.001, 1 - g)); o.visible = g < 0.99;
       }
     }
