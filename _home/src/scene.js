@@ -14,37 +14,39 @@ import { buildProps, mat, mesh, DISCIPLINES, STEPS, stepX, stepZ } from "./props
 gsap.registerPlugin(ScrollTrigger);
 
 // Order must match the .beat sections in index.html.
-// yaw/pitch/dist: camera orbit. look: its target. turn: phone yaw. px/pz: phone position. props: what stands on the floor.
-const STAGE = { floor: "stage", props: ["curtain", "cast"], pitch: 0.2, dist: 14.8, look: [0.1, 1.85, 0], px: -0.5 };
+// The camera distance is not listed: frame() backs off until the whole floor and phone fit the free space.
+// yaw/pitch: camera orbit. look: its target. turn: phone yaw. px/pz: phone position. props: what stands on the floor.
+const STAGE = { floor: "stage", props: ["curtain", "cast"], pitch: 0.2, look: [0.1, 1.85, 0], px: -0.8 };
 const BEATS = [
   // Lana's next class is Contemporary Teens, Adem's is Football U12: half studio, half pitch
-  { screen: "parent-home", floor: "split", yaw: -0.42, pitch: 0.3, dist: 16.5, look: [0, 1.75, 0], turn: -0.3, props: ["mirrorL", "barre", "goalR", "ball", "flame"] },
+  { screen: "parent-home", floor: "split", yaw: -0.42, pitch: 0.3, look: [0, 1.75, 0], turn: -0.3, px: 0, props: ["mirrorL", "barre", "goalR", "ball", "flame"] },
   // the mess flies in, and today's class in Studio A is what remains
-  { screen: "teacher-home", floor: "studio", yaw: 0.02, pitch: 0.16, dist: 15.2, look: [0.1, 1.95, 0], turn: -0.1, props: ["mirrorL", "mirrorR", "clutter"] },
+  { screen: "teacher-home", floor: "studio", yaw: 0.02, pitch: 0.16, look: [0.1, 1.95, 0], turn: -0.1, props: ["mirrorL", "mirrorR", "clutter"] },
   // Contemporary Teens: 7 students, 6 present (green), 1 late (orange)
-  { screen: "attendance-class", floor: "studio", yaw: 0.3, pitch: 0.24, dist: 13.9, look: [0.3, 1.9, 0], turn: 0.16, props: ["mirrorL", "mirrorR", "barre", "klass"] },
+  { screen: "attendance-class", floor: "studio", yaw: 0.3, pitch: 0.24, look: [0.3, 1.9, 0], turn: 0.16, props: ["mirrorL", "mirrorR", "barre", "klass"] },
   // the month on the phone, laid out on the floor, with a marker on every day that has a class
-  { screen: "schedule-calendar", floor: "calendar", yaw: 0.06, pitch: 0.55, dist: 17.4, look: [-0.25, 1.75, 0], turn: 0.1, px: -2.2, pz: -0.9, props: ["days"] },
+  { screen: "schedule-calendar", floor: "calendar", yaw: 0.06, pitch: 0.55, look: [-0.25, 1.75, 0], turn: 0.1, px: -1.5, pz: -0.9, props: ["days"] },
   // one student's results over the season: one marker, rising steps
-  { screen: "portfolio-dance", video: "portfolio-dance", floor: "studio", yaw: 0.08, pitch: 0.2, dist: 13.9, look: [0.25, 1.9, 0], turn: -0.16, props: ["mirrorL", "mirrorR", "steps"] },
+  { screen: "portfolio-dance", video: "portfolio-dance", floor: "studio", yaw: 0.08, pitch: 0.2, look: [0.25, 1.9, 0], turn: -0.16, props: ["mirrorL", "mirrorR", "steps"] },
   // one amount for two children: Lana (dance) and Adem (football)
-  { screen: "payments-parent", floor: "split", yaw: 0.02, pitch: 0.4, dist: 15, look: [0.1, 1.7, 0], turn: -0.06, props: ["mirrorL", "goalR", "siblings"] },
+  { screen: "payments-parent", floor: "split", yaw: 0.02, pitch: 0.4, look: [0.1, 1.7, 0], turn: -0.06, px: 0, props: ["mirrorL", "goalR", "siblings"] },
   // "Adem: Saturday training", from the coach
-  { screen: "messages-inbox", floor: "pitch", yaw: 0.4, pitch: 0.36, dist: 14.8, look: [0.2, 1.8, 0], turn: 0.24, props: ["goalL", "goalR", "ball", "training"] },
+  { screen: "messages-inbox", floor: "pitch", yaw: 0.4, pitch: 0.36, look: [0.2, 1.8, 0], turn: 0.24, props: ["goalL", "goalR", "ball", "training"] },
   // the four roles are the cast on one stage; the spotlight moves to whoever is speaking
   { ...STAGE, screen: "terminology", yaw: 0.2, turn: 0.1, role: 0 },
   { ...STAGE, screen: "teacher-classes", yaw: 0.1, turn: 0.02, role: 1 },
   { ...STAGE, screen: "student-home", yaw: 0.24, turn: 0.14, role: 2 },
   { ...STAGE, screen: "attendance-parent", yaw: 0.12, turn: 0, role: 3 },
   // the visitor picks the scenery. Only dance has a real screen (the routine player), so for others the phone shows its back
-  { screen: "formation-editor", video: "formation-play", yaw: 0.16, pitch: 0.32, dist: 16.8, look: [-0.35, 1.6, 0], turn: 0.12, px: -1.7, pz: -0.4, picker: true },
+  { screen: "formation-editor", video: "formation-play", yaw: 0.16, pitch: 0.32, look: [-0.35, 1.6, 0], turn: 0.12, px: -0.95, pz: -0.4, picker: true },
   // several organizations, one marker moving between them
-  { screen: "parent-home", video: "parent-home", floor: "quad", yaw: -0.2, pitch: 0.46, dist: 15.6, look: [0.1, 1.6, 0], turn: -0.18, props: ["travel"] },
-  { screen: "branding", floor: "plain", yaw: -0.22, pitch: 0.24, dist: 14.6, look: [0.1, 1.9, 0], turn: -0.2, brand: 1, props: ["flame"] },
-  { screen: "teacher-home", floor: "plain", yaw: 0, pitch: 0.24, dist: 17.6, look: [0, 1.8, 0], turn: 0, brand: 1, props: ["trio"] },
-].map((b) => ({ px: 0, pz: 0, brand: 0, props: [], ...b }));
+  { screen: "parent-home", video: "parent-home", floor: "quad", yaw: -0.2, pitch: 0.46, look: [0.1, 1.6, 0], turn: -0.18, px: 0, props: ["travel"] },
+  { screen: "branding", floor: "plain", yaw: -0.22, pitch: 0.24, look: [0.1, 1.9, 0], turn: -0.2, px: 0, brand: 1, props: ["flame"] },
+  { screen: "teacher-home", floor: "plain", yaw: 0, pitch: 0.24, look: [0, 1.8, 0], turn: 0, px: 0, brand: 1, props: ["trio"] },
+].map((b) => ({ px: -0.45, pz: 0, brand: 0, props: [], ...b }));
 const PICKER = BEATS.findIndex((b) => b.picker), LAST = BEATS.length - 1;
 
+const SET = 0.8; // size of the floor and props next to the phone
 const { lerp, clamp } = THREE.MathUtils;
 const ease = (t) => t * t * t * (t * (t * 6 - 15) + 10);
 const pop = (t) => (t <= 0 ? 0 : t >= 1 ? 1 : 1 + 1.9 * (t - 1) ** 3 + 0.9 * (t - 1) ** 2);
@@ -53,10 +55,13 @@ const breathe = () => new Promise((r) => setTimeout(r)); // let the page respond
 export async function createScene(canvas, sections, plain, lang0) {
   if (sections.length !== BEATS.length) throw new Error("BEATS and .beat sections differ");
   const small = matchMedia("(max-width:820px)");
+  // "Reduce Motion": the same scenes, but they change at once and nothing moves by itself
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "high-performance" });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, small.matches ? 1.75 : 2));
   renderer.toneMapping = THREE.NeutralToneMapping;
   renderer.shadowMap.enabled = true;
+  // the default shadows rely on hardware depth comparison, which left everything shaded in iPhone Safari
+  if (small.matches) renderer.shadowMap.type = THREE.VSMShadowMap;
   await breathe();
 
   const world = new THREE.Scene(), camera = new THREE.PerspectiveCamera(26, 1, 1, 60);
@@ -71,8 +76,8 @@ export async function createScene(canvas, sections, plain, lang0) {
   await breathe();
 
   const floorTex = createFloors(renderer);
-  const baseM = mat("#fff6e2");
-  world.add(mesh(new RoundedBoxGeometry(7.7, 0.34, 5.2, 4, 0.1), baseM, 0, -0.185, 0));
+  const baseM = mat("#fff6e2"), set = new THREE.Group();
+  set.scale.setScalar(SET); world.add(set); set.add(mesh(new RoundedBoxGeometry(7.7, 0.34, 5.2, 4, 0.1), baseM, 0, -0.185, 0));
   const first = floorTex("split");
   const fu = { fa: { value: first }, fb: { value: first }, ft: { value: 0 }, fc: { value: new THREE.Vector2(0.5, 0.5) } };
   const floorM = new THREE.MeshStandardMaterial({ roughness: 0.75, map: first });
@@ -90,7 +95,7 @@ export async function createScene(canvas, sections, plain, lang0) {
   floor.rotation.x = -Math.PI / 2; floor.position.y = 0.001; floor.receiveShadow = true;
   const table = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.13, color: "#7a4a12" }));
   table.rotation.x = -Math.PI / 2; table.position.y = -0.36; table.receiveShadow = true;
-  world.add(floor, table);
+  set.add(floor); world.add(table);
   await breathe();
 
   const { stand, uniforms, metal } = buildPhone();
@@ -104,7 +109,7 @@ export async function createScene(canvas, sections, plain, lang0) {
     return p;
   });
   P.trio = new THREE.Group(); P.trio.add(...side.map((p) => p.stand));
-  world.add(...Object.values(P));
+  set.add(...Object.values(P)); world.add(P.trio);
   await breathe();
 
   // --- screens, per language: loaded as the reader gets near
@@ -133,7 +138,7 @@ export async function createScene(canvas, sections, plain, lang0) {
   }
   function tendVideos(b) {
     BEATS.forEach((x, i) => {
-      if (!x.video) return;
+      if (!x.video || calm.matches) return;
       const d = Math.abs(b - i), k = x.video;
       if (d < 0.9 && !videos[k]) {
         const el = Object.assign(document.createElement("video"), { muted: true, loop: true, playsInline: true, preload: "auto" });
@@ -164,7 +169,7 @@ export async function createScene(canvas, sections, plain, lang0) {
   const amount = (i, n) => (i === PICKER ? amt[n] : +BEATS[i].props.includes(n));
 
   // --- scroll: each section hands over to the next while it enters
-  const lenis = new Lenis({ autoRaf: false, anchors: true });
+  const lenis = new Lenis({ autoRaf: false, anchors: true, smoothWheel: !calm.matches });
   const prog = sections.map(() => 0);
   sections.forEach((s, i) => {
     if (!i) return;
@@ -181,14 +186,35 @@ export async function createScene(canvas, sections, plain, lang0) {
   if (typeof DeviceOrientationEvent !== "undefined" && !DeviceOrientationEvent.requestPermission)
     addEventListener("deviceorientation", (e) => { if (e.gamma != null) { aim.x = clamp(e.gamma / 60, -0.5, 0.5); aim.y = clamp((e.beta - 45) / 90, -0.5, 0.5); } }, { passive: true });
 
+  // Zooming only stretches the picture the browser already has. So once a zoom settles, the canvas shrinks to the
+  // part being looked at (plus a margin) and draws only that, at full sharpness.
+  const stage = canvas.parentElement, vv = window.visualViewport;
+  let W = 1, H = 1, quality = 1, zoom = 1, zoomTimer, resized = false;
   function resize() {
-    const w = canvas.clientWidth, h = canvas.clientHeight;
-    if (!w || !h) return;
-    renderer.setSize(w, h, false); camera.aspect = w / h;
-    if (small.matches) camera.clearViewOffset(); else camera.setViewOffset(w, h, -w * 0.215, 0, w, h);
-    camera.updateProjectionMatrix();
+    W = stage.clientWidth || W; H = stage.clientHeight || H;
+    place();
   }
-  new ResizeObserver(resize).observe(canvas); resize();
+  function place() {
+    let x = 0, y = 0, w = W, h = H;
+    if (zoom > 1) {
+      const r = stage.getBoundingClientRect(), pad = 0.2; // a margin, for moving around while zoomed
+      const clip = (from, size, max) => { const lo = clamp(Math.round(from - size * pad), 0, max - 1); return [lo, clamp(Math.round(from + size * (1 + pad)), lo + 1, max) - lo]; };
+      [x, w] = clip(vv.offsetLeft - r.left, vv.width, W);
+      [y, h] = clip(vv.offsetTop - r.top, vv.height, H);
+    }
+    const ratio = Math.min(devicePixelRatio, 2) * quality * zoom, key = [x, y, w, h, ratio, W, H].join();
+    if (key === place.key) return;
+    place.key = key;
+    Object.assign(canvas.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` });
+    renderer.setPixelRatio(ratio); renderer.setSize(w, h, false);
+    camera.setViewOffset(W, H, x - (small.matches ? 0 : W * 0.215), y, w, h);
+  }
+  vv?.addEventListener("resize", () => {
+    clearTimeout(zoomTimer);
+    if (zoom > 1) { zoom = 1; resized = true; } // the whole picture while the fingers move
+    zoomTimer = setTimeout(() => { zoom = vv.scale > 1.05 ? Math.min(vv.scale, 5) : 1; resized = true; }, 160);
+  });
+  new ResizeObserver(() => (resized = true)).observe(stage); resize();
 
   // dancers' places in the routine, as fractions of the floor (from the floor plan on the phone)
   const FORM = [[[0.21, 0.4], [0.38, 0.4], [0.5, 0.4], [0.62, 0.22], [0.79, 0.4]], [[0.5, 0.25], [0.17, 0.56], [0.71, 0.41], [0.29, 0.41], [0.83, 0.56]], [[0.35, 0.7], [0.5, 0.55], [0.65, 0.7], [0.4, 0.35], [0.62, 0.35]]];
@@ -197,16 +223,28 @@ export async function createScene(canvas, sections, plain, lang0) {
   let last = 0;
 
   function frame(time) {
-    const dt = Math.min(0.05, time - last); last = time;
-    const raw = prog.reduce((a, b) => a + b, 0), i = Math.min(Math.floor(raw), LAST), j = Math.min(i + 1, LAST), f = raw - i, t = ease(f);
-    const A = BEATS[i], B = BEATS[j], at = (k) => lerp(A[k], B[k], t), sm = small.matches, soft = (r) => 1 - Math.exp(-dt * r);
+    const still = calm.matches, sm = small.matches, k = SET;
+    const dt = still ? 9 : Math.min(0.05, time - last); last = time;
+    if (still) { time = 0; aim.x = aim.y = 0; }
+    const sum = prog.reduce((a, b) => a + b, 0), raw = still ? Math.round(sum) : sum, i = Math.min(Math.floor(raw), LAST), j = Math.min(i + 1, LAST), f = raw - i, t = ease(f);
+    const A = BEATS[i], B = BEATS[j], at = (n) => lerp(A[n], B[n], t), soft = (r) => 1 - Math.exp(-dt * r);
     tilt.x += (aim.x - tilt.x) * soft(4); tilt.y += (aim.y - tilt.y) * soft(4);
 
     const yaw = at("yaw") + tilt.x * 0.14, pitch = at("pitch") + tilt.y * 0.06;
-    // pull back a little mid-change, so the whole floor is seen turning
-    const dist = (at("dist") + Math.sin(Math.PI * t) * 1.6) * (sm ? 1.1 : Math.max(1, 1.5 / camera.aspect));
     look.set(...[0, 1, 2].map((n) => lerp(A.look[n], B.look[n], t)));
-    if (sm) { look.x *= 0.3; look.y += 0.35; }
+    look.x = 0; if (sm) look.y += 0.6;
+    // Back off until everything fits: the floor's corners in the width (beside the text on wide screens),
+    // its front edge above the bottom, the top of the phone below the menu bar.
+    const v = Math.tan((camera.fov * Math.PI) / 360), m = v * camera.aspect * (sm ? 0.94 : 0.54), nav = 1 - 150 / H;
+    const sy = Math.sin(yaw), cy = Math.cos(yaw), sp = Math.sin(pitch), cp = Math.cos(pitch);
+    let dist = 0;
+    const fit = (x, y, z, up) => {
+      const u = x * cy - z * sy, d = x * sy + z * cy, h = y * cp - d * sp; // right, towards the camera, up
+      dist = Math.max(dist, d * cp + y * sp + Math.max(Math.abs(u) / m, Math.abs(h) / (v * up)));
+    };
+    for (const x of [-3.85 * k, 3.85 * k]) for (const z of [-2.6 * k, 2.6 * k]) fit(x, -0.3 - look.y, z, 0.95);
+    fit(0, 4.6 - look.y, at("pz") * k, nav);
+    dist += Math.sin(Math.PI * t) * 1.6; // a little further mid-change, so the whole floor is seen turning
     camera.position.set(look.x + Math.sin(yaw) * Math.cos(pitch) * dist, look.y + Math.sin(pitch) * dist, look.z + Math.cos(yaw) * Math.cos(pitch) * dist);
     camera.lookAt(look);
 
@@ -216,11 +254,11 @@ export async function createScene(canvas, sections, plain, lang0) {
     front += ((disc === "dance" ? 1 : 0) - front) * soft(5);
     const flip = (1 - front) * (i === PICKER ? 1 - t : j === PICKER ? t : 0) * (Math.PI + 0.25);
 
-    const px = at("px") * (sm ? 0.55 : 1), pz = at("pz");
+    const px = at("px"), pz = at("pz") * k;
     stand.position.set(px, 0, pz);
     stand.rotation.set(-0.07 * Math.cos(flip), at("turn") + tilt.x * 0.25 + flip, 0);
 
-    fu.fc.value.set(0.5 + px / 7.5, 0.5 - pz / 5);
+    fu.fc.value.set(0.5 + px / k / 7.5, 0.5 - pz / k / 5);
     const a = i === PICKER && f === 0 ? discFrom : floorOf(i), b = i === PICKER && f === 0 ? floorOf(i) : floorOf(j);
     fu.fa.value = floorTex(a); fu.fb.value = floorTex(b);
     fu.ft.value = a === b ? 0 : i === PICKER && f === 0 ? ease(discT) : t;
@@ -250,22 +288,22 @@ export async function createScene(canvas, sections, plain, lang0) {
     sun.intensity = 2.6 * (1 - on * 0.5); sky.intensity = 0.7 * (1 - on * 0.5); world.environmentIntensity = 0.55 * (1 - on * 0.35); spot.intensity = 5 * on;
     if (on > 0) {
       const u = Math.floor(who);
-      spot.target.position.lerpVectors(X.cast[u].position, X.cast[Math.min(3, u + 1)].position, who - u);
+      spot.target.position.lerpVectors(X.cast[u].position, X.cast[Math.min(3, u + 1)].position, who - u).multiplyScalar(k);
       X.cast.forEach((c, n) => { const near = clamp(1 - Math.abs(who - n), 0, 1); c.material.color.lerpColors(CREAM, ORANGE, near); c.scale.setScalar(1.15 + near * 0.45); });
     }
 
     if (P.clutter.visible) { // everything flies into the phone as the reader scrolls
-      const k = held(1) * 1.25;
-      inPhone.set(px, 2.2, pz + 0.2);
+      const h = still ? 0 : held(1) * 1.25;
+      inPhone.set(px, 2.2, pz + 0.2).divideScalar(k);
       for (const o of X.clutter) {
-        const u = o.userData, g = ease(clamp((k - u.d * 0.6) / 0.45, 0, 1));
+        const u = o.userData, g = ease(clamp((h - u.d * 0.6) / 0.45, 0, 1));
         o.position.lerpVectors(u.p, inPhone, g);
         o.position.x += Math.sin(g * 2.4) * (1 - g) * 0.6; o.position.y += Math.sin(time * 0.9 + u.d * 20) * 0.05 * (1 - g);
         o.rotation.set(u.r[0] + g * 2, u.r[1] + g * 3, u.r[2]); o.scale.setScalar(Math.max(0.001, 1 - g)); o.visible = g < 0.99;
       }
     }
     if (P.steps.visible) { // progress climbs with the scroll
-      const c = held(4) * 4, n = Math.min(3, Math.floor(c)), m = ease(c - n);
+      const c = still ? 4 : held(4) * 4, n = Math.min(3, Math.floor(c)), m = ease(c - n);
       X.climber.position.set(lerp(stepX(n), stepX(n + 1), m), lerp(STEPS[n], STEPS[n + 1], m) + Math.sin(Math.PI * m) * 0.22, lerp(stepZ(n), stepZ(n + 1), m));
     }
     if (P.dancers.visible) {
@@ -293,13 +331,32 @@ export async function createScene(canvas, sections, plain, lang0) {
   document.fonts?.ready.then(() => ScrollTrigger.refresh());
   await renderer.compileAsync(world, camera);
   frame(0);
+  // some graphics drivers report no error and show nothing: then main.js brings back the still pictures.
+  // Copying the canvas is the test, because reading from the GPU can look fine while the page stays empty.
+  const probe = Object.assign(document.createElement("canvas"), { width: 32, height: 32 }).getContext("2d");
+  probe.drawImage(canvas, 0, 0, 32, 32);
+  if (!probe.getImageData(0, 0, 32, 32).data.some(Boolean)) { lenis.destroy(); ScrollTrigger.killAll(); throw new Error("3D shows nothing on this device"); }
+
+  // slower phones: draw fewer pixels until scrolling is smooth
+  let seen = 0, slow = 0, prev = 0;
+  function pace(time) {
+    const gap = time - prev; prev = time;
+    if (gap > 0.5) return; // back from another tab
+    seen++; if (gap > 0.04) slow++; // a steady 30 per second is fine: iPhones do that in Low Power Mode
+    if (seen < 45) return;
+    if (slow > 22 && Math.min(devicePixelRatio, 2) * quality > 1) { quality = Math.max(1 / Math.min(devicePixelRatio, 2), quality * 0.75); resized = true; }
+    seen = slow = 0;
+  }
   gsap.ticker.lagSmoothing(0);
   gsap.ticker.add((time) => {
     lenis.raf(time * 1000);
     if (document.hidden) return;
-    const c = canvas.getBoundingClientRect(), p = plain.getBoundingClientRect();
+    const c = stage.getBoundingClientRect(), p = plain.getBoundingClientRect();
     // nothing to draw when the stage is off-screen or fully covered by the plain sections
     if (c.bottom <= 0 || (p.top <= 0 && p.bottom >= c.bottom)) { for (const k in videos) videos[k].el.pause(); return; }
+    // both clear the canvas, so they come right before drawing: after it, visitors would see an empty frame
+    pace(time);
+    if (resized) { resized = false; resize(); } else if (zoom > 1) place();
     frame(time);
   });
   // draw the remaining floors while nothing else happens, so scrolling never waits for one

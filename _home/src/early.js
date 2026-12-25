@@ -19,7 +19,6 @@
   }
   function can3d() {
     if (/[?&]static\b/.test(location.search)) return false;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
     var c = navigator.connection;
     if ((c && c.saveData) || (navigator.deviceMemory && navigator.deviceMemory <= 2)) return false;
     try { return !!document.createElement("canvas").getContext("webgl2"); } catch (e) { return false; }
