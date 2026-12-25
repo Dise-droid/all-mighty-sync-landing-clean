@@ -99,7 +99,10 @@ function quad(c) { clip(c, 0, 0, W / 2, H / 2, studio); clip(c, W / 2, 0, W / 2,
 const fill2 = (c, ...r) => { c.fillStyle = "#fff6e2"; c.fillRect(...r); };
 function plain(c) { fill(c, "#f7ecd6"); pen(c, 2, "#ffffffb0"); for (let i = 1; i < 12; i++) ln(c, (i * W) / 12, 0, (i * W) / 12, H); for (let j = 1; j < 8; j++) ln(c, 0, (j * H) / 8, W, (j * H) / 8); c.stroke(); }
 
-const DRAW = { split, studio, pitch, calendar, stage, quad, plain, basketball, volleyball, handball, futsal, tennis, music, martial, swimming, athletics, breaking, fitness, drawing, programming };
+function gym(c) { fill(c, "#3f74c9"); c.fillStyle = "#5a8edf"; c.fillRect(W * 0.09, H * 0.12, W * 0.82, H * 0.76); pen(c, 7, "#ffffffd0"); c.strokeRect(W * 0.09, H * 0.12, W * 0.82, H * 0.76); c.stroke(); }
+function carpet(c) { fill(c, "#e9dcc2"); const cols = ["#dccaa6", "#efe4cd", "#e3d2b0"]; for (let i = 0; i < 12; i++) for (let j = 0; j < 8; j++) { c.fillStyle = cols[(i * 2 + j) % 3]; c.fillRect((i * W) / 12, (j * H) / 8, W / 12 - 3, H / 8 - 3); } }
+
+const DRAW = { gym, carpet, split, studio, pitch, calendar, stage, quad, plain, basketball, volleyball, handball, futsal, tennis, music, martial, swimming, athletics, breaking, fitness, drawing, programming };
 export function createFloors(renderer) {
   const made = {}, aniso = Math.min(8, renderer.capabilities.getMaxAnisotropy());
   return (name) => (made[name] ??= (() => {

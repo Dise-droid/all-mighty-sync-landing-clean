@@ -5,7 +5,7 @@
   "scripts": {
     "assets": "node copy-assets.mjs",
     "dev": "npm run assets && vite",
-    "build": "npm run assets && vite build",
+    "build": "npm run assets && vite build && node make-pages.mjs",
     "release": "npm run build && node release.mjs",
     "serve": "node serve.mjs"
   },

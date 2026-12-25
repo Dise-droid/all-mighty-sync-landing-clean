@@ -30,3 +30,4 @@ for (const [n, w, h, m] of [["d", 1440, 900, false], ["m", 390, 844, true]]) {
   await p.close();
 }
 await b.close();
+process.exit();

@@ -13,11 +13,12 @@ import { buildProps, mat, mesh, DISCIPLINES, STEPS, stepX, stepZ } from "./props
 
 gsap.registerPlugin(ScrollTrigger);
 
-// Order must match the .beat sections in index.html.
+// HOME: order must match the .beat sections in index.html. The other pages bring their own list (pages/*.js).
+// back: the phone shows its back, for things the app has no screenshot of.
 // The camera distance is not listed: frame() backs off until the whole floor and phone fit the free space.
 // yaw/pitch: camera orbit. look: its target. turn: phone yaw. px/pz: phone position. props: what stands on the floor.
 const STAGE = { floor: "stage", props: ["curtain", "cast"], pitch: 0.2, look: [0.1, 1.85, 0], px: -0.8 };
-const BEATS = [
+const HOME = [
   // Lana's next class is Contemporary Teens, Adem's is Football U12: half studio, half pitch
   { screen: "parent-home", floor: "split", yaw: -0.42, pitch: 0.3, look: [0, 1.75, 0], turn: -0.3, px: 0, props: ["mirrorL", "barre", "goalR", "ball", "flame"] },
   // the mess flies in, and today's class in Studio A is what remains
@@ -43,8 +44,8 @@ const BEATS = [
   { screen: "parent-home", video: "parent-home", floor: "quad", yaw: -0.2, pitch: 0.46, look: [0.1, 1.6, 0], turn: -0.18, px: 0, props: ["travel"] },
   { screen: "branding", floor: "plain", yaw: -0.22, pitch: 0.24, look: [0.1, 1.9, 0], turn: -0.2, px: 0, brand: 1, props: ["flame"] },
   { screen: "teacher-home", floor: "plain", yaw: 0, pitch: 0.24, look: [0, 1.8, 0], turn: 0, px: 0, brand: 1, props: ["trio"] },
-].map((b) => ({ px: -0.45, pz: 0, brand: 0, props: [], ...b }));
-const PICKER = BEATS.findIndex((b) => b.picker), LAST = BEATS.length - 1;
+];
+const BASE = { screen: "schedule-calendar", floor: "plain", yaw: 0.2, pitch: 0.28, look: [0.1, 1.8, 0], turn: 0.1, px: -0.45, pz: 0, brand: 0, props: [] };
 
 const SET = 0.8; // size of the floor and props next to the phone
 const { lerp, clamp } = THREE.MathUtils;
@@ -52,11 +53,15 @@ const ease = (t) => t * t * t * (t * (t * 6 - 15) + 10);
 const pop = (t) => (t <= 0 ? 0 : t >= 1 ? 1 : 1 + 1.9 * (t - 1) ** 3 + 0.9 * (t - 1) ** 2);
 const breathe = () => new Promise((r) => setTimeout(r)); // let the page respond between heavy steps
 
-export async function createScene(canvas, sections, plain, lang0) {
+export async function createScene(canvas, sections, plain, lang0, beats = HOME) {
+  const BEATS = beats.map((b) => ({ ...BASE, ...b })), LAST = BEATS.length - 1;
+  const PICKER = BEATS.findIndex((b) => b.picker), beatWith = (prop) => BEATS.findIndex((b) => b.props.includes(prop));
   if (sections.length !== BEATS.length) throw new Error("BEATS and .beat sections differ");
   const small = matchMedia("(max-width:820px)");
-  // "Reduce Motion": the same scenes, but they change at once and nothing moves by itself
-  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  // The scenes follow the reader's own scrolling, so they move for everyone. With "Reduce Motion" on, the extras are left out:
+  // no zooming between scenes, no smoothed wheel, no tilt. The pause button (paused) stops all movement.
+  const gentle = matchMedia("(prefers-reduced-motion: reduce)");
+  let paused = false;
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "high-performance" });
   renderer.toneMapping = THREE.NeutralToneMapping;
   renderer.shadowMap.enabled = true;
@@ -138,7 +143,8 @@ export async function createScene(canvas, sections, plain, lang0) {
   }
   function tendVideos(b) {
     BEATS.forEach((x, i) => {
-      if (!x.video || calm.matches) return;
+      if (!x.video) return;
+      if (paused) { videos[x.video]?.el.pause(); return; }
       const d = Math.abs(b - i), k = x.video;
       if (d < 0.9 && !videos[k]) {
         const el = Object.assign(document.createElement("video"), { muted: true, loop: true, playsInline: true, preload: "auto" });
@@ -169,7 +175,7 @@ export async function createScene(canvas, sections, plain, lang0) {
   const amount = (i, n) => (i === PICKER ? amt[n] : +BEATS[i].props.includes(n));
 
   // --- scroll: each section hands over to the next while it enters
-  const lenis = new Lenis({ autoRaf: false, anchors: true, smoothWheel: !calm.matches });
+  const lenis = new Lenis({ autoRaf: false, anchors: true, smoothWheel: !gentle.matches });
   const prog = sections.map(() => 0);
   sections.forEach((s, i) => {
     if (!i) return;
@@ -220,13 +226,17 @@ export async function createScene(canvas, sections, plain, lang0) {
   const FORM = [[[0.21, 0.4], [0.38, 0.4], [0.5, 0.4], [0.62, 0.22], [0.79, 0.4]], [[0.5, 0.25], [0.17, 0.56], [0.71, 0.41], [0.29, 0.41], [0.83, 0.56]], [[0.35, 0.7], [0.5, 0.55], [0.65, 0.7], [0.4, 0.35], [0.62, 0.35]]];
   const QUADS = [[1.8, 1.25], [1.8, -1.1], [-1.9, -1.1], [-1.9, 1.3]];
   const look = new THREE.Vector3(), inPhone = new THREE.Vector3();
-  let last = 0;
+  let last = 0, flow = 0;
 
   function frame(time) {
-    const still = calm.matches, sm = small.matches, k = SET;
+    const still = paused, sm = small.matches, k = SET;
     const dt = still ? 9 : Math.min(0.05, time - last); last = time;
-    if (still) { time = 0; aim.x = aim.y = 0; }
-    const sum = prog.reduce((a, b) => a + b, 0), raw = still ? Math.round(sum) : sum, i = Math.min(Math.floor(raw), LAST), j = Math.min(i + 1, LAST), f = raw - i, t = ease(f);
+    if (still) time = 0;
+    if (still || gentle.matches) aim.x = aim.y = 0;
+    // follow the scroll with a touch of weight, so a quick flick does not make the scenes jerk
+    const sum = prog.reduce((a, b) => a + b, 0);
+    flow = Math.abs(sum - flow) > 1.6 || Math.abs(sum - flow) < 0.0005 ? sum : flow + (sum - flow) * (1 - Math.exp(-dt * 14));
+    const raw = still ? Math.round(sum) : flow, i = Math.min(Math.floor(raw), LAST), j = Math.min(i + 1, LAST), f = raw - i, t = ease(f);
     const A = BEATS[i], B = BEATS[j], at = (n) => lerp(A[n], B[n], t), soft = (r) => 1 - Math.exp(-dt * r);
     tilt.x += (aim.x - tilt.x) * soft(4); tilt.y += (aim.y - tilt.y) * soft(4);
 
@@ -244,7 +254,7 @@ export async function createScene(canvas, sections, plain, lang0) {
     };
     for (const x of [-3.85 * k, 3.85 * k]) for (const z of [-2.6 * k, 2.6 * k]) fit(x, -0.3 - look.y, z, 0.95);
     fit(0, 4.6 - look.y, at("pz") * k, nav);
-    dist += Math.sin(Math.PI * t) * 1.6; // a little further mid-change, so the whole floor is seen turning
+    if (!gentle.matches) dist += Math.sin(Math.PI * t) * 1.6; // a little further mid-change, so the whole floor is seen turning
     camera.position.set(look.x + Math.sin(yaw) * Math.cos(pitch) * dist, look.y + Math.sin(pitch) * dist, look.z + Math.cos(yaw) * Math.cos(pitch) * dist);
     camera.lookAt(look);
 
@@ -252,7 +262,7 @@ export async function createScene(canvas, sections, plain, lang0) {
     discT = Math.min(1, discT + dt / 1.1);
     for (const n in amt) amt[n] += clamp((DISCIPLINES[disc].includes(n) ? 1 : 0) - amt[n], -dt * 2.6, dt * 1.7);
     front += ((disc === "dance" ? 1 : 0) - front) * soft(5);
-    const flip = (1 - front) * (i === PICKER ? 1 - t : j === PICKER ? t : 0) * (Math.PI + 0.25);
+    const turned = (n) => (BEATS[n].back ? 1 : n === PICKER ? 1 - front : 0), flip = lerp(turned(i), turned(j), t) * (Math.PI + 0.25);
 
     const px = at("px"), pz = at("pz") * k;
     stand.position.set(px, 0, pz);
@@ -293,7 +303,7 @@ export async function createScene(canvas, sections, plain, lang0) {
     }
 
     if (P.clutter.visible) { // everything flies into the phone as the reader scrolls
-      const h = still ? 0 : held(1) * 1.25;
+      const h = still ? 0 : held(beatWith("clutter")) * 1.25;
       inPhone.set(px, 2.2, pz + 0.2).divideScalar(k);
       for (const o of X.clutter) {
         const u = o.userData, g = ease(clamp((h - u.d * 0.6) / 0.45, 0, 1));
@@ -303,7 +313,7 @@ export async function createScene(canvas, sections, plain, lang0) {
       }
     }
     if (P.steps.visible) { // progress climbs with the scroll
-      const c = still ? 4 : held(4) * 4, n = Math.min(3, Math.floor(c)), m = ease(c - n);
+      const c = still ? 4 : held(beatWith("steps")) * 4, n = Math.min(3, Math.floor(c)), m = ease(c - n);
       X.climber.position.set(lerp(stepX(n), stepX(n + 1), m), lerp(STEPS[n], STEPS[n + 1], m) + Math.sin(Math.PI * m) * 0.22, lerp(stepZ(n), stepZ(n + 1), m));
     }
     if (P.dancers.visible) {
@@ -314,7 +324,7 @@ export async function createScene(canvas, sections, plain, lang0) {
       const c = time / 2.2, n = Math.floor(c), m = ease(clamp((c - n) * 1.8, 0, 1)), p = QUADS[n % 4], q = QUADS[(n + 1) % 4];
       X.traveller.position.set(lerp(p[0], q[0], m), Math.sin(Math.PI * m) * 0.7, lerp(p[1], q[1], m));
     }
-    const roll = Math.sin(time * 0.7) * 0.35 * clamp(raw - 5, 0, 1);
+    const roll = Math.sin(time * 0.7) * 0.35 * clamp(raw - beatWith("training") + 1, 0, 1);
     X.ball.position.x = 1.75 + roll; X.ball.rotation.z = -roll / 0.17;
     X.bball.position.y = 0.2 + Math.abs(Math.sin(time * 3.2)) * 0.75;
     X.vball.position.set(1.6 * Math.cos(time * 1.1), 1.2 + Math.abs(Math.sin(time * 1.1)) * 0.9, 0.9);
@@ -363,5 +373,5 @@ export async function createScene(canvas, sections, plain, lang0) {
   const later = [...new Set(BEATS.map((_, i) => floorOf(i)))], idle = window.requestIdleCallback || ((f) => setTimeout(f, 60));
   const warm = () => { const n = later.shift(); if (n) { floorTex(n); idle(warm); } };
   idle(warm);
-  return { setLang, setDiscipline, setAccent: (c) => accent.set(c) };
+  return { setPaused: (p) => { paused = p; }, setLang, setDiscipline, setAccent: (c) => accent.set(c) };
 }

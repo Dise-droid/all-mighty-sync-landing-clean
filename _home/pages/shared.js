@@ -1,0 +1,36 @@
+// Texts used by many pages. Strings with a key from src/copy.js are not repeated here.
+export default {
+  en: {
+    "own.tests": "Your own tests, your own criteria.", "inc.h": "Everything else is in there too.",
+    "inc.sub.h": "Substitutions", "inc.sub.p": "A teacher is ill? Colleagues see an open request, or you assign someone. The class goes on.",
+    "inc.coach.h": "Substitutions", "inc.coach.p": "A coach is ill? Colleagues see an open request, or you assign someone. The training goes on.",
+    "inc.ev.h": "Events", "inc.ev.p": "Shows, competitions and trips with invited groups, a programme and attendance.",
+    "inc.let.h": "Letters for school", "inc.let.p": "Branded excuse letters for students who miss school because of a competition or a performance.",
+    "word.l": "Your words", "word.h": "It speaks your language.", "word.p": "Class, training or rehearsal. Teacher or coach. Student, player or member. Choose your words, your logo and your colours, and the whole app follows.",
+    "fq.groups": "Can we keep our groups separate?", "fa.groups": "Yes. Each group has its own people, schedule, attendance and price, and the admin sees the whole organization.",
+    "fq.euro": "Can we test the fitness of a whole group?", "fa.euro": "Yes. The nine EuroFit tests are built in, and you enter the results of a whole group on one screen.",
+    "more.h": "Questions we get", "home": "Home",
+  },
+  bs: {
+    "own.tests": "Vaši testovi, vaši kriteriji.", "inc.h": "I sve ostalo je tu.",
+    "inc.sub.h": "Zamjene", "inc.sub.p": "Nastavnik je bolestan? Kolege vide otvoren zahtjev ili vi odredite zamjenu. Čas se održi.",
+    "inc.coach.h": "Zamjene", "inc.coach.p": "Trener je bolestan? Kolege vide otvoren zahtjev ili vi odredite zamjenu. Trening se održi.",
+    "inc.ev.h": "Događaji", "inc.ev.p": "Nastupi, takmičenja i putovanja, s pozvanim grupama, programom i prisustvom.",
+    "inc.let.h": "Opravdanja za školu", "inc.let.p": "Opravdanja s vašim logom za učenike koji zbog takmičenja ili nastupa izostanu iz škole.",
+    "word.l": "Vaše riječi", "word.h": "Govori vašim jezikom.", "word.p": "Čas, trening ili proba. Nastavnik ili trener. Učenik, igrač ili član. Odaberite svoje riječi, logo i boje, i cijela aplikacija ih prati.",
+    "fq.groups": "Možemo li voditi grupe odvojeno?", "fa.groups": "Da. Svaka grupa ima svoje ljude, raspored, prisustvo i cijenu, a admin vidi cijelu organizaciju.",
+    "fq.euro": "Možemo li testirati spremnost cijele grupe?", "fa.euro": "Da. Devet EuroFit testova je ugrađeno, a rezultate cijele grupe unosite na jednom ekranu.",
+    "more.h": "Pitanja koja često dobijamo", "home": "Početna",
+  },
+  de: {
+    "own.tests": "Ihre Tests, Ihre Kriterien.", "inc.h": "Und alles andere ist auch dabei.",
+    "inc.sub.h": "Vertretungen", "inc.sub.p": "Eine Lehrkraft ist krank? Kollegen sehen die offene Anfrage, oder Sie bestimmen jemanden. Die Stunde findet statt.",
+    "inc.coach.h": "Vertretungen", "inc.coach.p": "Ein Trainer ist krank? Kollegen sehen die offene Anfrage, oder Sie bestimmen jemanden. Das Training findet statt.",
+    "inc.ev.h": "Veranstaltungen", "inc.ev.p": "Auftritte, Wettkämpfe und Ausflüge mit eingeladenen Gruppen, Programm und Anwesenheit.",
+    "inc.let.h": "Schreiben an die Schule", "inc.let.p": "Entschuldigungen mit Ihrem Logo für Schüler, die wegen eines Wettkampfs oder Auftritts in der Schule fehlen.",
+    "word.l": "Ihre Worte", "word.h": "Sie spricht Ihre Sprache.", "word.p": "Stunde, Training oder Probe. Lehrkraft oder Trainer. Schüler, Spieler oder Mitglied. Wählen Sie Ihre Begriffe, Ihr Logo und Ihre Farben, und die ganze App zieht mit.",
+    "fq.groups": "Können wir Gruppen getrennt führen?", "fa.groups": "Ja. Jede Gruppe hat eigene Personen, einen eigenen Plan, eigene Anwesenheit und einen eigenen Preis, und der Admin sieht die ganze Organisation.",
+    "fq.euro": "Können wir die Fitness einer ganzen Gruppe testen?", "fa.euro": "Ja. Die neun EuroFit-Tests sind eingebaut, und Sie erfassen die Ergebnisse einer ganzen Gruppe auf einem Bildschirm.",
+    "more.h": "Häufige Fragen", "home": "Startseite",
+  },
+};

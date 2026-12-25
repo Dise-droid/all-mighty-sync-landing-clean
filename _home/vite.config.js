@@ -13,5 +13,5 @@ const fillEnglish = {
 };
 export default defineConfig({
   base: "/", plugins: [fillEnglish],
-  build: { target: "es2022", modulePreload: { polyfill: false }, assetsInlineLimit: 0, assetsDir: "home-assets", chunkSizeWarningLimit: 900 },
+  build: { rollupOptions: { input: ["index.html", "page.html"] }, target: "es2022", modulePreload: { polyfill: false }, assetsInlineLimit: 0, assetsDir: "home-assets", chunkSizeWarningLimit: 900 },
 });

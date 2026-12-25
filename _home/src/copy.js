@@ -2,7 +2,7 @@
 import names from "./footer-names.js";
 
 const en = {
-  skip: "Skip to content", cta: "Book a demo",
+  skip: "Skip to content", "motion": "Pause animations", cta: "Book a demo",
   "nav.day": "Platform", "nav.roles": "For who", "nav.start": "Get started", "nav.contact": "Contact",
   "hero.h": "Put the group chat on mute.",
   "hero.p": "Schedules, attendance, progress, payments and messages for your whole organization, in one app.",
@@ -97,7 +97,7 @@ const en = {
 en["c.handball"] = en["c.futsal"] = en["c.volleyball"];
 
 const bs = {
-  skip: "Preskoči na sadržaj", cta: "Zatražite demo",
+  skip: "Preskoči na sadržaj", "motion": "Zaustavi animacije", cta: "Zatražite demo",
   "nav.day": "Platforma", "nav.roles": "Za koga", "nav.start": "Kako početi", "nav.contact": "Kontakt",
   "hero.h": "Stavi grupni chat na mute.",
   "hero.p": "Raspored, prisustvo, napredak, plaćanja i poruke za cijelu organizaciju, u jednoj aplikaciji.",
@@ -192,7 +192,7 @@ const bs = {
 bs["c.handball"] = bs["c.futsal"] = bs["c.volleyball"];
 
 const de = {
-  skip: "Zum Inhalt springen", cta: "Demo vereinbaren",
+  skip: "Zum Inhalt springen", "motion": "Animationen anhalten", cta: "Demo vereinbaren",
   "nav.day": "Plattform", "nav.roles": "Für wen", "nav.start": "Loslegen", "nav.contact": "Kontakt",
   "hero.h": "Schalten Sie den Gruppenchat stumm.",
   "hero.p": "Termine, Anwesenheit, Fortschritt, Zahlungen und Nachrichten für Ihre ganze Organisation, in einer App.",
