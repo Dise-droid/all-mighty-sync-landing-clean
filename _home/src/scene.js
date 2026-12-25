@@ -9,12 +9,12 @@ import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import { createFloors } from "./floors.js";
 import { buildPhone } from "./phone.js";
+import { pickScreen } from "./picks.js";
 import { buildProps, mat, mesh, DISCIPLINES, STEPS, stepX, stepZ } from "./props.js";
 
 gsap.registerPlugin(ScrollTrigger);
 
 // HOME: order must match the .beat sections in index.html. The other pages bring their own list (pages/*.js).
-// back: the phone shows its back, for things the app has no screenshot of.
 // The camera distance is not listed: frame() backs off until the whole floor and phone fit the free space.
 // yaw/pitch: camera orbit. look: its target. turn: phone yaw. px/pz: phone position. props: what stands on the floor.
 const STAGE = { floor: "stage", props: ["curtain", "cast"], pitch: 0.2, look: [0.1, 1.85, 0], px: -0.8 };
@@ -38,7 +38,7 @@ const HOME = [
   { ...STAGE, screen: "teacher-classes", yaw: 0.1, turn: 0.02, role: 1 },
   { ...STAGE, screen: "student-home", yaw: 0.24, turn: 0.14, role: 2 },
   { ...STAGE, screen: "attendance-parent", yaw: 0.12, turn: 0, role: 3 },
-  // the visitor picks the scenery. Only dance has a real screen (the routine player), so for others the phone shows its back
+  // the visitor picks the scenery and the screen (picks.js): the routine player for dance, a portfolio for most others
   { screen: "formation-editor", video: "formation-play", yaw: 0.16, pitch: 0.32, look: [-0.35, 1.6, 0], turn: 0.12, px: -0.95, pz: -0.4, picker: true },
   // several organizations, one marker moving between them
   { screen: "parent-home", video: "parent-home", floor: "quad", yaw: -0.2, pitch: 0.46, look: [0.1, 1.6, 0], turn: -0.18, px: 0, props: ["travel"] },
@@ -159,16 +159,23 @@ export async function createScene(canvas, sections, plain, lang0, beats = HOME) 
       else if (d >= 0.55 && !v.el.paused) v.el.pause();
     });
   }
-  function screenTex(i) {
+  function screenTex(i, d = shownDisc) {
+    if (i === PICKER && d !== "dance") return [screen(pickScreen(d)).t, 0];
     const v = d_video(i);
     return v ? [v.t, 1] : [screen(BEATS[i].screen).t, 0];
   }
   function d_video(i) { const v = videos[BEATS[i].video]; return v && v.el.readyState >= 2 && v.el.currentTime > 0 ? v : null; }
 
   // --- choices made by the visitor
-  let disc = "dance", discFrom = "studio", discT = 1, front = 1;
+  let disc = "dance", discFrom = "studio", discT = 1;
+  let shownDisc = "dance", fromDisc = "dance", discS = 1; // the screen follows once its picture has loaded
   const amt = {}; for (const n in P) amt[n] = DISCIPLINES.dance.includes(n) ? 1 : 0;
-  function setDiscipline(d) { if (d !== disc) { discFrom = DISCIPLINES[disc][0]; disc = d; discT = 0; } }
+  function setDiscipline(d) { if (d !== disc) { discFrom = DISCIPLINES[disc][0]; disc = d; discT = 0; if (d !== "dance") screen(pickScreen(d)); } }
+  function dropPick(d) { // phones have little memory for pictures: keep only the one in use
+    const n = pickScreen(d);
+    if (d === "dance" || d === shownDisc || d === disc || !tex[n] || tex[n].t === blank) return;
+    tex[n].t.dispose(); delete tex[n];
+  }
   const accent = new THREE.Color("#E88E24"), shown = accent.clone(), tmp = new THREE.Color();
   const BLACK = new THREE.Color("#26231f"), CREAM = new THREE.Color("#fff6e2"), WHITE = new THREE.Color("#fff"), FLAME = new THREE.Color("#E07C10"), GLOW = new THREE.Color("#e88400"), ORANGE = new THREE.Color("#E88E24");
   const floorOf = (i) => (i === PICKER ? DISCIPLINES[disc][0] : BEATS[i].floor);
@@ -261,12 +268,12 @@ export async function createScene(canvas, sections, plain, lang0, beats = HOME) 
     // disciplines run on a timer, because they follow a tap and not the scroll
     discT = Math.min(1, discT + dt / 1.1);
     for (const n in amt) amt[n] += clamp((DISCIPLINES[disc].includes(n) ? 1 : 0) - amt[n], -dt * 2.6, dt * 1.7);
-    front += ((disc === "dance" ? 1 : 0) - front) * soft(5);
-    const turned = (n) => (BEATS[n].back ? 1 : n === PICKER ? 1 - front : 0), flip = lerp(turned(i), turned(j), t) * (Math.PI + 0.25);
+    if (discS < 1) { discS = Math.min(1, discS + dt / 0.6); if (discS === 1) dropPick(fromDisc); }
+    else if (shownDisc !== disc && (disc === "dance" || screen(pickScreen(disc)).t !== blank)) { fromDisc = shownDisc; shownDisc = disc; discS = 0; }
 
     const px = at("px"), pz = at("pz") * k;
     stand.position.set(px, 0, pz);
-    stand.rotation.set(-0.07 * Math.cos(flip), at("turn") + tilt.x * 0.25 + flip, 0);
+    stand.rotation.set(-0.07, at("turn") + tilt.x * 0.25, 0);
 
     fu.fc.value.set(0.5 + px / k / 7.5, 0.5 - pz / k / 5);
     const a = i === PICKER && f === 0 ? discFrom : floorOf(i), b = i === PICKER && f === 0 ? floorOf(i) : floorOf(j);
@@ -275,6 +282,10 @@ export async function createScene(canvas, sections, plain, lang0, beats = HOME) 
     [uniforms.a.value, uniforms.av.value] = screenTex(i);
     [uniforms.b.value, uniforms.bv.value] = screenTex(j);
     uniforms.t.value = i === j ? 0 : ease(clamp((f - 0.25) / 0.5, 0, 1));
+    if (i === PICKER && f === 0 && discS < 1) { // a new choice: the old screen fades into the new one
+      [uniforms.a.value, uniforms.av.value] = screenTex(i, fromDisc); [uniforms.b.value, uniforms.bv.value] = screenTex(i);
+      uniforms.t.value = ease(discS);
+    }
     if (BEATS[i + 2]) screen(BEATS[i + 2].screen); // one ahead
 
     for (const n in P) {

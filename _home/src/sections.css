@@ -113,6 +113,7 @@ footer li a:hover { color:var(--ink); text-decoration:underline; }
 /* the other pages (make-pages.mjs) */
 .sub h1 { font-size:clamp(2.1rem,3.5vw,3.6rem); line-height:1.06; }
 .sub .plain .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(30px,4vw,56px) clamp(24px,4vw,64px); margin-top:3rem; }
+@media (min-width:821px) { .sub .plain .grid:has(> :nth-child(4):last-child) { grid-template-columns:repeat(2,1fr); } }
 .grid p { margin-top:.5rem; color:var(--soft); }
 .sub .plain #faq-section { border-top:1px solid var(--rule); }
 .text .count { color:var(--ink); font-weight:650; }

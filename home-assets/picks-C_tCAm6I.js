@@ -1,0 +1,1 @@
+var e=e=>({dance:`formation-editor`,athletics:`disciplines-list`,other:`custom-test-tennis`})[e]||`portfolio-${e}`;export{e as t};

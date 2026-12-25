@@ -1,9 +1,10 @@
 // The 17 pages per activity. Every claim maps to assets-src/features.md or was checked in the app's code.
 // disc: ready-made assessments (COUNTS and c.* in src/copy.js); without it the page is about building your own tests.
+// top: the screen of the first scene (default: the calendar).
 // i: first paragraph, p: about progress, q/a: questions only this page has. Titles and H1 keep their search wording.
 // words "euro" and "groups" in faq pull in shared answers (shared.js).
 export default [
-  { slug: "football-club-management-software", ind: "football", disc: "football", floor: "pitch", props: ["goalL", "goalR", "ball"], coach: true, faq: ["euro"],
+  { slug: "football-club-management-software", top: "formation-football", ind: "football", disc: "football", floor: "pitch", props: ["goalL", "goalR", "ball"], coach: true, faq: ["euro"],
     title: "Football Club Management Software for Academies & Clubs | All Mighty Sync",
     meta: "Club management software built for football clubs and academies - attendance, player development, line-ups, parent communication and payments in one app.",
     h: ["Football Club & Academy Management Software", "Softver za upravljanje fudbalskim klubom i akademijom", "Software für Fußball­vereine und Akademien"],
@@ -26,7 +27,7 @@ export default [
     de: { i: "Stunden, Choreografien, Aufführungen und Beiträge in einer App. Alle Tänzer wissen, wo sie stehen, und alle Eltern, wann.", p: "Spagat, Pirouetten, Balance, Choreografie-Gedächtnis und Bühnenpräsenz. Ergebnisse werden mit Referenzwerten für Alter und Geschlecht verglichen.",
       q1: "Sehen Tänzer ihren Platz in der Choreografie?", a1: "Ja. Sie erstellen die Choreografie auf dem Grundriss Ihres Studios und spielen sie ab. Jede Person sieht die eigene Position hervorgehoben.",
       q2: "Wie planen wir eine Aufführung?", a2: "Sie legen eine Veranstaltung an, laden die Gruppen ein und fügen das Programm Punkt für Punkt hinzu, auch Pausen. Anwesenheit gibt es auch für Veranstaltungen." } },
-  { slug: "drama-school-management-software", ind: "drama", disc: "acting", floor: "stage", props: ["curtain", "masksteps"],
+  { slug: "drama-school-management-software", top: "formation-stage", ind: "drama", disc: "acting", floor: "stage", props: ["curtain", "masksteps"],
     title: "Drama School Management Software for Acting Academies | All Mighty Sync",
     meta: "Club management software built for drama schools and acting academies - rehearsals, stage plans, attendance, student portfolios and payments in one app.",
     h: ["Drama School Management Software", "Softver za upravljanje dramskom školom", "Software für Theater- und Schauspiel­schulen"],
@@ -98,7 +99,7 @@ export default [
     de: { i: "Workshops, Gruppen, Fortschritt und Beiträge in einer App, damit niemand eine Tabelle debuggen muss.", p: "Fehlersuche, Algorithmen, Versionskontrolle, Testgewohnheiten und Projektpräsentation, alles in einem Rahmen.",
       q1: "Deckt es auch Robotik ab?", a1: "Programmieren ist fertig enthalten. Für Robotik erstellen Sie einen eigenen Test mit den Feldern und Messwerten, die Ihre Projekte brauchen.",
       q2: "Können wir Bausätze und Laptops verwalten?", a2: "Ja. Der Gerätekatalog hat QR-Aufkleber und zeigt, was verliehen und was zurück ist." } },
-  { slug: "basketball-club-management-software", ind: "basketball", disc: "basketball", floor: "basketball", props: ["hoops", "bball"], coach: true, faq: ["euro"],
+  { slug: "basketball-club-management-software", top: "formation-basketball", ind: "basketball", disc: "basketball", floor: "basketball", props: ["hoops", "bball"], coach: true, faq: ["euro"],
     title: "Basketball Club Management Software | All Mighty Sync",
     meta: "Club management software for basketball clubs and academies - attendance, scheduling, player assessments, parent communication and payments in one app.",
     h: ["Basketball Club Management Software", "Softver za upravljanje košarkaškim klubom", "Software für Basketball­vereine"],
@@ -108,7 +109,7 @@ export default [
       q1: "Možemo li mjeriti nešto čega nema na listi?", a1: "Da. Napravite vlastiti test s bilo kojim brojem polja i vrsta mjerenja i koristite ga uz gotove." },
     de: { i: "Training, Spiele, Beiträge und Eltern in einer App. Sie führen das Team, nicht den Gruppenchat.", p: "Freiwürfe, Dreier, Sprungkraft, Agilität in der Zone, Spielübersicht und Spielleistung. Ergebnisse werden mit Referenzwerten für Alter und Geschlecht verglichen.",
       q1: "Können wir etwas messen, das nicht auf der Liste steht?", a1: "Ja. Sie erstellen einen eigenen Test mit beliebig vielen Feldern und Messarten und nutzen ihn neben den fertigen." } },
-  { slug: "volleyball-club-management-software", ind: "volleyball", disc: "volleyball", floor: "volleyball", props: ["vnet", "vball"], coach: true, faq: ["euro"],
+  { slug: "volleyball-club-management-software", top: "formation-volleyball", ind: "volleyball", disc: "volleyball", floor: "volleyball", props: ["vnet", "vball"], coach: true, faq: ["euro"],
     title: "Volleyball Club Management Software | All Mighty Sync",
     meta: "Club management software for volleyball clubs and academies - attendance, scheduling, player assessments, parent communication and payments in one app.",
     h: ["Volleyball Club Management Software", "Softver za upravljanje odbojkaškim klubom", "Software für Volleyball­vereine"],

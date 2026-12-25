@@ -2,6 +2,7 @@
 // Header, contact form, footer and consent banner are taken from index.html, so they are the same everywhere.
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import copy, { COUNTS } from "./src/copy.js";
+import alts from "./src/alts.js";
 import shared from "./pages/shared.js";
 import activities from "./pages/activities.js";
 import platform from "./pages/platform.js";
@@ -18,7 +19,7 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 
 // own: the page's own texts per language. Returns helpers that remember which keys the page uses.
 function texts(own) {
-  const all = Object.fromEntries(LANGS.map((l) => [l, { ...copy[l], ...shared[l], ...own[l] }])), used = new Set();
+  const all = Object.fromEntries(LANGS.map((l) => [l, { ...copy[l], ...alts[l], ...shared[l], ...own[l] }])), used = new Set();
   const key = (k) => { for (const l of LANGS) if (typeof all[l][k] !== "string") throw new Error(`no "${k}" in ${l}`); used.add(k); return k; };
   const T = (tag, k, attrs = "") => `<${tag}${attrs && " " + attrs} data-t="${key(k)}">${esc(all.en[k])}</${tag}>`;
   return { T, key, en: (k) => all.en[key(k)], pick: (html) => { for (const m of html.matchAll(/data-(?:t|alt|aria)="([^"]+)"/g)) key(m[1]); return Object.fromEntries(LANGS.map((l) => [l, Object.fromEntries([...used].map((k) => [k, all[l][k]]))])); } };
@@ -77,8 +78,9 @@ ${body}
 
 const STAGE = '<div class="stage"><canvas id="scene" aria-hidden="true"></canvas><button type="button" id="motion" data-aria="motion" aria-pressed="false" hidden></button></div>';
 const cta = (t, from) => `<p class="actions">${t.T("a", "cta", `class="btn" href="#contact-section" data-track="request_demo_click" data-track-source="${from}"`)}</p>`;
-// b.img: the still picture for visitors without 3D. Scenes without a screenshot have none, except the first one.
-const figure = (b, i) => b.img ? `<figure class="phone"><img data-img="${b.img}" data-alt="${b.alt}" src="/home-media/en/${b.img}.webp" width="1206" height="2622" loading="lazy" alt="${esc(copy.en[b.alt])}"></figure>`
+// b.img: the still picture for visitors without 3D. A pack 2 screen (s) brings its own description.
+const s2 = (s) => ({ screen: s, img: s, alt: `alt.${s}` });
+const figure = (b, i) => b.img ? `<figure class="phone"><img data-img="${b.img}" data-alt="${b.alt}" src="/home-media/en/${b.img}.webp" width="1206" height="2622" loading="lazy" alt="${esc(copy.en[b.alt] || alts.en[b.alt])}"></figure>`
   : i ? "" : `<figure class="trio"><img data-img="hero-trio" data-alt="hero.alt" src="/home-media/en/hero-trio.webp" srcset="/home-media/en/hero-trio-640.webp 640w, /home-media/en/hero-trio.webp 1366w" sizes="(max-width:820px) 320px, 50vw" width="1366" height="1100" loading="lazy" alt="${esc(copy.en["hero.alt"])}"></figure>`;
 const beat = (b, i, inner) => `<section class="beat${i ? "" : " hero"}"${i ? "" : ' id="top"'}><div class="text">${inner}</div>${figure(b, i)}</section>`;
 const plain = (t, gh, grid, faq) => `<div class="plain" id="plain">
@@ -94,9 +96,9 @@ for (const p of activities) {
   }));
   const t = texts(own), T = t.T, set = p.props.filter((x) => x.startsWith("mirror") || x === "curtain");
   const beats = [
-    { screen: p.hero ? "formation-editor" : "schedule-calendar", video: p.hero, img: p.hero ? "formation-editor" : "schedule-calendar", alt: p.hero ? "dis.alt" : "sch.alt", floor: p.floor, props: p.props, yaw: p.floor === "quad" ? -0.2 : 0.16, pitch: p.floor === "quad" ? 0.46 : 0.32, turn: p.floor === "quad" ? -0.1 : 0.1, px: p.floor === "quad" ? 0 : -0.95, pz: -0.4 },
-    // only dance has a real portfolio screenshot
-    { screen: p.hero ? "portfolio-dance" : "schedule-calendar", video: p.hero && "portfolio-dance", back: !p.hero, ...(p.hero && { img: "portfolio-dance", alt: "por.alt" }), floor: p.floor, props: [...set, "steps"], yaw: -0.12, pitch: 0.24, turn: -0.12 },
+    { ...(p.hero ? { screen: "formation-editor", video: p.hero, img: "formation-editor", alt: "dis.alt" } : p.top ? s2(p.top) : { screen: "schedule-calendar", img: "schedule-calendar", alt: "sch.alt" }), floor: p.floor, props: p.props, yaw: p.floor === "quad" ? -0.2 : 0.16, pitch: p.floor === "quad" ? 0.46 : 0.32, turn: p.floor === "quad" ? -0.1 : 0.1, px: p.floor === "quad" ? 0 : -0.95, pz: -0.4 },
+    // its own portfolio, or a test the school built, or the list of disciplines for several activities
+    { ...(p.hero ? { screen: "portfolio-dance", video: "portfolio-dance", img: "portfolio-dance", alt: "por.alt" } : s2(p.disc ? `portfolio-${p.disc}` : p.many ? "disciplines-list" : `custom-test-${p.ind}`)), floor: p.floor, props: [...set, "steps"], yaw: -0.12, pitch: 0.24, turn: -0.12 },
     { screen: "payments-parent", img: "payments-parent", alt: "pay.alt", floor: "split", props: ["mirrorL", "goalR", "siblings"], yaw: 0.02, pitch: 0.4, turn: -0.06, px: 0 },
     p.ind === "football" ? { screen: "messages-inbox", img: "messages-inbox", alt: "msg.alt", floor: "pitch", props: ["goalL", "goalR", "ball", "training"], yaw: 0.4, pitch: 0.36, turn: 0.24 }
       : { screen: "terminology", img: "terminology", alt: "own.alt", floor: p.floor, props: [...set, p.floor === "carpet" ? "klass" : "cast"], yaw: 0.22, pitch: 0.26, turn: 0.1, px: -0.8 },
@@ -114,6 +116,7 @@ ${contact}`;
 }
 
 for (const p of platform) {
+  p.beats = p.beats.map((b) => (b.s2 ? { ...b, ...s2(b.s2), s2: undefined } : b));
   const own = Object.fromEntries(LANGS.map((l) => { const c = p[l], o = { h: c.h, i: c.i, gh: c.gh };
     c.beats.forEach((b, n) => b.forEach((s, k) => (o[`b${n}.${k}`] = s))); c.grid.forEach(([h, x], n) => { o[`g${n}`] = h; o[`g${n}p`] = x; }); c.faq.forEach(([q, a], n) => { o[`q${n}`] = q; o[`a${n}`] = a; }); return [l, o]; }));
   const t = texts(own), T = t.T, faq = [...p.en.faq.map((_, n) => [`q${n}`, `a${n}`]), ...(p.slug === "payments-and-finance" ? [["faq.q3", "faq.a3"]] : []), ...(p.slug === "for-networks" ? [] : [["faq.q1", "faq.a1"]])];

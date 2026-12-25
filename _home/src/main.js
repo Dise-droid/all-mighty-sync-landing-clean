@@ -1,5 +1,9 @@
 import copy, { COUNTS } from "./copy.js";
+import alts from "./alts.js";
+import { pickScreen } from "./picks.js";
 import { initLang, start3d } from "./lang.js";
+
+for (const l in alts) Object.assign(copy[l], alts[l]);
 
 let scene, lang;
 
@@ -16,6 +20,11 @@ for (const li of document.querySelectorAll("#disc li")) {
 function showDiscipline() {
   const t = copy[lang], counts = COUNTS[disc];
   for (const li of document.querySelectorAll("#disc li")) li.firstChild.setAttribute("aria-pressed", li.dataset.d === disc);
+  const img = document.querySelector("#disciplines img"), name = pickScreen(disc); // the still picture, for visitors without 3D
+  if (img.dataset.img !== name) {
+    img.dataset.img = name; img.dataset.alt = disc === "dance" ? "dis.alt" : `alt.${name}`;
+    img.src = `/home-media/${lang}/${name}.webp`; img.alt = t[img.dataset.alt];
+  }
   const page = document.querySelector(`#disc [data-d="${disc}"]`).dataset.p;
   const p = (text, cls) => { const e = document.createElement("p"); e.textContent = text; if (cls) e.className = cls; return e; };
   const out = counts ? [p(t["dis.cat"](...counts), "count"), p(t[`c.${disc}`])] : [p(t["dis.other"])];
