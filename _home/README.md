@@ -25,5 +25,6 @@ The folder starts with `_` so GitHub Pages does not publish it.
 Disciplines section, "Basketball": the ball can be picked up and flicked at the right-hand hoop. The first basket starts the clock; 6 points (3 baskets) in 20 seconds win a code for 1 free month.
 
 - `src/hoops.js` is the game (`WIN`, `ROUND`, `POINTS` at the top; the texts in `copy.js` name the same numbers). `src/prize.js` is the scoreboard and the code, which then appears in the contact form.
-- Codes are made in the visitor's browser (`HOOPS-` and five characters). There is no server that checks them: compare a code with the ones already used before granting the month.
+- Codes come from the app's database (`codes-config.mjs`), at most 50 a day, and each works once: it is marked as used when the contact form is sent. AMS HQ > Free-month codes lists them.
+- Try it without real codes: `CODES=test npm run build`. `npm run release` stops if the build uses the test project or the production database does not answer.
 - `check-hoops.mjs <outdir>` plays it with mouse and finger; it never sends the form.

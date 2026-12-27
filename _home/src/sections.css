@@ -64,7 +64,7 @@ form { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
 .wide, .form-message { grid-column:1/-1; }
 form label span { display:block; font-weight:600; font-size:1rem; margin-bottom:6px; }
 form input, textarea { width:100%; font:inherit; padding:14px 16px; border:1.5px solid #8f8778; border-radius:12px; background:#fff; color:inherit; }
-form .btn { border:0; font:650 1.05rem "Inter Variable",sans-serif; cursor:pointer; justify-self:start; }
+form .btn, button.btn { border:0; font:650 1.05rem "Inter Variable",sans-serif; cursor:pointer; justify-self:start; }
 form .btn:disabled { opacity:.6; }
 .form-message:empty { display:none; }
 .form-message.success { color:#1d6b46; font-weight:600; }

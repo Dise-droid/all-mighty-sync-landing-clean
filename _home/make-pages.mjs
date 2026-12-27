@@ -62,7 +62,7 @@ ${consent}`;
   <script src="/home-media/early.js"></script>
   ${assets}
   <script src="/js/consent.min.js?v=1" defer></script>
-  <script src="/js/script.min.js?v=19" defer></script>
+  <script src="/js/script.min.js?v=20" defer></script>
   <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>
 </head>
 <body>

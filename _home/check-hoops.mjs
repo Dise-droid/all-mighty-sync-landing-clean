@@ -1,5 +1,6 @@
 // Local check of the hidden basketball game, with real mouse and finger flicks. PORT=4180 node check-hoops.mjs <outdir>
 // The contact form is submitted too, but the request is caught here and never sent.
+// Build with CODES=test first: every run takes three codes from the database.
 import puppeteer from "puppeteer-core";
 const out = process.argv[2], url = `http://localhost:${process.env.PORT || 4174}/`, wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const b = await puppeteer.launch({ executablePath: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", headless: true, args: ["--use-angle=metal", "--enable-gpu"] });
@@ -9,7 +10,8 @@ for (const [n, w, h, m, lang] of [["d", 1440, 900, false, "en"], ["m", 390, 844,
   p.on("console", (e) => ["error", "warn"].includes(e.type()) && console.log(n, e.type(), e.text()));
   p.on("pageerror", (e) => console.log(n, "PAGEERROR", e.message));
   await p.setRequestInterception(true);
-  p.on("request", (r) => { if (!r.url().includes("web3forms")) return r.continue(); if (r.method() === "POST") { const d = JSON.parse(r.postData()); delete d.access_key; console.log(n, "form would send", JSON.stringify(d)); } r.respond({ status: 200, headers: { "access-control-allow-origin": "*", "access-control-allow-headers": "*" }, contentType: "application/json", body: "{}" }); });
+  let formDown = false, codesDown = false;
+  p.on("request", (r) => { if (codesDown && r.url().includes("supabase")) return r.abort(); if (!r.url().includes("web3forms")) return r.continue(); if (r.method() === "POST") { const d = JSON.parse(r.postData()); delete d.access_key; console.log(n, "form would send", JSON.stringify(d)); } r.respond({ status: formDown ? 500 : 200, headers: { "access-control-allow-origin": "*", "access-control-allow-headers": "*" }, contentType: "application/json", body: "{}" }); });
   await p.goto(url, { waitUntil: "load" }); await p.click(`[data-lang=${lang}]`); await wait(3000);
   await p.evaluate(() => document.getElementById("consent-reject").click());
   console.log(n, "code field hidden before:", await p.$eval("#code-field", (e) => e.hidden && getComputedStyle(e).display === "none"));
@@ -36,12 +38,20 @@ for (const [n, w, h, m, lang] of [["d", 1440, 900, false, "en"], ["m", 390, 844,
   for (let i = 0; i < 6 && !/\/6/.test(await state()); i++) { await shot(good); await wait(500); if (!i) await p.screenshot({ path: `${out}/${n}2-air.png` }); await wait(1500); console.log(n, "first basket try", i, await state()); }
   await p.screenshot({ path: `${out}/${n}3-round.png` }); await wait(19800); console.log(n, "after 20 s:", await state()); await p.screenshot({ path: `${out}/${n}4-lost.png` });
   // win
-  for (let i = 0; i < 16 && !/HOOPS/.test(await state()); i++) { await shot(good * (0.92 + (i % 3) * 0.08)); await wait(1750); console.log(n, "shot", i, await state()); }
-  await wait(300); await p.screenshot({ path: `${out}/${n}5-won.png` });
+  for (let i = 0; i < 16 && !/HOOPS|…/.test(await state()); i++) { await shot(good * (0.92 + (i % 3) * 0.08)); await wait(1750); console.log(n, "shot", i, await state()); }
+  await wait(2500); console.log(n, "won:", await state()); await p.screenshot({ path: `${out}/${n}5-won.png` });
   console.log(n, "page scrolled by", await p.evaluate((y) => scrollY - y, y0), "overflowX", await p.evaluate(() => document.documentElement.scrollWidth - innerWidth));
   await p.evaluate(() => document.querySelector(".hoops .btn")?.click()); await wait(3500); await p.screenshot({ path: `${out}/${n}6-form.png` });
-  for (const [k, t] of [["ime", "Test"], ["prezime", "Test"], ["email", "test@example.com"], ["poruka", "Test"]]) await p.type(`[name=${k}]`, t);
-  await p.click("#contactForm button"); await wait(800); console.log(n, await p.$eval(".form-message", (e) => e.textContent), "| code still there:", await p.$eval("[name=kod]", (e) => e.value));
+  const fill = async () => { for (const [k, t] of [["ime", "Test"], ["prezime", "Test"], ["email", "test@example.com"], ["poruka", "Test"]]) await p.$eval(`[name=${k}]`, (e, t) => (e.value = t), t); };
+  const send = async (what) => { await fill(); await p.click("#contactForm button"); await wait(2500); console.log(n, what, "->", await p.$eval(".form-message", (e) => e.textContent), "| field:", await p.$eval("#code-field", (e) => (e.hidden ? "hidden" : e.querySelector("input").value))); };
+  const mine = await p.evaluate(() => JSON.parse(localStorage.getItem("amsync-free-month"))); console.log(n, "saved", JSON.stringify(mine).replace(/"token":"[^"]+"/, '"token":"…"'));
+  formDown = true; await send("form service down"); formDown = false; await send("pressed Send again"); await send("another message, no code");
+  const as = async (m) => { await p.evaluate((m) => localStorage.setItem("amsync-free-month", JSON.stringify(m)), m); await p.reload({ waitUntil: "load" }); await wait(800); };
+  await as({ ...mine, token: crypto.randomUUID() }); await send("same code, someone else");
+  await p.screenshot({ path: `${out}/${n}7-used.png` });
+  await p.$eval("[name=kod]", (e) => (e.value = "")); await send("code deleted");
+  await as({ ...mine, code: "HOOPS-00000" }); await send("made-up code");
+  codesDown = true; await as(mine); await send("database down"); codesDown = false;
   await p.goto(`${url}football-club-management-software/`, { waitUntil: "load" }); await wait(500); console.log(n, "football page form code:", await p.$eval("#code-field", (e) => !e.hidden && e.innerText + e.querySelector("input").value));
 }
 await b.close();

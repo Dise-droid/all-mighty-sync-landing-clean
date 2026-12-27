@@ -103,19 +103,28 @@
         sending: "ŠALJEM...",
         submit: "POŠALJI",
         success: "Hvala! Vaša poruka je uspješno poslana.",
-        error: "Greška pri slanju poruke. Pokušajte ponovo."
+        error: "Greška pri slanju poruke. Pokušajte ponovo.",
+        codeUsed: "Ovaj kod je već iskorišten. Obrišite ga da pošaljete poruku bez koda.",
+        codeUnknown: "Ovaj kod nije ispravan. Provjerite ga ili ga obrišite da pošaljete poruku bez koda.",
+        codeFail: "Nismo uspjeli provjeriti kod. Pokušajte ponovo ili ga obrišite da pošaljete poruku bez koda."
       },
       en: {
         sending: "SENDING...",
         submit: "SEND",
         success: "Thank you! Your message has been sent successfully.",
-        error: "An error occurred while sending the message. Please try again."
+        error: "An error occurred while sending the message. Please try again.",
+        codeUsed: "This code has already been used. Delete it to send your message without a code.",
+        codeUnknown: "This code is not valid. Check it, or delete it to send your message without a code.",
+        codeFail: "We could not check your code. Try again, or delete it to send your message without a code."
       },
       de: {
         sending: "WIRD GESENDET...",
         submit: "SENDEN",
         success: "Danke! Ihre Nachricht wurde erfolgreich gesendet.",
-        error: "Beim Senden der Nachricht ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+        error: "Beim Senden der Nachricht ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
+        codeUsed: "Dieser Code wurde bereits eingelöst. Löschen Sie ihn, um Ihre Nachricht ohne Code zu senden.",
+        codeUnknown: "Dieser Code ist ungültig. Prüfen Sie ihn oder löschen Sie ihn, um Ihre Nachricht ohne Code zu senden.",
+        codeFail: "Ihr Code konnte nicht geprüft werden. Versuchen Sie es erneut oder löschen Sie ihn, um Ihre Nachricht ohne Code zu senden."
       }
     };
 
@@ -182,6 +191,15 @@
     submitBtn.textContent = ui.sending;
 
     try {
+      // each code works once: the database marks it as used here, before the message goes out
+      if (code) {
+        let state = "";
+        try { state = await window.AMS_CODE.use(code); } catch (err) { console.error("Code check:", err); }
+        if (state !== "ok") {
+          showMessage("error", state === "used" ? ui.codeUsed : state === "unknown" ? ui.codeUnknown : ui.codeFail);
+          return;
+        }
+      }
       const res = await fetch(WEB3FORMS_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -209,13 +227,11 @@
       showMessage("success", ui.success);
       trackEvent("contact_form_submit");
       form.reset();
+      if (code) window.AMS_CODE.sent();
       formStarted = false;
     } catch (err) {
       console.error("Contact form error:", err);
-      showMessage(
-          "error",
-          (err && err.message) || ui.error
-      );
+      showMessage("error", ui.error);
       trackEvent("contact_form_error");
     } finally {
       submitBtn.disabled = false;

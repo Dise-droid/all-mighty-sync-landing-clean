@@ -1,5 +1,10 @@
 // Publishes _home/dist to the repo root: index.html, <page>/index.html, home-assets/ (hashed) and home-media/.
-import { cpSync, existsSync, mkdirSync, readdirSync, rmSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { LIVE } from "./codes-config.mjs";
+// The game must never go live without the production database behind it: ask it about a code that cannot exist.
+if (!readFileSync(new URL("dist/index.html", import.meta.url), "utf8").includes(LIVE.url)) throw new Error("This build uses the test project for codes. Run npm run release without CODES=test.");
+const answer = await fetch(`${LIVE.url}/rest/v1/rpc/use_website_code`, { method: "POST", headers: { apikey: LIVE.key, "Content-Type": "application/json" }, body: JSON.stringify({ p_code: "HOOPS-00000", p_token: crypto.randomUUID() }) }).then((r) => r.text());
+if (answer !== '"unknown"') throw new Error(`Nothing published. The production database is not ready for codes: ${answer}`);
 const root = (p) => new URL(`../${p}`, import.meta.url), dist = (p) => new URL(`dist/${p}`, import.meta.url);
 // Overwrite in place and drop only stale files: deleting whole folders makes iCloud leave "name 2" copies.
 for (const d of ["home-assets", "home-media"]) {
