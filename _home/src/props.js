@@ -86,9 +86,9 @@ export function buildProps() {
     return [net(v, 0.85), box(0.03, 0.07, w, white, 0, y1, 0, 0.01), rod(h, 0.045, steel, 0, h / 2, -w / 2 - 0.05), rod(h, 0.045, steel, 0, h / 2, w / 2 + 0.05)]; };
   add("vnet", courtNet(3.4, 0.85, 1.35, 1.42)); add("tnet", courtNet(3.7, 0.02, 0.5, 0.55));
 
-  const cg = new THREE.PlaneGeometry(1.7, 3, 60, 1), cp = cg.attributes.position; for (let i = 0; i < cp.count; i++) cp.setZ(i, Math.sin(cp.getX(i) * 22) * 0.07); cg.computeVertexNormals();
+  const cg = new THREE.PlaneGeometry(7.4, 3, 260, 1), cp = cg.attributes.position; for (let i = 0; i < cp.count; i++) cp.setZ(i, Math.sin(cp.getX(i) * 22) * 0.07); cg.computeVertexNormals();
   const velvet = mat("#2D2D8C", { side: THREE.DoubleSide, roughness: 0.8 }), pel = new THREE.PlaneGeometry(7.4, 0.5, 200, 1), pp = pel.attributes.position; for (let i = 0; i < pp.count; i++) pp.setZ(i, Math.sin(pp.getX(i) * 16) * 0.06); pel.computeVertexNormals();
-  add("curtain", [-2.85, -1.25, 1.25, 2.85].map((x) => mesh(cg, velvet, x, 1.5, -2.25)), mesh(pel, mat("#E88E24", { side: THREE.DoubleSide }), 0, 2.85, -2.12), box(7.5, 0.1, 0.12, timber, 0, 3.08, -2.2));
+  add("curtain", mesh(cg, velvet, 0, 1.5, -2.25), mesh(pel, mat("#E88E24", { side: THREE.DoubleSide }), 0, 2.85, -2.12), box(7.5, 0.1, 0.12, timber, 0, 3.08, -2.2));
   X.cast = [[1.05, 1.5], [1.65, 0.7], [2.25, 1.5], [2.8, 0.7]].map(([x, z]) => pin("#fffaf0", x, z, 1.15)); add("cast", X.cast);
   add("masksteps", box(1.1, 0.3, 0.8, timber, 1.7, 0.15, -0.6), box(0.7, 0.6, 0.6, timber, 2.35, 0.3, -1), pin("#E88E24", 1.35, 1), pin("#fffaf0", 2, 0.7), (() => { const p = pin("#fffaf0", 2.35, -1); p.position.y = 0.6; return p; })());
 
