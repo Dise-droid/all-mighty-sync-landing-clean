@@ -172,6 +172,8 @@
       email: (formData.get("email") || "").toString().trim(),
       poruka: (formData.get("poruka") || "").toString().trim(),
     };
+    // only filled in by visitors who won a code in the basketball game (_home/src/prize.js)
+    const code = (formData.get("kod") || "").toString().trim();
 
     const lang = getCurrentLang();
     const ui = getUiText(lang);
@@ -189,6 +191,7 @@
           name: (payload.ime + " " + payload.prezime).trim(),
           email: payload.email,
           message: payload.poruka,
+          ...(code ? { "Kod za 1 mjesec gratis": code } : {}),
         }),
       });
 

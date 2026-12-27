@@ -8,6 +8,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import { createFloors } from "./floors.js";
+import { createHoops } from "./hoops.js";
 import { buildPhone } from "./phone.js";
 import { pickScreen } from "./picks.js";
 import { buildProps, mat, mesh, DISCIPLINES, STEPS, stepX, stepZ } from "./props.js";
@@ -233,7 +234,10 @@ export async function createScene(canvas, sections, plain, lang0, beats = HOME) 
   const FORM = [[[0.21, 0.4], [0.38, 0.4], [0.5, 0.4], [0.62, 0.22], [0.79, 0.4]], [[0.5, 0.25], [0.17, 0.56], [0.71, 0.41], [0.29, 0.41], [0.83, 0.56]], [[0.35, 0.7], [0.5, 0.55], [0.65, 0.7], [0.4, 0.35], [0.62, 0.35]]];
   const QUADS = [[1.8, 1.25], [1.8, -1.1], [-1.9, -1.1], [-1.9, 1.3]];
   const look = new THREE.Vector3(), inPhone = new THREE.Vector3();
-  let last = 0, flow = 0;
+  let last = 0, flow = 0, close = 0;
+  const inPicker = () => PICKER >= 0 && Math.abs(flow - PICKER) < 0.02;
+  // the hidden basketball game (hoops.js): playable while the court is on show
+  const game = PICKER < 0 ? null : createHoops({ canvas, camera, ball: X.bball, scale: SET, ready: () => !paused && disc === "basketball" && amt.bball === 1 && inPicker() });
 
   function frame(time) {
     const still = paused, sm = small.matches, k = SET;
@@ -262,6 +266,15 @@ export async function createScene(canvas, sections, plain, lang0, beats = HOME) 
     for (const x of [-3.85 * k, 3.85 * k]) for (const z of [-2.6 * k, 2.6 * k]) fit(x, -0.3 - look.y, z, 0.95);
     fit(0, 4.6 - look.y, at("pz") * k, nav);
     if (!gentle.matches) dist += Math.sin(Math.PI * t) * 1.6; // a little further mid-change, so the whole floor is seen turning
+    close += ((game?.playing() && sm ? 1 : 0) - close) * soft(5);
+    if (close > 0.001) { // on a phone, the camera comes closer to the hoop while someone plays
+      const lx = 2.05 * k, ly = 1.2 * k, back = dist; dist = 0;
+      for (const x of [0.35, 3.75]) for (const y of [-0.1, 2.75]) { // same sums as fit(), seen from the new middle
+        const dx = x * k - lx, dy = y * k - ly, u = dx * cy - 0.8 * k * sy, d = dx * sy + 0.8 * k * cy;
+        dist = Math.max(dist, d * cp + dy * sp + Math.max(Math.abs(u) / m, Math.abs(dy * cp - d * sp) / (v * (dy > 0 ? nav : 0.95))));
+      }
+      const e = close; dist = lerp(back, dist, e); look.x = lerp(look.x, lx, e); look.y = lerp(look.y, ly, e);
+    }
     camera.position.set(look.x + Math.sin(yaw) * Math.cos(pitch) * dist, look.y + Math.sin(pitch) * dist, look.z + Math.cos(yaw) * Math.cos(pitch) * dist);
     camera.lookAt(look);
 
@@ -338,7 +351,8 @@ export async function createScene(canvas, sections, plain, lang0, beats = HOME) 
     }
     const roll = Math.sin(time * 0.7) * 0.35 * clamp(raw - beatWith("training") + 1, 0, 1);
     X.ball.position.x = 1.75 + roll; X.ball.rotation.z = -roll / 0.17;
-    X.bball.position.y = 0.2 + Math.abs(Math.sin(time * 3.2)) * 0.75;
+    if (!game || game.idle()) X.bball.position.set(1.2, 0.2 + Math.abs(Math.sin(time * 3.2)) * 0.75, 1.1);
+    game?.update(time, dt);
     X.vball.position.set(1.6 * Math.cos(time * 1.1), 1.2 + Math.abs(Math.sin(time * 1.1)) * 0.9, 0.9);
     X.bag.rotation.z = Math.sin(time * 1.6) * 0.09;
     ["parent-home", "portfolio-dance"].forEach((n, k) => { const u = side[k].uniforms; u.a.value = u.b.value = P.trio.visible ? screen(n).t : blank; });
@@ -385,5 +399,5 @@ export async function createScene(canvas, sections, plain, lang0, beats = HOME) 
   const later = [...new Set(BEATS.map((_, i) => floorOf(i)))], idle = window.requestIdleCallback || ((f) => setTimeout(f, 60));
   const warm = () => { const n = later.shift(); if (n) { floorTex(n); idle(warm); } };
   idle(warm);
-  return { setPaused: (p) => { paused = p; }, setLang, setDiscipline, setAccent: (c) => accent.set(c) };
+  return { setPaused: (p) => { paused = p; }, setLang, setDiscipline, onGame: (f) => game?.onTell(f), setAccent: (c) => accent.set(c) };
 }

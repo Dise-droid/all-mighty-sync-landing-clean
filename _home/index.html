@@ -55,7 +55,7 @@
   <script src="/home-media/early.js"></script>
   <script type="module" src="/src/main.js"></script>
   <script src="/js/consent.min.js?v=1" defer></script>
-  <script src="/js/script.min.js?v=18" defer></script>
+  <script src="/js/script.min.js?v=19" defer></script>
 
   <script type="application/ld+json">
   {
@@ -300,6 +300,7 @@
       <label><span data-t="form.last"></span><input type="text" name="prezime" autocomplete="family-name" required></label>
       <label class="wide"><span data-t="form.email"></span><input type="email" name="email" autocomplete="email" required></label>
       <label class="wide"><span data-t="form.msg"></span><textarea name="poruka" rows="5" required></textarea></label>
+      <label class="wide" id="code-field" hidden><span data-t="form.code"></span><input type="text" name="kod" autocomplete="off" maxlength="20"></label>
       <div class="form-message" role="status" aria-live="polite"></div>
       <button type="submit" class="btn" data-t="form.send"></button>
     </form>

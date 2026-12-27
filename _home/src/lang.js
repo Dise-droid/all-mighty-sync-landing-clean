@@ -1,4 +1,5 @@
 // Language switch shared by the homepage and the other pages. copy: { en, bs, de }, each a map of key -> text.
+import { showCode } from "./prize.js";
 const root = document.documentElement;
 export function initLang(copy, first, after) {
   function set(lang) {
@@ -24,6 +25,7 @@ export function initLang(copy, first, after) {
   }
   for (const b of document.querySelectorAll("[data-lang]")) b.addEventListener("click", () => set(b.dataset.lang));
   set(first);
+  showCode();
 }
 
 // 3D after first paint, only where it will run well (decided in early.js). beats: the page's scenes, or none for the homepage's.

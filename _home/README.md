@@ -19,3 +19,11 @@ The folder starts with `_` so GitHub Pages does not publish it.
 - Claims must match the app. The platform pages were checked against the app repository (`0195dd53`, 24 Dec 2026). Not true, so never write it: end-to-end encryption, photos or videos in portfolios, check-out times, the student deciding about moving a portfolio.
 - `check-pages.mjs` tests every page in every language (start `npm run serve` first); `shot-pages.mjs` takes screenshots.
 - `../js/*.js` are the shared scripts (form, consent, analytics). After a change: `npx terser ../js/script.js --compress --mangle -o ../js/script.min.js`.
+
+## The hidden basketball game
+
+Disciplines section, "Basketball": the ball can be picked up and flicked at the right-hand hoop. The first basket starts the clock; 6 points (3 baskets) in 20 seconds win a code for 1 free month.
+
+- `src/hoops.js` is the game (`WIN`, `ROUND`, `POINTS` at the top; the texts in `copy.js` name the same numbers). `src/prize.js` is the scoreboard and the code, which then appears in the contact form.
+- Codes are made in the visitor's browser (`HOOPS-` and five characters). There is no server that checks them: compare a code with the ones already used before granting the month.
+- `check-hoops.mjs <outdir>` plays it with mouse and finger; it never sends the form.

@@ -2,10 +2,11 @@ import copy, { COUNTS } from "./copy.js";
 import alts from "./alts.js";
 import { pickScreen } from "./picks.js";
 import { initLang, start3d } from "./lang.js";
+import { createBoard } from "./prize.js";
 
 for (const l in alts) Object.assign(copy[l], alts[l]);
 
-let scene, lang;
+let scene, lang, board;
 
 // --- disciplines: plain links without JavaScript, a picker with it (the link moves into the details)
 let disc = "dance";
@@ -62,5 +63,9 @@ for (const c of ["#E88E24", "#2D2D8C", "#C8323C", "#1F8A5B", "#1E6FB8", "#7A3E9D
   swatches.append(label);
 }
 
-initLang(copy, window.AMS_HOME.lang, (l) => { lang = l; showDiscipline(); scene?.setLang(l); });
-start3d(() => lang, (s) => { scene = s; scene.setDiscipline(disc); });
+initLang(copy, window.AMS_HOME.lang, (l) => { lang = l; showDiscipline(); scene?.setLang(l); board?.refresh(); });
+start3d(() => lang, (s) => {
+  scene = s; scene.setDiscipline(disc);
+  board = createBoard(document.querySelector(".stage"), (k) => copy[lang][k]);
+  scene.onGame(board.show);
+});

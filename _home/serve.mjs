@@ -28,4 +28,4 @@ createServer((req, res) => {
     return;
   }
   res.writeHead(404, { "Content-Type": "text/plain" }).end("Not found");
-}).listen(4174, "127.0.0.1", () => console.log("http://localhost:4174"));
+}).listen(+process.env.PORT || 4174, "127.0.0.1", () => console.log(`http://localhost:${process.env.PORT || 4174}`));

@@ -110,6 +110,28 @@ footer li a:hover { color:var(--ink); text-decoration:underline; }
   tbody td:nth-child(2) { text-decoration:line-through; text-decoration-color:#b9ae98; }
 }
 
+/* the hidden basketball game: scoreboard beside the phone, above the hoop */
+.hoops { position:absolute; top:clamp(84px,12vh,120px); left:86.5%; transform:translateX(-50%); width:max-content; max-width:min(19rem,24vw); padding:10px 8px; text-align:center; background:var(--ink); color:#fff; border-radius:12px; pointer-events:none; }
+.hoops[hidden], .hoops-score[hidden], label[hidden] { display:none; }
+.hoops-score { display:flex; justify-content:center; font-variant-numeric:tabular-nums; }
+.hoops-score .cell { min-width:5.6rem; padding:0 10px; }
+.hoops-score .cell + .cell { border-left:1px solid #ffffff40; }
+.hoops-score strong { display:block; font-size:1.9rem; line-height:1.1; }
+.hoops-score span span { font-size:.875rem; }
+.hoops-score.hurry .cell:last-child strong { color:#FFB45C; }
+.hoops-say > p { margin:.5rem 8px 0; font-size:1rem; font-weight:600; line-height:1.35; text-wrap:balance; }
+.hoops.won { background:#fff; color:var(--ink); border:1px solid var(--rule); border-radius:14px; padding:20px 16px 22px; box-shadow:0 14px 40px -16px #5a3c1566; pointer-events:auto; }
+.hoops.won p { margin:0 0 .5rem; font-weight:400; }
+.hoops.won .hoops-title { font-size:1.45rem; font-weight:750; letter-spacing:-.02em; }
+.hoops.won .hoops-code { font-size:1.6rem; font-weight:750; letter-spacing:.03em; color:var(--btn); user-select:all; margin-bottom:.9rem; }
+@media (max-width:820px) {
+  .hoops { left:16px; top:72px; transform:none; max-width:min(17rem,62vw); padding:6px 4px; }
+  .hoops-score .cell { min-width:0; padding:0 9px; white-space:nowrap; }
+  .hoops-score strong { display:inline; font-size:1.25rem; margin-right:5px; }
+  .hoops-say > p { font-size:.95rem; margin-top:.2rem; }
+  .hoops.won { left:50%; transform:translateX(-50%); max-width:90vw; padding:14px 22px 18px; }
+}
+
 /* the other pages (make-pages.mjs) */
 .sub h1 { font-size:clamp(2.1rem,3.5vw,3.6rem); line-height:1.06; }
 .sub .plain .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(30px,4vw,56px) clamp(24px,4vw,64px); margin-top:3rem; }

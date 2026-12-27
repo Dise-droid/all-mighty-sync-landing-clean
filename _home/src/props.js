@@ -75,10 +75,10 @@ export function buildProps() {
   add("hball", sphere(0.14, mat("#E84A5F"), 1.6, 1.2));
   add("tball", sphere(0.1, mat("#d6e84a"), 1.9, 1.1), sphere(0.1, mat("#d6e84a"), 2.3, 1.45), sphere(0.1, mat("#d6e84a"), -0.4, 1.7));
 
-  const hoop = (d) => {
+  const hoop = (d) => { // hoops.js knows where the ring and the board are: change both together
     const g = new THREE.Group(), v = []; g.add(rod(1.7, 0.045, dark, 0, 0.85, 0), box(0.42, 0.06, 0.06, dark, 0.2, 1.66, 0), box(0.05, 0.62, 0.95, white, 0.42, 1.78, 0), box(0.06, 0.24, 0.32, orange, 0.425, 1.68, 0));
-    const r = mesh(new THREE.TorusGeometry(0.17, 0.02, 8, 28), orange, 0.64, 1.58, 0); r.rotation.x = Math.PI / 2; g.add(r);
-    for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; for (const o of [0.5, -0.5]) v.push(0.64 + 0.17 * Math.cos(a), 1.57, 0.17 * Math.sin(a), 0.64 + 0.1 * Math.cos(a + o), 1.28, 0.1 * Math.sin(a + o)); }
+    const r = mesh(new THREE.TorusGeometry(0.21, 0.02, 8, 32), orange, 0.68, 1.58, 0); r.rotation.x = Math.PI / 2; g.add(r);
+    for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; for (const o of [0.5, -0.5]) v.push(0.68 + 0.21 * Math.cos(a), 1.57, 0.21 * Math.sin(a), 0.68 + 0.13 * Math.cos(a + o), 1.24, 0.13 * Math.sin(a + o)); }
     g.add(net(v, 0.9)); g.position.x = -d * 3.5; g.scale.x = d; return g; };
   add("hoops", hoop(1), hoop(-1));
 
