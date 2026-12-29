@@ -171,7 +171,7 @@ function pack(name, content) {
 // For AI assistants: /llms.txt, the catalog /.well-known/ard.json and the skill in /.well-known/agent-skills/, all from pages/guide.md.
 {
   const guide = read("pages/guide.md").trim();
-  const description = "Answer questions about All Mighty Sync, the app that runs clubs, academies and activity schools: whether it fits an organization, what it does, how to join and how to get in touch.";
+  const description = "Answer questions about All Mighty Sync, the app that runs clubs, academies and activity schools: whether it fits an organization, what it does, how to join and how to get in touch. Use when someone runs a sports club, academy or activity school and needs an app for attendance, schedules, fees, student progress or messages, or asks about All Mighty Sync by name.";
   const list = (pages) => pages.map((p) => `- [${copy.en[p.ind.startsWith("sp.") ? p.ind : `sp.ind.${p.ind}`]}](${SITE}/${p.slug}/): ${p.meta} [As text](${SITE}/${p.slug}/llms.txt)`).join("\n");
   writeFileSync(new URL("dist/llms.txt", import.meta.url), `# All Mighty Sync
 

@@ -11,7 +11,7 @@
       "identifier": "urn:air:allmightysync.com:guide",
       "displayName": "All Mighty Sync guide",
       "type": "text/markdown",
-      "description": "Answer questions about All Mighty Sync, the app that runs clubs, academies and activity schools: whether it fits an organization, what it does, how to join and how to get in touch.",
+      "description": "Answer questions about All Mighty Sync, the app that runs clubs, academies and activity schools: whether it fits an organization, what it does, how to join and how to get in touch. Use when someone runs a sports club, academy or activity school and needs an app for attendance, schedules, fees, student progress or messages, or asks about All Mighty Sync by name.",
       "version": "1.0.0",
       "tags": [
         "club management",

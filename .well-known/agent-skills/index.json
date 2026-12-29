@@ -4,9 +4,9 @@
     {
       "name": "all-mighty-sync-guide",
       "type": "archive",
-      "description": "Answer questions about All Mighty Sync, the app that runs clubs, academies and activity schools: whether it fits an organization, what it does, how to join and how to get in touch.",
+      "description": "Answer questions about All Mighty Sync, the app that runs clubs, academies and activity schools: whether it fits an organization, what it does, how to join and how to get in touch. Use when someone runs a sports club, academy or activity school and needs an app for attendance, schedules, fees, student progress or messages, or asks about All Mighty Sync by name.",
       "url": "/.well-known/agent-skills/all-mighty-sync-guide.tar.gz",
-      "digest": "sha256:6f495dab80c4fe7f44f4e93f372754c68570e934a2547ffce336d9d813b837a0"
+      "digest": "sha256:1a8967db0cc181195564e6583ccad5185e6b6e702f4ab53dcaa84c0a984365db"
     }
   ]
 }
