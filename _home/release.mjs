@@ -11,7 +11,8 @@ for (const d of ["home-assets", "home-media"]) {
   cpSync(dist(d), root(d), { recursive: true });
   for (const f of readdirSync(root(d), { recursive: true })) if (!existsSync(dist(`${d}/${f}`))) rmSync(root(`${d}/${f}`), { recursive: true, force: true });
 }
-for (const f of ["index.html", "404.html", "llms.txt", ".well-known/ard.json"]) { mkdirSync(new URL(".", root(f)), { recursive: true }); cpSync(dist(f), root(f)); }
+for (const f of readdirSync(dist(""), { withFileTypes: true })) if (f.isFile()) cpSync(dist(f.name), root(f.name)); // index.html, 404.html, llms.txt, *.md, schema files
+cpSync(dist(".well-known"), root(".well-known"), { recursive: true });
 let pages = 0;
-for (const d of readdirSync(dist(""), { withFileTypes: true })) if (d.isDirectory() && existsSync(dist(`${d.name}/index.html`))) { mkdirSync(root(d.name), { recursive: true }); cpSync(dist(`${d.name}/index.html`), root(`${d.name}/index.html`)); pages++; }
-console.log(`Wrote index.html, 404.html, llms.txt, .well-known/ard.json, ${pages} other pages, home-assets/ and home-media/ to the repo root.`);
+for (const d of readdirSync(dist(""), { withFileTypes: true })) if (d.isDirectory() && existsSync(dist(`${d.name}/index.html`))) { mkdirSync(root(d.name), { recursive: true }); for (const f of ["index.html", "llms.txt"]) cpSync(dist(`${d.name}/${f}`), root(`${d.name}/${f}`)); pages++; }
+console.log(`Wrote index.html, 404.html, the files for AI assistants, ${pages} other pages, home-assets/ and home-media/ to the repo root.`);

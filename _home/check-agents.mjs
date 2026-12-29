@@ -1,8 +1,18 @@
 // Local check of what AI assistants get: llms.txt, the catalog, the 404 page and the WebMCP tools. node check-agents.mjs <outdir>
-import puppeteer from "puppeteer-core"; import { readFileSync } from "node:fs";
+import puppeteer from "puppeteer-core"; import { readFileSync } from "node:fs"; import { createHash } from "node:crypto"; import { execFileSync } from "node:child_process";
 const B = "http://localhost:4174", out = process.argv[2], bad = [], ok = (x, what) => { if (!x) bad.push(what); };
 const llms = await (await fetch(`${B}/llms.txt`)).text(), ard = await (await fetch(`${B}/.well-known/ard.json`)).json();
 ok(llms.startsWith("# ") && llms.length < 30000, "llms.txt format"); ok(llms.includes(readFileSync("pages/guide.md", "utf8").trim()), "llms.txt has the guide"); ok(ard.entries.every((e) => e.url === "https://allmightysync.com/llms.txt" && !("data" in e)), "catalog points to llms.txt");
+const [skill] = (await (await fetch(`${B}/.well-known/agent-skills/index.json`)).json()).skills, packed = Buffer.from(await (await fetch(B + skill.url)).arrayBuffer());
+ok(skill.digest === `sha256:${createHash("sha256").update(packed).digest("hex")}`, "skill digest"); ok(execFileSync("tar", ["-tzf", "-"], { input: packed }).toString() === "SKILL.md\n", "skill package");
+const md = execFileSync("tar", ["-xzOf", "-", "SKILL.md"], { input: packed }).toString(); ok(md.startsWith(`---\nname: ${skill.name}\n`) && md.includes(skill.description) && md.includes(readFileSync("pages/guide.md", "utf8").trim()), "SKILL.md");
+const slugs = [...new Set([...llms.matchAll(/allmightysync\.com\/([a-z-]+)\/[):]/g)].map((m) => m[1]))]; ok(slugs.length === 25, `pages in llms.txt: ${slugs.length}`);
+for (const s of ["index", ...slugs]) {
+  const r = await fetch(`${B}/${s}.md`), md = await r.text(), html = await (await fetch(s === "index" ? B : `${B}/${s}/`)).text();
+  ok(r.ok && md.startsWith("# ") && md.match(/^# /gm).length === 1 && !/<[a-z/]|undefined|&\w+;|\[\]|hoops/i.test(md) && md.length > 700, `${s}.md`); ok(html.includes(`type="text/markdown" href="https://allmightysync.com/${s}.md"`), `${s} names its text version`);
+}
+const feed = (await (await fetch(`${B}/schema.jsonl`)).text()).trim().split("\n").map((l) => JSON.parse(l)); ok(feed.every((x) => x["@context"] && x["@type"] && (x["@id"] || x.url)) && feed.filter((x) => x["@type"] === "WebPage").length === 25, "schema.jsonl");
+ok((await (await fetch(`${B}/robots.txt`)).text()).includes("schemamap: https://allmightysync.com/schemamap.xml") && (await (await fetch(`${B}/schemamap.xml`)).text()).includes("https://allmightysync.com/schema.jsonl"), "schemamap");
 const links = [...new Set(llms.match(/https:\/\/allmightysync\.com[^\s),]*/g))];
 for (const l of links) ok((await fetch(l.replace("https://allmightysync.com", B))).ok, `link ${l}`);
 ok(!/undefined|hoops/i.test(llms), "llms.txt text");

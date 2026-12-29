@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://allmightysync.com/sitemap.xml
+schemamap: https://allmightysync.com/schemamap.xml
