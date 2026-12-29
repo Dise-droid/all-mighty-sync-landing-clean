@@ -3,6 +3,7 @@ import alts from "./alts.js";
 import { pickScreen } from "./picks.js";
 import { initLang, start3d } from "./lang.js";
 import { createBoard } from "./prize.js";
+import "./tools.js";
 
 for (const l in alts) Object.assign(copy[l], alts[l]);
 

@@ -7,6 +7,7 @@ import shared from "./pages/shared.js";
 import activities from "./pages/activities.js";
 import platform from "./pages/platform.js";
 import about from "./pages/about.js";
+import missing from "./pages/missing.js";
 
 const SITE = "https://allmightysync.com", LANGS = ["en", "bs", "de"];
 const read = (p) => readFileSync(new URL(p, import.meta.url), "utf8");
@@ -25,7 +26,9 @@ function texts(own) {
   return { T, key, en: (k) => all.en[key(k)], pick: (html) => { for (const m of html.matchAll(/data-(?:t|alt|aria)="([^"]+)"/g)) key(m[1]); return Object.fromEntries(LANGS.map((l) => [l, Object.fromEntries([...used].map((k) => [k, all[l][k]]))])); } };
 }
 
+// slug "404" becomes /404.html, which GitHub Pages shows for every address that does not exist.
 function write({ slug, title, meta, name, faq = [] }, t, main, beats) {
+  const missing = slug === "404";
   const url = `${SITE}/${slug}/`, body = `${main.includes('id="contact-section"') ? header : header.replace('"#contact-section"', '"/#contact-section"')}
 <main class="sub">
 ${main}
@@ -34,7 +37,7 @@ ${footer}
 ${consent}`;
   const data = JSON.stringify({ copy: t.pick(body + 'data-t="skip"'), beats }).replace(/</g, "\\u003c");
   const graph = [
-    { "@type": "Organization", "@id": `${SITE}/#organization`, name: "All Mighty Sync", url: `${SITE}/`, logo: `${SITE}/images/icon-512.png`, email: "info@allmightysync.com" },
+    { "@type": "Organization", "@id": `${SITE}/#organization`, name: "All Mighty Sync", url: `${SITE}/`, logo: `${SITE}/images/icon-512.png`, email: "info@allmightysync.com", telephone: "+38761712776", address: { "@type": "PostalAddress", addressLocality: "Sarajevo", addressCountry: "BA" }, sameAs: ["https://apps.apple.com/ba/app/all-mighty-sync/id6776313753", "https://play.google.com/store/apps/details?id=com.allmightysync.ams"] },
     { "@type": "WebPage", "@id": `${url}#webpage`, url, name: title, description: meta, isPartOf: { "@id": `${SITE}/#website` }, about: { "@id": `${SITE}/#organization` }, inLanguage: "en" },
     { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` }, { "@type": "ListItem", position: 2, name, item: url }] },
     ...(faq.length ? [{ "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: t.en(q), acceptedAnswer: { "@type": "Answer", text: t.en(a) } })) }] : []),
@@ -43,11 +46,10 @@ ${consent}`;
   const icons = home.slice(home.indexOf("<!-- Icons -->"), home.indexOf('<link rel="manifest"'));
   const html = `${head}<title>${esc(title)}</title>
   <meta name="description" content="${esc(meta)}" />
-  <link rel="canonical" href="${url}" />
+  ${missing ? '<meta name="robots" content="noindex" />' : `<link rel="canonical" href="${url}" />`}
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="All Mighty Sync" />
-  <meta property="og:url" content="${url}" />
-  <meta property="og:title" content="${esc(title)}" />
+${missing ? "" : `  <meta property="og:url" content="${url}" />\n`}  <meta property="og:title" content="${esc(title)}" />
   <meta property="og:description" content="${esc(meta)}" />
   <meta property="og:image" content="${SITE}/images/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -63,7 +65,7 @@ ${consent}`;
   ${assets}
   <script src="/js/consent.min.js?v=1" defer></script>
   <script src="/js/script.min.js?v=20" defer></script>
-  <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>
+  ${missing ? "" : `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>`}
 </head>
 <body>
 <a class="skip" href="#top" data-t="skip">${esc(copy.en.skip)}</a>
@@ -72,6 +74,7 @@ ${body}
 </body>
 </html>
 `;
+  if (missing) return writeFileSync(new URL("dist/404.html", import.meta.url), html);
   mkdirSync(new URL(`dist/${slug}/`, import.meta.url), { recursive: true });
   writeFileSync(new URL(`dist/${slug}/index.html`, import.meta.url), html);
 }
@@ -136,6 +139,44 @@ ${contact}`, []);
 {
   const t = texts({});
   write({ slug: "privacy-policy", title: "Privacy Policy | All Mighty Sync", meta: "How All Mighty Sync collects, uses and protects your information, including our contact form and our use of analytics cookies.", name: "Privacy Policy" }, t, `<article class="prose" id="top" lang="en">${read("pages/privacy.html")}</article>`, []);
+}
+{
+  const t = texts(missing), T = t.T;
+  write({ slug: "404", title: "Page not found | All Mighty Sync", meta: missing.en.p, name: "Page not found" }, t, `<section class="about-page missing" id="top"><div class="text">${T("h1", "h")}${T("p", "p")}<p class="actions">${T("a", "go", 'class="btn" href="/"')}</p></div></section>`, []);
+}
+
+// For AI assistants: /llms.txt and the catalog /.well-known/ard.json, both from pages/guide.md.
+{
+  const guide = read("pages/guide.md").trim();
+  const description = "Answer questions about All Mighty Sync, the app that runs clubs, academies and activity schools: whether it fits an organization, what it does, how to join and how to get in touch.";
+  const list = (pages) => pages.map((p) => `- [${copy.en[p.ind.startsWith("sp.") ? p.ind : `sp.ind.${p.ind}`]}](${SITE}/${p.slug}/): ${p.meta}`).join("\n");
+  writeFileSync(new URL("dist/llms.txt", import.meta.url), `# All Mighty Sync
+
+> One app that runs clubs, academies and activity schools: schedule, attendance, student progress, payments and messages for owners, teachers, students and parents.
+
+${guide}
+
+## Kinds of organizations
+
+${list(activities)}
+
+## Parts of the platform
+
+${list(platform)}
+
+## Company
+
+- [Homepage](${SITE}/): the whole app, with real screens
+- [About](${SITE}/about/): ${about.meta}
+- [Privacy Policy](${SITE}/privacy-policy/): how we use and protect information
+`);
+  const catalog = { specVersion: "0.9", host: { displayName: "All Mighty Sync", identifier: SITE, documentationUrl: `${SITE}/llms.txt`, logoUrl: `${SITE}/images/icon-512.png` },
+    entries: [{ identifier: "urn:air:allmightysync.com:guide:skill", displayName: "All Mighty Sync guide", type: "application/agent-skills+md", description, version: "1.0.0",
+      tags: ["club management", "activity schools", "sports clubs", "attendance", "scheduling"],
+      representativeQueries: ["what app can I use to run my dance studio or sports club", "app to track attendance and membership fees for a football academy", "how do parents join All Mighty Sync", "does All Mighty Sync work for a music school"],
+      data: `---\nname: all-mighty-sync-guide\ndescription: "${description}"\n---\n\n# All Mighty Sync guide\n\n${guide}\n` }] };
+  mkdirSync(new URL("dist/.well-known/", import.meta.url), { recursive: true });
+  writeFileSync(new URL("dist/.well-known/ard.json", import.meta.url), JSON.stringify(catalog, null, 2) + "\n");
 }
 rmSync(new URL("dist/page.html", import.meta.url));
 console.log(`Built ${activities.length + platform.length + 2} pages.`);

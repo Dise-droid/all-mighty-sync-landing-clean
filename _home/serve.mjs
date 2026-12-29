@@ -10,7 +10,7 @@ const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", "
 
 createServer((req, res) => {
   const path = normalize(decodeURIComponent(new URL(req.url, "http://x").pathname));
-  if (path.split("/").some((p) => p.startsWith("."))) { res.writeHead(404).end(); return; }
+  if (path.split("/").some((p) => p.startsWith(".") && p !== ".well-known")) { res.writeHead(404).end(); return; }
   for (const root of roots) {
     let file = join(root, path);
     if (existsSync(file) && statSync(file).isDirectory()) file = join(file, "index.html");
@@ -27,5 +27,6 @@ createServer((req, res) => {
     }
     return;
   }
-  res.writeHead(404, { "Content-Type": "text/plain" }).end("Not found");
+  res.writeHead(404, { "Content-Type": TYPES[".html"] });
+  createReadStream(join(here, "dist/404.html")).pipe(res);
 }).listen(+process.env.PORT || 4174, "127.0.0.1", () => console.log(`http://localhost:${process.env.PORT || 4174}`));

@@ -2,7 +2,8 @@
 
 Source of the homepage and all other pages.
 
-- `npm install` once, then `npm run release` builds and writes `index.html`, every `<page>/index.html`, `home-assets/` and `home-media/` to the repo root.
+- `npm install` once, then `npm run release` builds and writes `index.html`, every `<page>/index.html`, `404.html`, `llms.txt`, `.well-known/ard.json`, `home-assets/` and `home-media/` to the repo root.
+- For AI assistants: `pages/guide.md` holds the facts they are told. The build turns it into `llms.txt` and `.well-known/ard.json` (`../_config.yml` makes GitHub Pages publish that folder). `src/tools.js` lets an assistant in the browser list pages, read the answers and fill in the contact form, never send it. `node check-agents.mjs` tests all of this and the 404 page.
 - `npm run build`, then `npm run serve`, previews the whole site at http://localhost:4174 (add `?static` to see the version without 3D).
 - Do not edit the root `index.html` by hand: it is overwritten. Edit `_home/index.html` (structure) and `src/copy.js` (text in EN, BS, DE).
 - `copy-assets.mjs` lists the files taken from `assets-src/`, which must be present to build.

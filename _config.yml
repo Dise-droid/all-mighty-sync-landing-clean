@@ -1,0 +1,2 @@
+# GitHub Pages skips folders that start with a dot. This one must be published: it holds ard.json.
+include: [".well-known"]
