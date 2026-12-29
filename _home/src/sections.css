@@ -78,6 +78,7 @@ footer h2 { font-size:1rem; letter-spacing:0; line-height:1.4; margin-bottom:.6r
 footer ul { list-style:none; padding:0; }
 .apps { display:flex; flex-wrap:wrap; gap:4px 14px; margin-bottom:.8rem; }
 .about .apps a { padding:4px 0; }
+.social { display:flex; flex-wrap:wrap; gap:4px 18px; }
 .apps img { display:block; height:48px; width:auto; }
 .two { columns:2; }
 footer li a { display:block; padding:7px 0; text-decoration:none; color:var(--soft); }

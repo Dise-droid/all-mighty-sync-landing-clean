@@ -37,7 +37,7 @@ ${footer}
 ${consent}`;
   const data = JSON.stringify({ copy: t.pick(body + 'data-t="skip"'), beats }).replace(/</g, "\\u003c");
   const graph = [
-    { "@type": "Organization", "@id": `${SITE}/#organization`, name: "All Mighty Sync", url: `${SITE}/`, logo: `${SITE}/images/icon-512.png`, email: "info@allmightysync.com", telephone: "+38761712776", address: { "@type": "PostalAddress", addressLocality: "Sarajevo", addressCountry: "BA" }, sameAs: ["https://apps.apple.com/ba/app/all-mighty-sync/id6776313753", "https://play.google.com/store/apps/details?id=com.allmightysync.ams"] },
+    { "@type": "Organization", "@id": `${SITE}/#organization`, name: "All Mighty Sync", url: `${SITE}/`, logo: `${SITE}/images/icon-512.png`, email: "info@allmightysync.com", telephone: "+38761712776", address: { "@type": "PostalAddress", addressLocality: "Sarajevo", addressCountry: "BA" }, sameAs: ["https://www.linkedin.com/company/all-mighty-sync/", "https://www.instagram.com/all_mighty_sync/", "https://www.facebook.com/allmightysync/", "https://apps.apple.com/ba/app/all-mighty-sync/id6776313753", "https://play.google.com/store/apps/details?id=com.allmightysync.ams"] },
     { "@type": "WebPage", "@id": `${url}#webpage`, url, name: title, description: meta, isPartOf: { "@id": `${SITE}/#website` }, about: { "@id": `${SITE}/#organization` }, inLanguage: "en" },
     { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` }, { "@type": "ListItem", position: 2, name, item: url }] },
     ...(faq.length ? [{ "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: t.en(q), acceptedAnswer: { "@type": "Answer", text: t.en(a) } })) }] : []),
@@ -171,10 +171,10 @@ ${list(platform)}
 - [Privacy Policy](${SITE}/privacy-policy/): how we use and protect information
 `);
   const catalog = { specVersion: "0.9", host: { displayName: "All Mighty Sync", identifier: SITE, documentationUrl: `${SITE}/llms.txt`, logoUrl: `${SITE}/images/icon-512.png` },
-    entries: [{ identifier: "urn:air:allmightysync.com:guide:skill", displayName: "All Mighty Sync guide", type: "application/agent-skills+md", description, version: "1.0.0",
+    entries: [{ identifier: "urn:air:allmightysync.com:guide", displayName: "All Mighty Sync guide", type: "text/markdown", description, version: "1.0.0",
       tags: ["club management", "activity schools", "sports clubs", "attendance", "scheduling"],
       representativeQueries: ["what app can I use to run my dance studio or sports club", "app to track attendance and membership fees for a football academy", "how do parents join All Mighty Sync", "does All Mighty Sync work for a music school"],
-      data: `---\nname: all-mighty-sync-guide\ndescription: "${description}"\n---\n\n# All Mighty Sync guide\n\n${guide}\n` }] };
+      url: `${SITE}/llms.txt` }] };
   mkdirSync(new URL("dist/.well-known/", import.meta.url), { recursive: true });
   writeFileSync(new URL("dist/.well-known/ard.json", import.meta.url), JSON.stringify(catalog, null, 2) + "\n");
 }

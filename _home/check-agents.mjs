@@ -2,7 +2,7 @@
 import puppeteer from "puppeteer-core"; import { readFileSync } from "node:fs";
 const B = "http://localhost:4174", out = process.argv[2], bad = [], ok = (x, what) => { if (!x) bad.push(what); };
 const llms = await (await fetch(`${B}/llms.txt`)).text(), ard = await (await fetch(`${B}/.well-known/ard.json`)).json();
-ok(llms.startsWith("# ") && llms.length < 30000, "llms.txt format"); ok(ard.entries[0].data.includes(readFileSync("pages/guide.md", "utf8").trim()), "catalog has the guide");
+ok(llms.startsWith("# ") && llms.length < 30000, "llms.txt format"); ok(llms.includes(readFileSync("pages/guide.md", "utf8").trim()), "llms.txt has the guide"); ok(ard.entries.every((e) => e.url === "https://allmightysync.com/llms.txt" && !("data" in e)), "catalog points to llms.txt");
 const links = [...new Set(llms.match(/https:\/\/allmightysync\.com[^\s),]*/g))];
 for (const l of links) ok((await fetch(l.replace("https://allmightysync.com", B))).ok, `link ${l}`);
 ok(!/undefined|hoops/i.test(llms), "llms.txt text");
